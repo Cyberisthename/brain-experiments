@@ -58,15 +58,27 @@ def scale(W, rho):
 
 
 def er_match(W, sign, rng):
+    """Size-matched ER twin with the same unique off-diagonal edge count as W."""
     n, nnz = W.shape[0], W.nnz
-    rows = rng.integers(0, n, nnz)
-    cols = rng.integers(0, n, nnz)
-    keep = rows != cols
-    rows, cols = rows[keep], cols[keep]
-    mag = np.abs(rng.standard_normal(len(rows)))
+    if n < 2 or nnz <= 0:
+        return sp.csr_matrix((n, n))
+    target = min(int(nnz), n * (n - 1))
+    pairs: set[tuple[int, int]] = set()
+    batch = max(target * 2, 1024)
+    while len(pairs) < target:
+        rows = rng.integers(0, n, batch)
+        cols = rng.integers(0, n, batch)
+        for r, c in zip(rows.tolist(), cols.tolist()):
+            if r != c:
+                pairs.add((r, c))
+                if len(pairs) >= target:
+                    break
+    rows_a = np.fromiter((p[0] for p in pairs), dtype=np.int64, count=target)
+    cols_a = np.fromiter((p[1] for p in pairs), dtype=np.int64, count=target)
+    mag = np.abs(rng.standard_normal(target))
     # W is W[post, pre]; sign belongs to the presynaptic column.
-    data = mag * sign[cols].astype(float)
-    return sp.csr_matrix((data, (rows, cols)), shape=(n, n))
+    data = mag * sign[cols_a].astype(float)
+    return sp.csr_matrix((data, (rows_a, cols_a)), shape=(n, n))
 
 
 def layer_ports(layer, n):
@@ -195,12 +207,6 @@ def run_states(W, seed, drive_idx, U):
 def nrmse_or_score(task, X, target, alpha):
     wash, tr = 200, 1500 if task != "PC_HARD" else 800
     if task == "PC_HARD":
-        Wout = np.linalg.lstsq(
-            np.hstack([X[wash:tr], np.ones((tr - wash, 1))]),
-            target[wash:tr],
-            rcond=None,
-        )[0]
-        # lstsq above ignores alpha; use ridge for a fair tuned readout.
         B = K.ridge(X[wash:tr], target[wash:tr], alpha)
         pred = K.pred(X[tr:], B)
         yt = target[tr:]
