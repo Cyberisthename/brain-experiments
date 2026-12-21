@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fly brain pilots VEX AIR</title>
+  <link rel="stylesheet" href="fly-pilot.css">
+</head>
+<body>
+  <main id="stage">
+    <iframe id="sim" src="sim.html" title="VEX AIR Drone Flight Simulator"></iframe>
+    <aside id="fly-pilot">
+      <h2>Fly brain pilot</h2>
+      <p>FlyWire central complex, 2,875 neurons. A trained readout turns that activity into the drone sticks. This is a reservoir demo, not the fly compass.</p>
+      <div class="row">
+        <button type="button" data-mode="fly" class="on">Fly brain</button>
+        <button type="button" data-mode="teacher">Teacher</button>
+        <button type="button" data-mode="human">Human</button>
+      </div>
+      <div class="row">
+        <button type="button" id="fly-pause">Pause</button>
+        <button type="button" id="fly-reset">Reset course</button>
+        <button type="button" id="fly-wind">Wind</button>
+      </div>
+      <div class="row">
+        <button type="button" id="fly-shove-left">Shove left</button>
+        <button type="button" id="fly-shove-right">Shove right</button>
+        <button type="button" id="fly-shove-up">Shove up</button>
+      </div>
+      <div class="row">
+        <button type="button" id="fly-noise">Sensory noise</button>
+        <button type="button" id="fly-silence">Silence half</button>
+        <button type="button" id="fly-lesion">Lesion compass cells</button>
+      </div>
+      <canvas id="fly-activity" width="336" height="72"></canvas>
+      <div class="stat" id="fly-stat">Loading the connectome…</div>
+      <p class="hint">Human mode gives the sticks back to the keyboard inside the simulator. Click the flight view first.</p>
+    </aside>
+  </main>
+  <script src="fly-pilot.js"></script>
+</body>
+</html>
