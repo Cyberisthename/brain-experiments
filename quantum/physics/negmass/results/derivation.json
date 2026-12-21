@@ -1,0 +1,163 @@
+{
+  "wep_two_body_table": [
+    {
+      "m1": 1,
+      "m2": 1,
+      "a1_x": 1.0,
+      "a2_x": -1.0,
+      "F1_x": 1.0,
+      "F2_x": -1.0,
+      "same_direction_accel": false,
+      "closing": true,
+      "separating": false,
+      "bondi_runaway": false,
+      "label": "derived"
+    },
+    {
+      "m1": 1,
+      "m2": -1,
+      "a1_x": -1.0,
+      "a2_x": -1.0,
+      "F1_x": -1.0,
+      "F2_x": 1.0,
+      "same_direction_accel": true,
+      "closing": false,
+      "separating": false,
+      "bondi_runaway": true,
+      "label": "derived"
+    },
+    {
+      "m1": -1,
+      "m2": 1,
+      "a1_x": 1.0,
+      "a2_x": 1.0,
+      "F1_x": -1.0,
+      "F2_x": 1.0,
+      "same_direction_accel": true,
+      "closing": false,
+      "separating": false,
+      "bondi_runaway": true,
+      "label": "derived"
+    },
+    {
+      "m1": -1,
+      "m2": -1,
+      "a1_x": -1.0,
+      "a2_x": 1.0,
+      "F1_x": 1.0,
+      "F2_x": -1.0,
+      "same_direction_accel": false,
+      "closing": false,
+      "separating": true,
+      "bondi_runaway": false,
+      "label": "derived"
+    }
+  ],
+  "conservation": {
+    "momentum": "P = \u03a3 m_i v_i conserved because F_ij = -F_ji even for signed m (WEP).",
+    "energy": "E = \u03a3 \u00bd m_i v_i\u00b2 - \u03a3_{i<j} G m_i m_j / r_ij  formally conserved; T can be negative.",
+    "bondi_energy_note": "For equal \u00b1m runaway at fixed separation d: V = +G m\u00b2/d constant; both |v| grow \u2192 T_+ = +\u00bd m v\u00b2 grows, T_- = -\u00bd m v\u00b2 falls; sum T = 0 always if |v+|\u2248|v-|. So E stays \u2248 +G m\u00b2/d. No contradiction with formal conservation; the 'free lunch' is that negative inertial mass converts force into opposite-sense KE.",
+    "label": "derived"
+  },
+  "poisson": {
+    "newtonian_limit": "\u2207\u00b2\u03a6 = 4\u03c0 G \u03c1, with \u03c1 allowed negative \u2192 \u03a6 has opposite curvature.",
+    "force_on_test_mass": "a = -\u2207\u03a6 for positive inertial/passive test mass.",
+    "negative_point_mass": "\u03a6 = -G(-|M|)/r = +G|M|/r  \u2192 repulsive for + test masses.",
+    "label": "derived (Newtonian limit of GR with signed \u03c1, weak field)."
+  },
+  "schwarzschild_M_neg": {
+    "horizon": "none (naked singularity)",
+    "g_tt_factor": "1 + 2G|M|/(c\u00b2 r) > 1 \u2200 r>0",
+    "geodesics": "repulsive for positive-energy timelike test particles",
+    "energy_conditions": {
+      "WEC": "violated (\u03c1 < 0)",
+      "NEC": "violated if \u03c1+p < 0 (true for dust p=0, \u03c1<0)",
+      "SEC": "violated",
+      "DEC": "violated"
+    },
+    "label": "literature / derived (standard GR)"
+  },
+  "non_wep": {
+    "note": "Non-WEP splits break F_ij=-F_ji unless active/passive paired carefully. Literature (Bondi) and this lab's N-body use WEP: mi=mp=ma=m_signed.",
+    "test_particle_in_positive_field": [
+      {
+        "test_inertial": 1,
+        "test_passive": 1,
+        "source_active": 1,
+        "a_x": -1.0,
+        "interpretation": "falls toward source"
+      },
+      {
+        "test_inertial": 1,
+        "test_passive": -1,
+        "source_active": 1,
+        "a_x": 1.0,
+        "interpretation": "accelerates away"
+      },
+      {
+        "test_inertial": -1,
+        "test_passive": 1,
+        "source_active": 1,
+        "a_x": 1.0,
+        "interpretation": "accelerates away"
+      },
+      {
+        "test_inertial": -1,
+        "test_passive": -1,
+        "source_active": 1,
+        "a_x": -1.0,
+        "interpretation": "falls toward source"
+      }
+    ],
+    "alpha_g_implication": "Alpha-g finds antihydrogen passive gravitational response to Earth is positive (falls down). Rules out antimatter as negative-passive-mass under Earth gravity.",
+    "label": "derived + literature"
+  },
+  "signatures": [
+    {
+      "id": "runaway_pair_accel",
+      "prediction": "Isolated \u00b1m pair accelerates at a = G|m|/d\u00b2 with fixed separation.",
+      "in_standard_model": false,
+      "already_known": true,
+      "already_excluded": "No laboratory \u00b1m pairs known; cosmological bulk runaway of galaxies at ~c excluded by Hubble\u2013Lema\u00eetre flow (Socas-Navarro 2019).",
+      "verdict": "already known (Bondi); cosmologically excluded at galactic scale",
+      "claim_label": "literature"
+    },
+    {
+      "id": "lensing_sign_flip",
+      "prediction": "Negative-mass lens diverges light (concave); produces demagnification / opposite shear relative to positive lens of equal |M|.",
+      "in_standard_model": false,
+      "already_known": true,
+      "already_excluded": "Strong/weak lensing surveys (e.g. HST, DES, KiDS) show positive-mass lensing consistent with baryons+DM; a dominant negative-mass lens population is constrained. Not a total exclusion of rare exotic objects, but no detection.",
+      "verdict": "already known theoretically; no positive detection; population excluded",
+      "claim_label": "literature / speculation (population bound)"
+    },
+    {
+      "id": "cosmo_bulk_runaway",
+      "prediction": "Mixed \u00b1 galaxies accelerate randomly toward ~c (Socas-Navarro).",
+      "in_standard_model": false,
+      "already_known": true,
+      "already_excluded": true,
+      "verdict": "already excluded by redshift\u2013distance relation",
+      "claim_label": "literature"
+    },
+    {
+      "id": "alpha_g_antimatter",
+      "prediction": "If antimatter = negative gravitational mass, antihydrogen falls UP.",
+      "in_standard_model": false,
+      "already_known": true,
+      "already_excluded": true,
+      "verdict": "EXCLUDED by Alpha-g 2023 (falls DOWN, a\u22480.75g)",
+      "claim_label": "literature (experiment)"
+    },
+    {
+      "id": "lab_plummer_stable_mixed",
+      "prediction": "Some mixed-sign N-body configs remain Lyapunov-stable >50 Tdyn.",
+      "in_standard_model": false,
+      "already_known": "partially (literature expects runaway dominance)",
+      "already_excluded": false,
+      "verdict": "THIS LAB'S NUMERICAL QUESTION (see nbody results)",
+      "claim_label": "numerical (to be filled)"
+    }
+  ],
+  "phase2_note": "Any QPU simulation of a signed-mass Hamiltonian tests the MODEL, not the existence of negative mass in nature."
+}

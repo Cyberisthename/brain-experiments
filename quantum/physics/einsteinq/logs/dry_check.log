@@ -1,0 +1,29 @@
+{
+  "backend": "ibm_fez",
+  "N": 4,
+  "A_sites": [
+    0,
+    1
+  ],
+  "configs": [
+    {
+      "kind": "rindler",
+      "kappa": 1.0
+    },
+    {
+      "kind": "flat",
+      "kappa": null
+    }
+  ],
+  "n_pubs": 6,
+  "shots_per_pub": 2048,
+  "total_shots": 12288,
+  "estimate_seconds": 6.6000000000000005,
+  "estimate_rate_sec_per_circuit_1024": 0.55,
+  "hard_cap_s": 40,
+  "floor_remaining_s": 90,
+  "shot_strategy": "sampler.options.default_shots ONLY; no per-pub tuples",
+  "timestamp_et": "2026-11-05T13:32:15.803044-05:00"
+}
+pub_tags: ['rindler_k1.0__Z', 'rindler_k1.0__XX_0_1', 'rindler_k1.0__YY_0_1', 'flat_J1.0__Z', 'flat_J1.0__XX_0_1', 'flat_J1.0__YY_0_1']
+[dry-check] OK — pass --execute to submit

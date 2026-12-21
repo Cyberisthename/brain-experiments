@@ -1,0 +1,372 @@
+{
+ "alpha": 0.0033333333333333335,
+ "means": {
+  "F-REAL-MemoryCapacity": [
+   8.840835990131316,
+   0.41001756593703576
+  ],
+  "F-REAL-NARMA10_NRMSE": [
+   0.5041579062595158,
+   0.025641980940816506
+  ],
+  "F-REAL-T0_MSE": [
+   0.062042933684789775,
+   0.010665027273578598
+  ],
+  "F-ER-MemoryCapacity": [
+   4.241178443797348,
+   0.3263742427973215
+  ],
+  "F-ER-NARMA10_NRMSE": [
+   0.4651723380986304,
+   0.04310495950116922
+  ],
+  "F-ER-T0_MSE": [
+   0.03549137897663009,
+   0.002371721995691791
+  ],
+  "F-DEG-MemoryCapacity": [
+   6.48547343304714,
+   0.6430827682175827
+  ],
+  "F-DEG-NARMA10_NRMSE": [
+   0.44266009908483106,
+   0.03725580339525305
+  ],
+  "F-DEG-T0_MSE": [
+   0.04283325183080045,
+   0.009087119205141055
+  ],
+  "M-REAL-MemoryCapacity": [
+   8.506821626392515,
+   0.42852191357276226
+  ],
+  "M-REAL-NARMA10_NRMSE": [
+   0.5136313346856136,
+   0.023439151097518655
+  ],
+  "M-REAL-T0_MSE": [
+   0.06717965385888251,
+   0.012881179733480668
+  ],
+  "M-ER-MemoryCapacity": [
+   4.398543849657605,
+   0.899427839755542
+  ],
+  "M-ER-NARMA10_NRMSE": [
+   0.46845127299997763,
+   0.05171226771310272
+  ],
+  "M-ER-T0_MSE": [
+   0.03560915827459174,
+   0.012052236141154384
+  ],
+  "M-DEG-MemoryCapacity": [
+   5.945874292516007,
+   0.7033903827875976
+  ],
+  "M-DEG-NARMA10_NRMSE": [
+   0.44190164670642645,
+   0.03684554767422803
+  ],
+  "M-DEG-T0_MSE": [
+   0.04811878762242897,
+   0.00918154655556509
+  ],
+  "MT-REAL-MemoryCapacity": [
+   8.488496870130804,
+   0.42683393398605596
+  ],
+  "MT-REAL-NARMA10_NRMSE": [
+   0.5141302524429265,
+   0.0234379404372912
+  ],
+  "MT-REAL-T0_MSE": [
+   0.06717993578499047,
+   0.012840164446975305
+  ],
+  "MT-ER-MemoryCapacity": [
+   4.1254031292065925,
+   0.2909048057639181
+  ],
+  "MT-ER-NARMA10_NRMSE": [
+   0.4725686487305372,
+   0.04923058097414771
+  ],
+  "MT-ER-T0_MSE": [
+   0.03767779643748294,
+   0.008197524213597325
+  ],
+  "MT-DEG-MemoryCapacity": [
+   6.19681387633396,
+   0.6203143683128486
+  ],
+  "MT-DEG-NARMA10_NRMSE": [
+   0.4373951193194387,
+   0.033452747174388196
+  ],
+  "MT-DEG-T0_MSE": [
+   0.05150015597260454,
+   0.013490145572695223
+  ]
+ },
+ "repro": {
+  "REAL-MemoryCapacity": {
+   "now": 8.840835990131316,
+   "round1": 8.84,
+   "rel": 9.456901937965334e-05,
+   "ok": true
+  },
+  "ER-MemoryCapacity": {
+   "now": 4.241178443797348,
+   "round1": 4.27,
+   "rel": -0.006749778970176035,
+   "ok": true
+  },
+  "DEG-MemoryCapacity": {
+   "now": 6.48547343304714,
+   "round1": 6.53,
+   "rel": -0.0068187698243277195,
+   "ok": true
+  },
+  "REAL-NARMA10_NRMSE": {
+   "now": 0.5041579062595158,
+   "round1": 0.504,
+   "rel": 0.00031330607046786696,
+   "ok": true
+  },
+  "ER-NARMA10_NRMSE": {
+   "now": 0.4651723380986304,
+   "round1": 0.466,
+   "rel": -0.0017760985007931884,
+   "ok": true
+  },
+  "DEG-NARMA10_NRMSE": {
+   "now": 0.44266009908483106,
+   "round1": 0.443,
+   "rel": -0.0007672706888689484,
+   "ok": true
+  },
+  "REAL-T0_MSE": {
+   "now": 0.062042933684789775,
+   "round1": 0.062,
+   "rel": 0.0006924787869317939,
+   "ok": true
+  },
+  "ER-T0_MSE": {
+   "now": 0.03549137897663009,
+   "round1": 0.0356,
+   "rel": -0.003051152341851271,
+   "ok": true
+  },
+  "DEG-T0_MSE": {
+   "now": 0.04283325183080045,
+   "round1": 0.043,
+   "rel": -0.0038778643999893836,
+   "ok": true
+  }
+ },
+ "tests": {
+  "M": {
+   "H1 MC REAL>ER": {
+    "p": 3.6584553538971e-05,
+    "dir_ok": true,
+    "pass_": true
+   },
+   "H1 MC REAL>DEG": {
+    "p": 4.6948725649538774e-05,
+    "dir_ok": true,
+    "pass_": true
+   },
+   "H2 NARMA10_NRMSE REAL worse than ER": {
+    "p": 0.03508911609404786,
+    "dir_ok": true,
+    "pass_": false
+   },
+   "H2 NARMA10_NRMSE REAL worse than DEG": {
+    "p": 0.0003080447056277469,
+    "dir_ok": true,
+    "pass_": true
+   },
+   "H2 T0_MSE REAL worse than ER": {
+    "p": 0.0001961614737065427,
+    "dir_ok": true,
+    "pass_": true
+   },
+   "H2 T0_MSE REAL worse than DEG": {
+    "p": 0.0011061781840807242,
+    "dir_ok": true,
+    "pass_": true
+   },
+   "H3 MemoryCapacity REAL/ER ratio M vs F": {
+    "p": 0.40250382378200356,
+    "median_male": 2.034745893277801,
+    "median_female": 2.089103349024063,
+    "rel_diff": -0.026019514913733423,
+    "meaningful": false
+   },
+   "H3 MemoryCapacity REAL/DEG ratio M vs F": {
+    "p": 0.28547630885188247,
+    "median_male": 1.441814332928654,
+    "median_female": 1.392012147650946,
+    "rel_diff": 0.03577711973401263,
+    "meaningful": false
+   },
+   "H3 NARMA10_NRMSE REAL/ER ratio M vs F": {
+    "p": 0.5443701458566098,
+    "median_male": 1.1236195039092851,
+    "median_female": 1.0876552575334166,
+    "rel_diff": 0.03306585071581243,
+    "meaningful": false
+   },
+   "H3 NARMA10_NRMSE REAL/DEG ratio M vs F": {
+    "p": 0.3123214216762161,
+    "median_male": 1.1883163397031669,
+    "median_female": 1.1474543950376674,
+    "rel_diff": 0.03561095311692805,
+    "meaningful": false
+   },
+   "H3 T0_MSE REAL/ER ratio M vs F": {
+    "p": 0.40250382378200356,
+    "median_male": 1.9146475668608667,
+    "median_female": 1.8056967492273481,
+    "rel_diff": 0.06033727295579297,
+    "meaningful": false
+   },
+   "H3 T0_MSE REAL/DEG ratio M vs F": {
+    "p": 0.7074539677020747,
+    "median_male": 1.3813421995784003,
+    "median_female": 1.5318745555416595,
+    "rel_diff": -0.09826676435005612,
+    "meaningful": false
+   },
+   "H4 MemoryCapacity REAL M vs F": {
+    "p": 0.09987740276926416,
+    "median_male": 8.499004437050266,
+    "median_female": 8.735406117117593,
+    "rel_diff": -0.027062471612405433,
+    "meaningful": false
+   },
+   "H4 NARMA10_NRMSE REAL M vs F": {
+    "p": 0.1748533068932927,
+    "median_male": 0.5083043445547004,
+    "median_female": 0.49435329738027145,
+    "rel_diff": 0.028220803316898684,
+    "meaningful": false
+   },
+   "H4 T0_MSE REAL M vs F": {
+    "p": 0.3123214216762161,
+    "median_male": 0.065566531182019,
+    "median_female": 0.06255947432992029,
+    "rel_diff": 0.04806716943049059,
+    "meaningful": false
+   }
+  },
+  "MT": {
+   "H1 MC REAL>ER": {
+    "p": 3.6584553538971e-05,
+    "dir_ok": true,
+    "pass_": true
+   },
+   "H1 MC REAL>DEG": {
+    "p": 3.6584553538971e-05,
+    "dir_ok": true,
+    "pass_": true
+   },
+   "H2 NARMA10_NRMSE REAL worse than ER": {
+    "p": 0.040404119588223694,
+    "dir_ok": true,
+    "pass_": false
+   },
+   "H2 NARMA10_NRMSE REAL worse than DEG": {
+    "p": 0.00015579589308788297,
+    "dir_ok": true,
+    "pass_": true
+   },
+   "H2 T0_MSE REAL worse than ER": {
+    "p": 6.0057602968049e-05,
+    "dir_ok": true,
+    "pass_": true
+   },
+   "H2 T0_MSE REAL worse than DEG": {
+    "p": 0.010193104991108252,
+    "dir_ok": true,
+    "pass_": false
+   },
+   "H3 MemoryCapacity REAL/ER ratio M vs F": {
+    "p": 0.8852339144732017,
+    "median_male": 2.0793128409208217,
+    "median_female": 2.089103349024063,
+    "rel_diff": -0.004686464222947677,
+    "meaningful": false
+   },
+   "H3 MemoryCapacity REAL/DEG ratio M vs F": {
+    "p": 0.8398599725400034,
+    "median_male": 1.3595773586771656,
+    "median_female": 1.392012147650946,
+    "rel_diff": -0.02330065080862611,
+    "meaningful": false
+   },
+   "H3 NARMA10_NRMSE REAL/ER ratio M vs F": {
+    "p": 0.8852339144732017,
+    "median_male": 1.108153705420598,
+    "median_female": 1.0876552575334166,
+    "rel_diff": 0.018846456857725145,
+    "meaningful": false
+   },
+   "H3 NARMA10_NRMSE REAL/DEG ratio M vs F": {
+    "p": 0.15721275334000387,
+    "median_male": 1.1928488967453479,
+    "median_female": 1.1474543950376674,
+    "rel_diff": 0.03956105088271528,
+    "meaningful": false
+   },
+   "H3 T0_MSE REAL/ER ratio M vs F": {
+    "p": 0.8852339144732017,
+    "median_male": 1.8180826801451138,
+    "median_female": 1.8056967492273481,
+    "rel_diff": 0.006859363801294725,
+    "meaningful": false
+   },
+   "H3 T0_MSE REAL/DEG ratio M vs F": {
+    "p": 0.43573066003173655,
+    "median_male": 1.3324959347331728,
+    "median_female": 1.5318745555416595,
+    "rel_diff": -0.1301533601999074,
+    "meaningful": false
+   },
+   "H4 MemoryCapacity REAL M vs F": {
+    "p": 0.053097957285583426,
+    "median_male": 8.481914165349666,
+    "median_female": 8.735406117117593,
+    "rel_diff": -0.02901890860817486,
+    "meaningful": false
+   },
+   "H4 NARMA10_NRMSE REAL M vs F": {
+    "p": 0.1748533068932927,
+    "median_male": 0.5087605515690372,
+    "median_female": 0.49435329738027145,
+    "rel_diff": 0.02914363930637094,
+    "meaningful": false
+   },
+   "H4 T0_MSE REAL M vs F": {
+    "p": 0.3123214216762161,
+    "median_male": 0.0656304546378301,
+    "median_female": 0.06255947432992029,
+    "rel_diff": 0.049088972386730136,
+    "meaningful": false
+   }
+  }
+ },
+ "verdict_signature": {
+  "M": [
+   "replicates",
+   3
+  ],
+  "MT": [
+   "partial",
+   2
+  ]
+ },
+ "verdict_sexdiff": "no evidence of a sex difference beyond wiring density"
+}

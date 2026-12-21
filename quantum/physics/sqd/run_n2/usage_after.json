@@ -1,0 +1,15 @@
+{
+ "instance_id": "[REDACTED_INSTANCE_CRN]",
+ "plan_id": "[REDACTED]",
+ "usage_consumed_seconds": 297,
+ "usage_consumed_ru": 4.812875,
+ "usage_period": {
+  "start_time": "2026-10-15T14:57:51.261Z",
+  "end_time": "2026-11-12T14:57:51.261Z"
+ },
+ "usage_limit_seconds": 600,
+ "usage_limit_ru": 10,
+ "usage_limit_reached": false,
+ "usage_remaining_seconds": 303,
+ "usage_remaining_ru": 5.187125
+}

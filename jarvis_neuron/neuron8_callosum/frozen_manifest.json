@@ -1,0 +1,19 @@
+{
+  "frozen_at": "2026-11-06T08:16:45.450685-05:00",
+  "zone": "America/New_York",
+  "sha256": {
+    "PREREG.md": "9c82c8376de312611082dea86a1517040c71ce7d741483b84049d1f9c8ecf93d",
+    "prereg_lock.json": "0e95ec84cb93a9f0f73def426f012221bf497386c28e7c7beed6eb755219fae6",
+    "RESEARCH.md": "920813a4af7d0f58ad638a2c6469ccc4037bdc6c6ba1914907d5b15f0feb2277",
+    "cards.json": "92306295cd704945e523904da0c72386fcac089617494dd25a834893e2654148",
+    "facts.json": "8269d63297cb33d7f8a33c89c77f076a9189bec020f3137790983260714a87c5",
+    "questions.json": "545f855b21f0cfaf0d2a019952a658c7720efb18602eed81b768baeec2b10fa1",
+    "partition.json": "cdc326605b727af56e737f4d2896e117ca6bbc4c6d8147ee98e60c63ea16cd06",
+    "dataset_audit.json": "451e81400c7fd25051b1cc244040f57dd414cac46f989082b2af7b202f2ab764",
+    "settings.json": "154f71e21d2e383082145d301e1272c3c7f85ca40dd4d360fa9e5a0ab3797b00",
+    "n7_hsr_frozen.py": "d0e48b03196811c020d8fbd9493b2ab7f629fa56d8a17fb7f552f06c32f46f6e",
+    "system.py": "5bcdef0b4fd3d8fbda724739a35ec9375344e1c2a323045e7611257450603192",
+    "build_dataset.py": "ad05006e298bad21f05029fffe99737846661e7ebdf601db999779e8348eecd4",
+    "run_experiment.py": "956e6d8aba0bf949bea19b321be2af3cc39a1e71be34746791f5dfe6cce9f830"
+  }
+}

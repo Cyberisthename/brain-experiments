@@ -1,0 +1,22 @@
+{
+  "backend": "ibm_marrakesh",
+  "noise_model_basis_gates": [
+    "cz",
+    "delay",
+    "id",
+    "if_else",
+    "measure",
+    "measure_2",
+    "measure_reset",
+    "measure_reset_2",
+    "reset",
+    "reset_2",
+    "rz",
+    "sx",
+    "x",
+    "xslow"
+  ],
+  "to_dict_keys": [
+    "errors"
+  ]
+}

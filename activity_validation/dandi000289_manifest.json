@@ -1,0 +1,1991 @@
+[
+ {
+  "path": "sub-30/sub-30_ses-20210617T105517_behavior+ophys.nwb",
+  "size": 112946951,
+  "asset_id": "4031956b-e241-4979-94ce-f26b49dea30b",
+  "sha256": "0ed6d52a4a5a66f3655930bb125fbb90bad847005be1db71de0979607a9a9e3c",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/354/aae/354aae15-0c83-4423-b734-8ff6a28bcf02",
+  "download": "https://api.dandiarchive.org/api/assets/4031956b-e241-4979-94ce-f26b49dea30b/download/",
+  "subject": "30"
+ },
+ {
+  "path": "sub-30/sub-30_ses-20210617T105015_behavior+ophys.nwb",
+  "size": 113044498,
+  "asset_id": "463a28e7-a200-4195-afe8-f110e3f6bb99",
+  "sha256": "c2dbdf1383ee3b1ff292f895aab3cd315aec4d1b411a18f461144b3f8a5fbbe1",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/b38/a68/b38a68e6-a260-4c30-8e12-cc3f4826c350",
+  "download": "https://api.dandiarchive.org/api/assets/463a28e7-a200-4195-afe8-f110e3f6bb99/download/",
+  "subject": "30"
+ },
+ {
+  "path": "sub-30/sub-30_ses-20210617T104924_behavior+ophys.nwb",
+  "size": 113052488,
+  "asset_id": "15acb3ab-2355-4baf-8d0e-fcae59b85fdd",
+  "sha256": "7e51b8a8f0cad74c24a4220d9fef804d1db494955b0654e6b909287e0d40634b",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/650/8b6/6508b6c4-7b33-4e50-bafd-10575c61d34b",
+  "download": "https://api.dandiarchive.org/api/assets/15acb3ab-2355-4baf-8d0e-fcae59b85fdd/download/",
+  "subject": "30"
+ },
+ {
+  "path": "sub-30/sub-30_ses-20210617T105106_behavior+ophys.nwb",
+  "size": 113100205,
+  "asset_id": "7c4c4449-756e-4d89-b5c6-8d3b40555654",
+  "sha256": "63bd0059157884b29f358f3ce3b3abee9a3c9e6927f523bccaca542c7f5be658",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/509/8db/5098db94-cba3-4456-a8dc-695ff7e1e876",
+  "download": "https://api.dandiarchive.org/api/assets/7c4c4449-756e-4d89-b5c6-8d3b40555654/download/",
+  "subject": "30"
+ },
+ {
+  "path": "sub-30/sub-30_ses-20210617T105249_behavior+ophys.nwb",
+  "size": 113154411,
+  "asset_id": "0f6bd994-bf88-4dbf-89c2-55fc10a75720",
+  "sha256": "1af6db19f475fe63a38dd85a18e93e83e7ed35c9eb667b066e8b7ca221be8d5c",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/5f7/208/5f7208b8-c2f0-43dc-bb2d-c987f68c3f36",
+  "download": "https://api.dandiarchive.org/api/assets/0f6bd994-bf88-4dbf-89c2-55fc10a75720/download/",
+  "subject": "30"
+ },
+ {
+  "path": "sub-30/sub-30_ses-20210617T105338_behavior+ophys.nwb",
+  "size": 113200914,
+  "asset_id": "aae4bbf4-416b-4735-99e4-02c45f983867",
+  "sha256": "746f3d3bf0b52aec21f3dc14196de8b7163235b5a57e7fd0e21ea153d55007a1",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/032/eb7/032eb711-8a39-4b7f-a927-c9e5e94b9dae",
+  "download": "https://api.dandiarchive.org/api/assets/aae4bbf4-416b-4735-99e4-02c45f983867/download/",
+  "subject": "30"
+ },
+ {
+  "path": "sub-30/sub-30_ses-20210617T105610_behavior+ophys.nwb",
+  "size": 113317734,
+  "asset_id": "8aa9e30c-63b9-400e-b815-8d627855351b",
+  "sha256": "c2ab374a117cdd31955177083c08f7c69a292a2d0b6dae675a4f1d847e260e9d",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/15e/de6/15ede697-0bb2-43ef-9bf7-32a6a2fbcede",
+  "download": "https://api.dandiarchive.org/api/assets/8aa9e30c-63b9-400e-b815-8d627855351b/download/",
+  "subject": "30"
+ },
+ {
+  "path": "sub-30/sub-30_ses-20210617T105157_behavior+ophys.nwb",
+  "size": 113359345,
+  "asset_id": "78dc49b6-bf28-4052-a280-645a6cfa116a",
+  "sha256": "a7907e3e9ba3f091bd9999adbb1e6ec9347367cde583b4b9b4d1a6f0f9a1f232",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/357/739/357739f1-21fd-47c8-b323-83a23aca5aef",
+  "download": "https://api.dandiarchive.org/api/assets/78dc49b6-bf28-4052-a280-645a6cfa116a/download/",
+  "subject": "30"
+ },
+ {
+  "path": "sub-30/sub-30_ses-20210617T105701_behavior+ophys.nwb",
+  "size": 113511372,
+  "asset_id": "81d6ec43-da54-4dca-9d38-b6035761e695",
+  "sha256": "f9289d4b2386f416e1404d63debe2f2162f2f23fe16c01a660e1f358c6d06e88",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/1c9/d15/1c9d155a-7bb3-4fe6-9af3-98b292bb2569",
+  "download": "https://api.dandiarchive.org/api/assets/81d6ec43-da54-4dca-9d38-b6035761e695/download/",
+  "subject": "30"
+ },
+ {
+  "path": "sub-30/sub-30_ses-20210617T105428_behavior+ophys.nwb",
+  "size": 113748213,
+  "asset_id": "b8027949-e1e1-4d31-9479-e1a2a9bd7353",
+  "sha256": "46765bf6fa44e917d8be214391396e0f3463f5d9da604a9037ff6a73a38822ed",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/547/7b8/5477b875-462a-41ad-a0bf-32803a8cf174",
+  "download": "https://api.dandiarchive.org/api/assets/b8027949-e1e1-4d31-9479-e1a2a9bd7353/download/",
+  "subject": "30"
+ },
+ {
+  "path": "sub-62/sub-62_ses-20210609T150138_behavior+ophys.nwb",
+  "size": 114654779,
+  "asset_id": "6ecc8a26-0294-4a83-b7ca-8b02c936686e",
+  "sha256": "a41f486421a90ce8c31f0fbb7e64dd7d85e31954ad1cce7a6c5af331e3430e7b",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/7c6/b98/7c6b9844-ed4c-42a5-9bb6-33482b90fe1e",
+  "download": "https://api.dandiarchive.org/api/assets/6ecc8a26-0294-4a83-b7ca-8b02c936686e/download/",
+  "subject": "62"
+ },
+ {
+  "path": "sub-62/sub-62_ses-20210609T150435_behavior+ophys.nwb",
+  "size": 114825893,
+  "asset_id": "a093b99d-1c10-412a-8263-340b5f4ee016",
+  "sha256": "8a9c132ba8e884b08988d2b2c6994dc659a0a6872b96e88305a7cf518111065e",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/20c/2c3/20c2c3ea-6789-4c0f-b06e-25b78e904048",
+  "download": "https://api.dandiarchive.org/api/assets/a093b99d-1c10-412a-8263-340b5f4ee016/download/",
+  "subject": "62"
+ },
+ {
+  "path": "sub-62/sub-62_ses-20210609T145855_behavior+ophys.nwb",
+  "size": 114834912,
+  "asset_id": "694ef25c-603a-4268-93d3-e4b6ae7dfa30",
+  "sha256": "8da1ed833cbfddc3207bc4f5ae0683942dc701071ca82b2ca4a513ff96e7a12a",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/f52/5a7/f525a704-3202-4b8a-bf22-11b8fa274c8f",
+  "download": "https://api.dandiarchive.org/api/assets/694ef25c-603a-4268-93d3-e4b6ae7dfa30/download/",
+  "subject": "62"
+ },
+ {
+  "path": "sub-62/sub-62_ses-20210609T150344_behavior+ophys.nwb",
+  "size": 115083252,
+  "asset_id": "f6a1f31e-4167-46b6-b77f-22d18eb4459b",
+  "sha256": "8d5d1634d04387a1d09463a104def8390f95f0586feb8afc4e9d7082feeb3a7d",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/cd6/9eb/cd69ebd5-83a1-4a1f-86e4-919cbbb0bd34",
+  "download": "https://api.dandiarchive.org/api/assets/f6a1f31e-4167-46b6-b77f-22d18eb4459b/download/",
+  "subject": "62"
+ },
+ {
+  "path": "sub-62/sub-62_ses-20210609T145945_behavior+ophys.nwb",
+  "size": 115138026,
+  "asset_id": "7395aae5-46ca-4ff7-8b74-c852db722292",
+  "sha256": "6ba42f95f6984d6ddd5b1310cce5d8bef23945bc4ed296c3f01308e6bd51c343",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/c41/f89/c41f8979-4b9e-4cb3-a0b4-ff519116523b",
+  "download": "https://api.dandiarchive.org/api/assets/7395aae5-46ca-4ff7-8b74-c852db722292/download/",
+  "subject": "62"
+ },
+ {
+  "path": "sub-62/sub-62_ses-20210609T150524_behavior+ophys.nwb",
+  "size": 115262207,
+  "asset_id": "ba99842a-7156-472e-9c6d-ca02c97959e6",
+  "sha256": "12fa9a324cb237e7154f77aadc3d00df37fb2dca31eeefa9f8c550fc698c1a3b",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/215/cd7/215cd745-6fe6-43da-b6d4-e491f9d15245",
+  "download": "https://api.dandiarchive.org/api/assets/ba99842a-7156-472e-9c6d-ca02c97959e6/download/",
+  "subject": "62"
+ },
+ {
+  "path": "sub-62/sub-62_ses-20210609T145805_behavior+ophys.nwb",
+  "size": 115274599,
+  "asset_id": "646a7525-37e6-4961-90d0-a5722f349c99",
+  "sha256": "e86e29c7d22bd7975de9695f84e4208e170076781fe9d8e9336966784c2694f6",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/f71/6a9/f716a93d-51c3-4d83-a8fc-b3f14089801a",
+  "download": "https://api.dandiarchive.org/api/assets/646a7525-37e6-4961-90d0-a5722f349c99/download/",
+  "subject": "62"
+ },
+ {
+  "path": "sub-62/sub-62_ses-20210609T150043_behavior+ophys.nwb",
+  "size": 115387209,
+  "asset_id": "5d0fd484-0b5d-4702-b36c-37d89de3ad88",
+  "sha256": "b319f834f41950143c21298fd7783309132aabd14a35eef948a5da286985d08a",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/c37/ef1/c37ef161-1dbd-40e7-a360-e1f333d41d2c",
+  "download": "https://api.dandiarchive.org/api/assets/5d0fd484-0b5d-4702-b36c-37d89de3ad88/download/",
+  "subject": "62"
+ },
+ {
+  "path": "sub-62/sub-62_ses-20210609T150706_behavior+ophys.nwb",
+  "size": 115997264,
+  "asset_id": "4e63b11e-7dd2-4e08-971b-3c44add4e086",
+  "sha256": "65224c6cd339d84ecf49cfce05b6135ab549fa46cf290cc836cc88e5ac88b9d5",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/ba1/b17/ba1b1779-f457-4b0b-bbc3-a6e5d91a62d7",
+  "download": "https://api.dandiarchive.org/api/assets/4e63b11e-7dd2-4e08-971b-3c44add4e086/download/",
+  "subject": "62"
+ },
+ {
+  "path": "sub-62/sub-62_ses-20210609T150615_behavior+ophys.nwb",
+  "size": 116202320,
+  "asset_id": "ff750cb4-a190-448d-ad0b-47ac7873cff8",
+  "sha256": "4b72741f44617ce2d020c6f42028e8dd0678759d1b7b0b0b411ada422dddcc3c",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/812/be6/812be61c-607f-4f88-9c70-50706593c345",
+  "download": "https://api.dandiarchive.org/api/assets/ff750cb4-a190-448d-ad0b-47ac7873cff8/download/",
+  "subject": "62"
+ },
+ {
+  "path": "sub-65/sub-65_ses-20210615T105558_behavior+ophys.nwb",
+  "size": 117031522,
+  "asset_id": "ac4d2be8-5fbd-45aa-887e-bddbf2cb94cf",
+  "sha256": "77b969ef4b569801a684a96b717a530d43997c5c29b967318170278483ca9ec8",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/58c/fd2/58cfd2a5-d4ce-49b0-b9d5-2bb87641ae34",
+  "download": "https://api.dandiarchive.org/api/assets/ac4d2be8-5fbd-45aa-887e-bddbf2cb94cf/download/",
+  "subject": "65"
+ },
+ {
+  "path": "sub-65/sub-65_ses-20210615T105734_behavior+ophys.nwb",
+  "size": 117148173,
+  "asset_id": "fdb75d4f-2c9f-49ed-9ee6-f284a332fa71",
+  "sha256": "bb7176547c05c56c4ceea7ad8aa3327c2f511593c30cb59480d844052af7bede",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/ec5/e1e/ec5e1ee9-7b8a-41fc-aa6b-b741f9482e9d",
+  "download": "https://api.dandiarchive.org/api/assets/fdb75d4f-2c9f-49ed-9ee6-f284a332fa71/download/",
+  "subject": "65"
+ },
+ {
+  "path": "sub-65/sub-65_ses-20210615T105823_behavior+ophys.nwb",
+  "size": 117200544,
+  "asset_id": "0dc7f63c-bebf-40f2-8c58-ee66cee964fe",
+  "sha256": "9f70add6e917e49339801c3f8d71f65ea8110dd91f24791216a7de465d4e7db6",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/dd0/57d/dd057dae-7647-4026-b9f4-7301118eebbe",
+  "download": "https://api.dandiarchive.org/api/assets/0dc7f63c-bebf-40f2-8c58-ee66cee964fe/download/",
+  "subject": "65"
+ },
+ {
+  "path": "sub-65/sub-65_ses-20210615T105646_behavior+ophys.nwb",
+  "size": 117241254,
+  "asset_id": "e527bbe3-3020-4888-8035-1666b9a74d2b",
+  "sha256": "01ee98bcb379844c1718aeb61a1411874258225d58c1d89e7882cc2063927428",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/505/1ec/5051ecfe-3550-4f38-875b-3fac299d06a2",
+  "download": "https://api.dandiarchive.org/api/assets/e527bbe3-3020-4888-8035-1666b9a74d2b/download/",
+  "subject": "65"
+ },
+ {
+  "path": "sub-65/sub-65_ses-20210615T105510_behavior+ophys.nwb",
+  "size": 117424831,
+  "asset_id": "35c4b45a-c8e8-47e3-abc4-9226d62dad53",
+  "sha256": "64aaee94ee9831c4e81b9e3cebc32af409c0c6fd9bcd928ed33c13db589896d9",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/953/698/9536985d-f646-41d7-8360-37bf6e0eb353",
+  "download": "https://api.dandiarchive.org/api/assets/35c4b45a-c8e8-47e3-abc4-9226d62dad53/download/",
+  "subject": "65"
+ },
+ {
+  "path": "sub-65/sub-65_ses-20210615T105242_behavior+ophys.nwb",
+  "size": 117432921,
+  "asset_id": "2bfe754c-6001-4c33-a008-86c751a3d26c",
+  "sha256": "75490e43ce3d59c4e47b59885bb839d1f908411b0bfa97052e814f88c98b7bfd",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/3c2/5ba/3c25ba95-abf6-4589-ad55-b3944d035114",
+  "download": "https://api.dandiarchive.org/api/assets/2bfe754c-6001-4c33-a008-86c751a3d26c/download/",
+  "subject": "65"
+ },
+ {
+  "path": "sub-65/sub-65_ses-20210615T105332_behavior+ophys.nwb",
+  "size": 117505214,
+  "asset_id": "00280815-0824-46e0-855d-11070ca29868",
+  "sha256": "f694cbb45614e5568c61cd9106b0cf454135c7c4571974476d02cfa0b2fef0d7",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/753/7de/7537de62-8f56-411c-9a51-3d30c8f94328",
+  "download": "https://api.dandiarchive.org/api/assets/00280815-0824-46e0-855d-11070ca29868/download/",
+  "subject": "65"
+ },
+ {
+  "path": "sub-65/sub-65_ses-20210615T105153_behavior+ophys.nwb",
+  "size": 117547123,
+  "asset_id": "0363d198-bb61-4f90-95b3-2600bd6ed0a7",
+  "sha256": "1f6f3c1dda91af56c5b0bcd1afa82b7fbfb3a7c2358fad36b5ec585b17309260",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/9a7/d0a/9a7d0a55-a6b0-4db6-91c8-67ff5d520f6a",
+  "download": "https://api.dandiarchive.org/api/assets/0363d198-bb61-4f90-95b3-2600bd6ed0a7/download/",
+  "subject": "65"
+ },
+ {
+  "path": "sub-65/sub-65_ses-20210615T105421_behavior+ophys.nwb",
+  "size": 117586695,
+  "asset_id": "eb64f6db-3515-4efa-9afe-4fe82be8eef5",
+  "sha256": "e4464b650a892dd36e3b7d23ce5a1da37a538f5cc9376421f2420636eee5bf42",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/085/c31/085c3109-2891-440c-81b4-22613f031902",
+  "download": "https://api.dandiarchive.org/api/assets/eb64f6db-3515-4efa-9afe-4fe82be8eef5/download/",
+  "subject": "65"
+ },
+ {
+  "path": "sub-65/sub-65_ses-20210615T104923_behavior+ophys.nwb",
+  "size": 117677081,
+  "asset_id": "37a54d90-aaa3-47f8-b7ea-1d4cd9da9439",
+  "sha256": "1e73393c10b00d0c2cbb8fed7a316724003f612d2d09deaa320a6b83dcf31df3",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/23f/712/23f71236-5548-4737-b757-e7ee6c34ab9c",
+  "download": "https://api.dandiarchive.org/api/assets/37a54d90-aaa3-47f8-b7ea-1d4cd9da9439/download/",
+  "subject": "65"
+ },
+ {
+  "path": "sub-65/sub-65_ses-20210615T105101_behavior+ophys.nwb",
+  "size": 117693059,
+  "asset_id": "53803640-1a4c-45f4-aa13-f907dea2474a",
+  "sha256": "4d318a4f9f7158f5043c4f22d1279274b116c351b7af81420475f924335d0660",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/089/a20/089a20c4-7a8e-49da-9afc-6bc882dd8b95",
+  "download": "https://api.dandiarchive.org/api/assets/53803640-1a4c-45f4-aa13-f907dea2474a/download/",
+  "subject": "65"
+ },
+ {
+  "path": "sub-65/sub-65_ses-20210615T105013_behavior+ophys.nwb",
+  "size": 117893168,
+  "asset_id": "1e372f40-d526-432d-ae1b-ccb2304eb840",
+  "sha256": "59d3b868f8ea047e99a1129d009a8ba785521f1a6def76aad09cf044a8d5a1d9",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/63e/042/63e04237-6869-4f08-a524-a5ba623ccd4d",
+  "download": "https://api.dandiarchive.org/api/assets/1e372f40-d526-432d-ae1b-ccb2304eb840/download/",
+  "subject": "65"
+ },
+ {
+  "path": "sub-65/sub-65_ses-20210615T104834_behavior+ophys.nwb",
+  "size": 117898103,
+  "asset_id": "f8b6e69b-d29b-4602-82cf-6b9ad0948379",
+  "sha256": "815a3e41872b251f5843f1c906862c6add8f5db1b6655d1e0464a4cc02a93837",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/61c/943/61c943a2-b9c5-4753-8258-571da408c41f",
+  "download": "https://api.dandiarchive.org/api/assets/f8b6e69b-d29b-4602-82cf-6b9ad0948379/download/",
+  "subject": "65"
+ },
+ {
+  "path": "sub-65/sub-65_ses-20210615T104742_behavior+ophys.nwb",
+  "size": 117963373,
+  "asset_id": "1b547977-0662-43d5-90a0-573a4fb64d35",
+  "sha256": "fce28edd6c19949cdebd9060089cf77d7a812b5b05393ee381949f9d30af1f31",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/784/11b/78411bb6-345d-4d02-a85e-777427f3693a",
+  "download": "https://api.dandiarchive.org/api/assets/1b547977-0662-43d5-90a0-573a4fb64d35/download/",
+  "subject": "65"
+ },
+ {
+  "path": "sub-63/sub-63_ses-20210614T114700_behavior+ophys.nwb",
+  "size": 125325014,
+  "asset_id": "144b1394-73aa-4fdf-88ed-c409281c5c95",
+  "sha256": "31be072edb028c976e9d62005874a8183faa47f239ad5c5ddacdc2cc2b736e7b",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/d26/f36/d26f3689-a7e1-4415-8fca-77908f3f1a8f",
+  "download": "https://api.dandiarchive.org/api/assets/144b1394-73aa-4fdf-88ed-c409281c5c95/download/",
+  "subject": "63"
+ },
+ {
+  "path": "sub-64/sub-64_ses-20210615T094729_behavior+ophys.nwb",
+  "size": 125673357,
+  "asset_id": "804febd5-31b1-4125-9512-a5478f6cea42",
+  "sha256": "1d740e01168c39f482af393f47027beb71b04fbf6c4442b9e31b99030d45cad4",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/571/dd1/571dd138-e30f-446e-b8e9-1a59458bad65",
+  "download": "https://api.dandiarchive.org/api/assets/804febd5-31b1-4125-9512-a5478f6cea42/download/",
+  "subject": "64"
+ },
+ {
+  "path": "sub-63/sub-63_ses-20210614T114813_behavior+ophys.nwb",
+  "size": 125697876,
+  "asset_id": "85a1f9be-c68b-471f-ad29-1ac88a33734a",
+  "sha256": "24431f4f8a85b3c57e1960d10067aa0c9add7ec9551f2b8e267aa511fb0178b8",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/aba/ce5/abace59a-2d5d-4341-8f24-483df7f9d414",
+  "download": "https://api.dandiarchive.org/api/assets/85a1f9be-c68b-471f-ad29-1ac88a33734a/download/",
+  "subject": "63"
+ },
+ {
+  "path": "sub-63/sub-63_ses-20210614T114147_behavior+ophys.nwb",
+  "size": 125817298,
+  "asset_id": "b21273e1-05e5-4617-a83f-040321833d45",
+  "sha256": "caf46fdf8a546f5f0940d2db9a732a05c25d27579f0bb5fc027e883240fe1f01",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/278/51c/27851c9e-e248-4a3e-a39e-a6f5caf6473c",
+  "download": "https://api.dandiarchive.org/api/assets/b21273e1-05e5-4617-a83f-040321833d45/download/",
+  "subject": "63"
+ },
+ {
+  "path": "sub-63/sub-63_ses-20210614T114604_behavior+ophys.nwb",
+  "size": 125892960,
+  "asset_id": "f2979e6c-2ef3-489c-a008-64c64a41c2b3",
+  "sha256": "b567968205ee25487bb5b8afa92f65316ac5fd1521c18ece82ae4d9b391a1994",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/7b9/678/7b9678ec-031e-4949-96ba-4ef22a202cf3",
+  "download": "https://api.dandiarchive.org/api/assets/f2979e6c-2ef3-489c-a008-64c64a41c2b3/download/",
+  "subject": "63"
+ },
+ {
+  "path": "sub-64/sub-64_ses-20210615T094958_behavior+ophys.nwb",
+  "size": 125919922,
+  "asset_id": "40fdc00a-dd20-4907-bde7-b112f631f266",
+  "sha256": "374e5dea4e735a9ea402574791cf2ba6469c539d5be4d54a57cb14b96920ce9a",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/31f/727/31f727df-42a8-4c63-8829-cbe50156aa13",
+  "download": "https://api.dandiarchive.org/api/assets/40fdc00a-dd20-4907-bde7-b112f631f266/download/",
+  "subject": "64"
+ },
+ {
+  "path": "sub-64/sub-64_ses-20210615T095233_behavior+ophys.nwb",
+  "size": 126187169,
+  "asset_id": "77a17e12-5a9e-42e7-aaa8-7bc725378e26",
+  "sha256": "61318b26a81a68b58c0b0db9eba7611d6abeb3fc9a44c1a89a3aad0ef128351d",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/b61/7a2/b617a2f9-d62c-401b-8957-429215518e47",
+  "download": "https://api.dandiarchive.org/api/assets/77a17e12-5a9e-42e7-aaa8-7bc725378e26/download/",
+  "subject": "64"
+ },
+ {
+  "path": "sub-64/sub-64_ses-20210615T095324_behavior+ophys.nwb",
+  "size": 126286932,
+  "asset_id": "171bf88a-c27f-44fd-b325-2e906088e10d",
+  "sha256": "d16b316451a2eb37bda4bc713aad96955a8b06f67dc0c72368124c8b05c39fb4",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/b59/247/b5924771-e9b4-43e6-90ce-4bfc503c6f0d",
+  "download": "https://api.dandiarchive.org/api/assets/171bf88a-c27f-44fd-b325-2e906088e10d/download/",
+  "subject": "64"
+ },
+ {
+  "path": "sub-64/sub-64_ses-20210615T094908_behavior+ophys.nwb",
+  "size": 126461373,
+  "asset_id": "868047a6-b6a2-4385-8e3f-ccd995c99bb0",
+  "sha256": "9cc20cf96d8d8dd4631083d50909ec2d62d325a8b8b6451ad36b134ef476545b",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/827/960/827960ad-38e1-4514-88d5-564b90d1e4a7",
+  "download": "https://api.dandiarchive.org/api/assets/868047a6-b6a2-4385-8e3f-ccd995c99bb0/download/",
+  "subject": "64"
+ },
+ {
+  "path": "sub-64/sub-64_ses-20210615T095415_behavior+ophys.nwb",
+  "size": 126474651,
+  "asset_id": "314bb0c5-1fb8-48f8-889f-05b3785f1782",
+  "sha256": "9009133d8f5fa2d07a91fc532fb94aca9f34fb4f8868da92216792fff01c2b1b",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/6c8/39a/6c839a00-ee2a-4d53-a71a-e9b112077550",
+  "download": "https://api.dandiarchive.org/api/assets/314bb0c5-1fb8-48f8-889f-05b3785f1782/download/",
+  "subject": "64"
+ },
+ {
+  "path": "sub-64/sub-64_ses-20210615T095142_behavior+ophys.nwb",
+  "size": 126489156,
+  "asset_id": "df2b6f42-9ebd-486c-aa62-0f015860f012",
+  "sha256": "3afb4b10a8d250fb71ec1d8a067f95caf4310bc2dac90a786ecaaf8fe1e674e1",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/d97/b90/d97b908c-d268-4e84-84ac-27a41f5b551a",
+  "download": "https://api.dandiarchive.org/api/assets/df2b6f42-9ebd-486c-aa62-0f015860f012/download/",
+  "subject": "64"
+ },
+ {
+  "path": "sub-63/sub-63_ses-20210614T114340_behavior+ophys.nwb",
+  "size": 126512370,
+  "asset_id": "761f91af-07e5-4084-b8b5-fd7fc4dbabb5",
+  "sha256": "70f3022aece8bbc24628cc4a81db67134783dd119a645ea87c6cafff68874ca5",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/64a/822/64a82269-66f7-42ef-9f43-068073ec5429",
+  "download": "https://api.dandiarchive.org/api/assets/761f91af-07e5-4084-b8b5-fd7fc4dbabb5/download/",
+  "subject": "63"
+ },
+ {
+  "path": "sub-64/sub-64_ses-20210615T094820_behavior+ophys.nwb",
+  "size": 126574996,
+  "asset_id": "ad802b15-74ae-4952-92a7-a6721903c86e",
+  "sha256": "6ee3c3a3cbc93de52f030b48403d7ecd4d25783ce9572d6a1cf1a2e587705aaa",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/aa7/fe0/aa7fe015-4e7f-45bd-a43c-e001c3759e80",
+  "download": "https://api.dandiarchive.org/api/assets/ad802b15-74ae-4952-92a7-a6721903c86e/download/",
+  "subject": "64"
+ },
+ {
+  "path": "sub-64/sub-64_ses-20210615T095052_behavior+ophys.nwb",
+  "size": 126620609,
+  "asset_id": "a410c686-f6a4-45a9-82fc-366ca2406cbb",
+  "sha256": "b5f3426acb53c0aa468aba3af6f09067fcb5ec08349126abc0d72ec07ec4afab",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/8b5/df5/8b5df5c8-8ac0-4fa5-b76f-4cbf3981d4fe",
+  "download": "https://api.dandiarchive.org/api/assets/a410c686-f6a4-45a9-82fc-366ca2406cbb/download/",
+  "subject": "64"
+ },
+ {
+  "path": "sub-64/sub-64_ses-20210615T095506_behavior+ophys.nwb",
+  "size": 126921282,
+  "asset_id": "fde5924b-f292-48dd-bc45-50d4b6f42bb1",
+  "sha256": "0c871d0191b372ae1f12a9806efb2f9d2fe30888beaae6eb7d77611273b26adb",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/5d1/885/5d188597-49c5-42dc-86d0-3498540b0c73",
+  "download": "https://api.dandiarchive.org/api/assets/fde5924b-f292-48dd-bc45-50d4b6f42bb1/download/",
+  "subject": "64"
+ },
+ {
+  "path": "sub-64/sub-64_ses-20210615T094549_behavior+ophys.nwb",
+  "size": 126933624,
+  "asset_id": "9d746ff6-3dee-47ad-b4ac-2d2fc4188d69",
+  "sha256": "a3ea1ea857a51ff24c3680a0d6e9dec21a544651717253d45318db071262d9b6",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/dff/9d3/dff9d37f-7423-4b04-9046-c538a18d8bce",
+  "download": "https://api.dandiarchive.org/api/assets/9d746ff6-3dee-47ad-b4ac-2d2fc4188d69/download/",
+  "subject": "64"
+ },
+ {
+  "path": "sub-64/sub-64_ses-20210615T094639_behavior+ophys.nwb",
+  "size": 126967789,
+  "asset_id": "4d7ae081-7ba2-4d8f-9d90-b69214462fc7",
+  "sha256": "fbd523867a39bf6109975684f3c03e93a776a2a4602f0d5d11e972f6da7db01c",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/a15/efa/a15efac5-9b3f-4168-b1ff-18d27c1c108e",
+  "download": "https://api.dandiarchive.org/api/assets/4d7ae081-7ba2-4d8f-9d90-b69214462fc7/download/",
+  "subject": "64"
+ },
+ {
+  "path": "sub-63/sub-63_ses-20210614T114451_behavior+ophys.nwb",
+  "size": 127190183,
+  "asset_id": "b0b4536a-1147-429f-ba80-4e11efdb7df2",
+  "sha256": "55ab7d5fea66ee4de5b8f53244f8aa73309260f999f444fe374d8191a2be75ca",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/681/3b0/6813b09d-571d-46eb-9877-cfc7f4e68cc8",
+  "download": "https://api.dandiarchive.org/api/assets/b0b4536a-1147-429f-ba80-4e11efdb7df2/download/",
+  "subject": "63"
+ },
+ {
+  "path": "sub-63/sub-63_ses-20210614T113908_behavior+ophys.nwb",
+  "size": 127242999,
+  "asset_id": "cbbe69ae-10be-426c-909f-1afe757cf263",
+  "sha256": "ccd2e03032d2e3c5b50bd97aef4238a31487c31f2d2fe3193deedd113cf38f8c",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/d65/36f/d6536f5f-bff2-425d-ba39-4825766b4d6e",
+  "download": "https://api.dandiarchive.org/api/assets/cbbe69ae-10be-426c-909f-1afe757cf263/download/",
+  "subject": "63"
+ },
+ {
+  "path": "sub-63/sub-63_ses-20210614T114243_behavior+ophys.nwb",
+  "size": 127422962,
+  "asset_id": "3c3a0508-b9ac-4885-97b4-97b9c882d649",
+  "sha256": "f0dd1adb6a8fe9f951505e74bf427126ac08b60d04dbda0d19d25b6ed61defbd",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/b3a/ba6/b3aba6d1-f873-4f02-aabe-bf2752dbacc2",
+  "download": "https://api.dandiarchive.org/api/assets/3c3a0508-b9ac-4885-97b4-97b9c882d649/download/",
+  "subject": "63"
+ },
+ {
+  "path": "sub-63/sub-63_ses-20210614T114056_behavior+ophys.nwb",
+  "size": 127701562,
+  "asset_id": "96251450-d5af-4b6b-8119-f0d2192967fb",
+  "sha256": "f0568993d65701c1491ddfc6a261c0947d212f06db6d6f7852183409ff87e734",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/f05/3a3/f053a382-774a-40b0-b2f8-dc46c50d7f8e",
+  "download": "https://api.dandiarchive.org/api/assets/96251450-d5af-4b6b-8119-f0d2192967fb/download/",
+  "subject": "63"
+ },
+ {
+  "path": "sub-64/sub-64_ses-20210615T094408_behavior+ophys.nwb",
+  "size": 127719973,
+  "asset_id": "9a867b34-ef6a-4955-8e30-38069eb4d929",
+  "sha256": "7cde26c6e4cefabf476fb9bcb31026a4816dbdfc40263752bf8c8332edda7286",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/f5c/098/f5c09885-712b-45f1-84d1-9164f5819aa5",
+  "download": "https://api.dandiarchive.org/api/assets/9a867b34-ef6a-4955-8e30-38069eb4d929/download/",
+  "subject": "64"
+ },
+ {
+  "path": "sub-64/sub-64_ses-20210615T094500_behavior+ophys.nwb",
+  "size": 127829985,
+  "asset_id": "9d2d5af6-1e53-4eca-a01e-6177d549e4ba",
+  "sha256": "0888a9f50b5a66f43b0b5c6a3a161e6f120c35243f48b59f36ebe520227e5010",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/be9/392/be939231-5009-43b4-91ae-ca23a0b06c31",
+  "download": "https://api.dandiarchive.org/api/assets/9d2d5af6-1e53-4eca-a01e-6177d549e4ba/download/",
+  "subject": "64"
+ },
+ {
+  "path": "sub-63/sub-63_ses-20210614T114003_behavior+ophys.nwb",
+  "size": 128091524,
+  "asset_id": "d6952439-87bf-4d35-87f6-186835f3b7f7",
+  "sha256": "6e491daa34c305664af1093f03eae9c23762617640cbbceaa5bf74a68d299581",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/4b2/68c/4b268ccc-4489-4c28-bbea-3bd37e4e1b4f",
+  "download": "https://api.dandiarchive.org/api/assets/d6952439-87bf-4d35-87f6-186835f3b7f7/download/",
+  "subject": "63"
+ },
+ {
+  "path": "sub-68/sub-68_ses-20210618T135610_behavior+ophys.nwb",
+  "size": 128365473,
+  "asset_id": "6a838e19-c179-4e11-8fa6-b31aa984015c",
+  "sha256": "24b1924da2a4eb2a73d2bae0b66b0035d22bd8772e7f87b9f401ccd8bad1bdf8",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/7d1/a73/7d1a737e-12ec-45db-9bd7-398dea7f824c",
+  "download": "https://api.dandiarchive.org/api/assets/6a838e19-c179-4e11-8fa6-b31aa984015c/download/",
+  "subject": "68"
+ },
+ {
+  "path": "sub-66/sub-66_ses-20210616T152600_behavior+ophys.nwb",
+  "size": 128550545,
+  "asset_id": "4cd5becf-4b65-46ed-abb3-b31cf1553653",
+  "sha256": "1369cb88af752002088b15d6447d500811e16240c7b135b4c51099b5e8d629a0",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/100/317/1003174c-6b68-4b77-9679-f341e7d9f24d",
+  "download": "https://api.dandiarchive.org/api/assets/4cd5becf-4b65-46ed-abb3-b31cf1553653/download/",
+  "subject": "66"
+ },
+ {
+  "path": "sub-68/sub-68_ses-20210618T135522_behavior+ophys.nwb",
+  "size": 128613016,
+  "asset_id": "a6e056b7-7518-4025-889e-b0885c52bb99",
+  "sha256": "9c2abf1f9120b2d7c5114f8c67883b4fae9639b96d8f79956ea7260cd09f681e",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/337/93e/33793ed4-e78f-432b-9cc7-ec59624195b7",
+  "download": "https://api.dandiarchive.org/api/assets/a6e056b7-7518-4025-889e-b0885c52bb99/download/",
+  "subject": "68"
+ },
+ {
+  "path": "sub-68/sub-68_ses-20210618T135336_behavior+ophys.nwb",
+  "size": 128711604,
+  "asset_id": "ad47747c-560e-4f22-a68b-ea0d2f163ce1",
+  "sha256": "61061c162ab4b7394108cf87bb2a345d63acf87a8cd835c1700cc529145e40cc",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/1de/caf/1decaf6d-4955-47c7-9c3b-bc11f2bdf8e7",
+  "download": "https://api.dandiarchive.org/api/assets/ad47747c-560e-4f22-a68b-ea0d2f163ce1/download/",
+  "subject": "68"
+ },
+ {
+  "path": "sub-68/sub-68_ses-20210618T140504_behavior+ophys.nwb",
+  "size": 128765565,
+  "asset_id": "4b89d0f1-633d-4018-8f02-4928c7798b0f",
+  "sha256": "0076ab134d1b40b41a4c9d5e48fe4649e25b41ca8faa0b24abd756999667a431",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/387/a60/387a60e8-4c9a-48af-baba-9f6d439591d6",
+  "download": "https://api.dandiarchive.org/api/assets/4b89d0f1-633d-4018-8f02-4928c7798b0f/download/",
+  "subject": "68"
+ },
+ {
+  "path": "sub-63/sub-63_ses-20210614T113714_behavior+ophys.nwb",
+  "size": 128794822,
+  "asset_id": "ff629889-c5b0-46bd-98dd-4f1b04f6db51",
+  "sha256": "5cbb68a829da0a2998250f2f163bd567e85c64a80af9c129e44f0b8d54fb4a0f",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/5bb/f23/5bbf236b-89ed-4766-87a8-2cebf68604c6",
+  "download": "https://api.dandiarchive.org/api/assets/ff629889-c5b0-46bd-98dd-4f1b04f6db51/download/",
+  "subject": "63"
+ },
+ {
+  "path": "sub-68/sub-68_ses-20210618T135829_behavior+ophys.nwb",
+  "size": 128918253,
+  "asset_id": "37d408e3-2858-480f-bb27-3420eb4ecd46",
+  "sha256": "71181b0147b9100b8281015d723e978cd37cd2d0a053d871b2334e1e5354ec4e",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/bad/584/bad58451-d1bf-4f3e-9dce-94efa7bdff08",
+  "download": "https://api.dandiarchive.org/api/assets/37d408e3-2858-480f-bb27-3420eb4ecd46/download/",
+  "subject": "68"
+ },
+ {
+  "path": "sub-68/sub-68_ses-20210618T140551_behavior+ophys.nwb",
+  "size": 129192776,
+  "asset_id": "749a6037-6597-4e6e-84ff-25897c91e4a7",
+  "sha256": "843869be13e95dff7df70b4784f31e5f731abc702c0311649b976c4f544edbcd",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/637/ec6/637ec652-bdd0-4208-8a5e-5b78e755b890",
+  "download": "https://api.dandiarchive.org/api/assets/749a6037-6597-4e6e-84ff-25897c91e4a7/download/",
+  "subject": "68"
+ },
+ {
+  "path": "sub-63/sub-63_ses-20210614T113805_behavior+ophys.nwb",
+  "size": 129195905,
+  "asset_id": "9fd90f94-b8a3-47cd-b83b-6da85f05f227",
+  "sha256": "e673f886f5dfabfab975831fec7a2353f54c5dafa14be5b533a47262e9b15f95",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/bbf/10c/bbf10cd0-db03-4393-8878-5586ff9f41b8",
+  "download": "https://api.dandiarchive.org/api/assets/9fd90f94-b8a3-47cd-b83b-6da85f05f227/download/",
+  "subject": "63"
+ },
+ {
+  "path": "sub-68/sub-68_ses-20210618T140006_behavior+ophys.nwb",
+  "size": 129312733,
+  "asset_id": "7f87aff9-b641-439b-b1d5-01ed1330f00d",
+  "sha256": "acad76dfc88888a9dda324180f7cb165b1d81d0fc7dd14996e62af385bf41d1f",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/759/9b8/7599b8fc-48d3-4a6b-9a47-1c0767c9318a",
+  "download": "https://api.dandiarchive.org/api/assets/7f87aff9-b641-439b-b1d5-01ed1330f00d/download/",
+  "subject": "68"
+ },
+ {
+  "path": "sub-68/sub-68_ses-20210618T140152_behavior+ophys.nwb",
+  "size": 129484623,
+  "asset_id": "6ebd993d-55b2-4825-ba44-c24326b151a4",
+  "sha256": "49a56ccfb0272d936eb6fbaf52737b58a5e99c03fc20974ab3331180b325d257",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/10a/d16/10ad1677-82fd-4be8-9240-dcf4305483c3",
+  "download": "https://api.dandiarchive.org/api/assets/6ebd993d-55b2-4825-ba44-c24326b151a4/download/",
+  "subject": "68"
+ },
+ {
+  "path": "sub-68/sub-68_ses-20210618T135247_behavior+ophys.nwb",
+  "size": 129553579,
+  "asset_id": "baa1db2f-75ab-4256-984b-f480014481e0",
+  "sha256": "c9574bb3ce713c495ee98e2f49176d30781e76190f8e92237840c14d3d5f8e04",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/54d/ae3/54dae324-62c2-4e16-b9f7-a4fc584a5d8f",
+  "download": "https://api.dandiarchive.org/api/assets/baa1db2f-75ab-4256-984b-f480014481e0/download/",
+  "subject": "68"
+ },
+ {
+  "path": "sub-68/sub-68_ses-20210618T140059_behavior+ophys.nwb",
+  "size": 129587501,
+  "asset_id": "3a021ce6-f59e-4dce-a9a9-bd546b3cd615",
+  "sha256": "05a20aa63911c3d34d0de9bd7dceb731135581359c4cf18a92ed54323f9d399b",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/3ed/2ca/3ed2ca98-6545-4626-b4a2-3d2e1ec18856",
+  "download": "https://api.dandiarchive.org/api/assets/3a021ce6-f59e-4dce-a9a9-bd546b3cd615/download/",
+  "subject": "68"
+ },
+ {
+  "path": "sub-68/sub-68_ses-20210618T140415_behavior+ophys.nwb",
+  "size": 129651133,
+  "asset_id": "0dd93e83-384e-4864-919f-d6f7b8d7ecf7",
+  "sha256": "c32b5da9607e8db39add7a6c77e53b3d307505a719b10157ea9794d6e4cd362d",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/c12/20a/c1220ab7-392b-4466-b703-f406a85a6d07",
+  "download": "https://api.dandiarchive.org/api/assets/0dd93e83-384e-4864-919f-d6f7b8d7ecf7/download/",
+  "subject": "68"
+ },
+ {
+  "path": "sub-68/sub-68_ses-20210618T135918_behavior+ophys.nwb",
+  "size": 129660440,
+  "asset_id": "817b9fdc-fb21-4fc1-aff4-75c9bb54b2e9",
+  "sha256": "4f2d396305b61c6e38dbe0c39e3674980beb5144a8f80a0930c8e6e9b2510afc",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/71d/54a/71d54a7d-34ab-482c-98fc-b1828810a454",
+  "download": "https://api.dandiarchive.org/api/assets/817b9fdc-fb21-4fc1-aff4-75c9bb54b2e9/download/",
+  "subject": "68"
+ },
+ {
+  "path": "sub-68/sub-68_ses-20210618T140328_behavior+ophys.nwb",
+  "size": 129862944,
+  "asset_id": "dd4f27d3-0711-4758-a12e-ace916c7fd43",
+  "sha256": "ed82d950db2a86804ad910d8c005e00227c1f759b5d33ce26e736623b2670a84",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/e57/b47/e57b4720-b700-4773-9d57-d8482115dd2f",
+  "download": "https://api.dandiarchive.org/api/assets/dd4f27d3-0711-4758-a12e-ace916c7fd43/download/",
+  "subject": "68"
+ },
+ {
+  "path": "sub-68/sub-68_ses-20210618T140641_behavior+ophys.nwb",
+  "size": 130003593,
+  "asset_id": "f1302d13-70de-4839-9d88-d3d99717ec89",
+  "sha256": "5ff12706affb33a795d03cd779dc00c7f1734a0fc510f26a8902df4a73370efc",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/c43/d70/c43d70a4-c130-4af4-946e-2740032bac4e",
+  "download": "https://api.dandiarchive.org/api/assets/f1302d13-70de-4839-9d88-d3d99717ec89/download/",
+  "subject": "68"
+ },
+ {
+  "path": "sub-68/sub-68_ses-20210618T140240_behavior+ophys.nwb",
+  "size": 130074590,
+  "asset_id": "b26d8e3d-29d2-44fe-99c9-200f2fe8299f",
+  "sha256": "81037f59f335ac206a2348c4d5825634bfdbaf542fb23632b8dd30793984713e",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/feb/70e/feb70eee-cdbc-4d90-8c1f-0dc1e0e372e6",
+  "download": "https://api.dandiarchive.org/api/assets/b26d8e3d-29d2-44fe-99c9-200f2fe8299f/download/",
+  "subject": "68"
+ },
+ {
+  "path": "sub-63/sub-63_ses-20210614T113624_behavior+ophys.nwb",
+  "size": 130137443,
+  "asset_id": "36358775-99bf-4391-95fb-41674204c38d",
+  "sha256": "0f036e44a1c32e03ff315db15e661070fbc29cd5ddbcf9863a3330a333f3ceeb",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/9b4/78e/9b478e92-0acc-4356-a796-3370380d4957",
+  "download": "https://api.dandiarchive.org/api/assets/36358775-99bf-4391-95fb-41674204c38d/download/",
+  "subject": "63"
+ },
+ {
+  "path": "sub-63/sub-63_ses-20210614T113350_behavior+ophys.nwb",
+  "size": 130844386,
+  "asset_id": "fab8828d-7257-4c13-a14c-5bf911654a84",
+  "sha256": "fa64ea5358c45aea3562e2f42dc00e6ce83d4f5933b90570800f2fbeaf60be86",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/b7f/35f/b7f35f72-402f-4e5c-9797-3f284209756a",
+  "download": "https://api.dandiarchive.org/api/assets/fab8828d-7257-4c13-a14c-5bf911654a84/download/",
+  "subject": "63"
+ },
+ {
+  "path": "sub-63/sub-63_ses-20210614T113535_behavior+ophys.nwb",
+  "size": 130913370,
+  "asset_id": "6b8027e8-c3c6-4f43-b7d9-e0ed08356936",
+  "sha256": "5947fd4732862813bcfc763e60f465ca9a02455870812d5bd424f78d3b02946f",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/592/54c/59254c08-8653-4368-ae7c-af9d8877c276",
+  "download": "https://api.dandiarchive.org/api/assets/6b8027e8-c3c6-4f43-b7d9-e0ed08356936/download/",
+  "subject": "63"
+ },
+ {
+  "path": "sub-63/sub-63_ses-20210614T113446_behavior+ophys.nwb",
+  "size": 131389530,
+  "asset_id": "056b89b0-5413-4866-8198-fa34bb658edc",
+  "sha256": "104b51ded95a31a20bc142bd3f8dea52fccbbf6f176dfbed96adf81108bd0403",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/684/045/684045e3-d391-48d3-b626-f757f442bf42",
+  "download": "https://api.dandiarchive.org/api/assets/056b89b0-5413-4866-8198-fa34bb658edc/download/",
+  "subject": "63"
+ },
+ {
+  "path": "sub-66/sub-66_ses-20210616T153646_behavior+ophys.nwb",
+  "size": 134756500,
+  "asset_id": "56228d16-50c0-4e6a-9fb9-95cf9c260602",
+  "sha256": "84aa43ff95af2388c73b8242a888c2c7462756580de74490b05573da8a835dac",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/6d8/649/6d86499d-aa63-4587-b30b-03a6383ba651",
+  "download": "https://api.dandiarchive.org/api/assets/56228d16-50c0-4e6a-9fb9-95cf9c260602/download/",
+  "subject": "66"
+ },
+ {
+  "path": "sub-66/sub-66_ses-20210616T153821_behavior+ophys.nwb",
+  "size": 135188981,
+  "asset_id": "e6e6a6e3-886a-4ed1-8fb6-af97554fe121",
+  "sha256": "5e219652da9b7fd52170fa8406e8be6198564bf7d4eb166be6a4e837e3c9f40b",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/2e0/ab4/2e0ab486-ce9b-456b-baf3-fca75d481487",
+  "download": "https://api.dandiarchive.org/api/assets/e6e6a6e3-886a-4ed1-8fb6-af97554fe121/download/",
+  "subject": "66"
+ },
+ {
+  "path": "sub-66/sub-66_ses-20210616T152936_behavior+ophys.nwb",
+  "size": 135230845,
+  "asset_id": "80c669eb-bbdc-4065-9a3f-fb47cac45142",
+  "sha256": "ee1d1ec69823443057432103e65576389d703ed819bc11e1d53f4c4d045b09c8",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/3c7/cd0/3c7cd0c2-d292-4c32-8197-da44f5dc69ed",
+  "download": "https://api.dandiarchive.org/api/assets/80c669eb-bbdc-4065-9a3f-fb47cac45142/download/",
+  "subject": "66"
+ },
+ {
+  "path": "sub-66/sub-66_ses-20210616T153312_behavior+ophys.nwb",
+  "size": 135310263,
+  "asset_id": "1f859302-669c-4fda-960a-f31281bc4f10",
+  "sha256": "0f75e703819c29200ff573c0020b28e6aa27fee85168202cea602547ecee5a1f",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/da2/506/da25061c-1cf2-4232-a474-eace5c8fe0b1",
+  "download": "https://api.dandiarchive.org/api/assets/1f859302-669c-4fda-960a-f31281bc4f10/download/",
+  "subject": "66"
+ },
+ {
+  "path": "sub-66/sub-66_ses-20210616T153216_behavior+ophys.nwb",
+  "size": 135398411,
+  "asset_id": "f2ea8f50-5ebf-4f0e-bc06-f62cbe0141a0",
+  "sha256": "5d7572518ef10470ad768377eb9cbf8debc4cf6d86f654fa4f6851117bd0b64f",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/7cb/67f/7cb67f4d-3488-4efb-82ff-c99665ec66f9",
+  "download": "https://api.dandiarchive.org/api/assets/f2ea8f50-5ebf-4f0e-bc06-f62cbe0141a0/download/",
+  "subject": "66"
+ },
+ {
+  "path": "sub-66/sub-66_ses-20210616T153407_behavior+ophys.nwb",
+  "size": 135464145,
+  "asset_id": "439202e5-4a33-4794-b033-84ed9e25ab5d",
+  "sha256": "f12d37f378891531c97b60d824e7257aedd147de2595d8b3092f6eeedc45677a",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/a1d/88a/a1d88a9d-204a-439e-b898-ab539cb7a5b5",
+  "download": "https://api.dandiarchive.org/api/assets/439202e5-4a33-4794-b033-84ed9e25ab5d/download/",
+  "subject": "66"
+ },
+ {
+  "path": "sub-66/sub-66_ses-20210616T153126_behavior+ophys.nwb",
+  "size": 135531611,
+  "asset_id": "57087b9a-1d12-4f9c-aef3-691a5b4c7f72",
+  "sha256": "5840355ff40f74df38936cf59888226b8433e3780bf758eb1e701dce7cba91c1",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/a8e/ce8/a8ece8d5-358c-4b24-8353-d9b9ec3495e5",
+  "download": "https://api.dandiarchive.org/api/assets/57087b9a-1d12-4f9c-aef3-691a5b4c7f72/download/",
+  "subject": "66"
+ },
+ {
+  "path": "sub-66/sub-66_ses-20210616T153030_behavior+ophys.nwb",
+  "size": 135724447,
+  "asset_id": "cc7c0c62-e531-4f09-a2e3-b7208527e358",
+  "sha256": "5dcbbade85fc6bd5fefe7d402b73ef668dd403d27a2fa93b673f455ce7c8ced0",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/ae1/a06/ae1a0602-e319-4fe2-982e-acaabc1cabaa",
+  "download": "https://api.dandiarchive.org/api/assets/cc7c0c62-e531-4f09-a2e3-b7208527e358/download/",
+  "subject": "66"
+ },
+ {
+  "path": "sub-66/sub-66_ses-20210616T153556_behavior+ophys.nwb",
+  "size": 135906620,
+  "asset_id": "9d2d416b-db40-4eb3-9b6e-c23f9871465a",
+  "sha256": "050f947d192b4d36bd709407184e388ae5c45d6fdeb31d30f778b6822b39cbf0",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/935/71d/93571d32-c63b-43bf-bb93-58df81e255b1",
+  "download": "https://api.dandiarchive.org/api/assets/9d2d416b-db40-4eb3-9b6e-c23f9871465a/download/",
+  "subject": "66"
+ },
+ {
+  "path": "sub-66/sub-66_ses-20210616T153458_behavior+ophys.nwb",
+  "size": 135955397,
+  "asset_id": "b13b7683-df67-45b5-b7bc-45399bbf6086",
+  "sha256": "5f01d38810bffe97736b97a0629524e9e77937e0de82b9fb8b85990fe5411484",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/d06/608/d066087f-842e-4e5b-b2ce-95dfd4e58c99",
+  "download": "https://api.dandiarchive.org/api/assets/b13b7683-df67-45b5-b7bc-45399bbf6086/download/",
+  "subject": "66"
+ },
+ {
+  "path": "sub-66/sub-66_ses-20210616T152703_behavior+ophys.nwb",
+  "size": 136133032,
+  "asset_id": "a3fbb587-163d-476c-ae17-8aad410852c7",
+  "sha256": "3dc032dfa1296cb25b0d8555116b78794875ccd8afc0d6b8dbe95df8a0745005",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/203/7cf/2037cf86-5043-43a7-9427-a7bb07d00b0f",
+  "download": "https://api.dandiarchive.org/api/assets/a3fbb587-163d-476c-ae17-8aad410852c7/download/",
+  "subject": "66"
+ },
+ {
+  "path": "sub-66/sub-66_ses-20210616T152755_behavior+ophys.nwb",
+  "size": 136415758,
+  "asset_id": "c2494992-16dd-4b68-84f4-1db74a9a9639",
+  "sha256": "73a3da88703aed2f44a875f5a2f4702030aa2d3f27040b87a700706c40b045a0",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/faf/8b7/faf8b7a1-3dbb-48b0-8308-6a66d75f2289",
+  "download": "https://api.dandiarchive.org/api/assets/c2494992-16dd-4b68-84f4-1db74a9a9639/download/",
+  "subject": "66"
+ },
+ {
+  "path": "sub-66/sub-66_ses-20210616T152846_behavior+ophys.nwb",
+  "size": 136631195,
+  "asset_id": "6bbac07e-708a-4ed5-9040-50c2a5167e2f",
+  "sha256": "b1857d3b34500404d3fe8273ffd36cd0af114bc0a59135c59ccdcc4bdecc39c3",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/695/907/69590725-62b5-4810-b747-34654eedfd29",
+  "download": "https://api.dandiarchive.org/api/assets/6bbac07e-708a-4ed5-9040-50c2a5167e2f/download/",
+  "subject": "66"
+ },
+ {
+  "path": "sub-37/sub-37_ses-20210923T104924_behavior+ophys.nwb",
+  "size": 221506336,
+  "asset_id": "326d6723-5384-4807-b884-0b8d860be75a",
+  "sha256": "1e8d7f0346ad9be50343bb4cf3acfbba50c1d8a5cc77f837559c6e9aa7c989d3",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/042/5bd/0425bd55-31de-42fb-b7d8-491830f5471b",
+  "download": "https://api.dandiarchive.org/api/assets/326d6723-5384-4807-b884-0b8d860be75a/download/",
+  "subject": "37"
+ },
+ {
+  "path": "sub-34/sub-34_ses-20210913T162835_behavior+ophys.nwb",
+  "size": 726995824,
+  "asset_id": "f1e08eff-4c7e-4b97-acea-ff7bf74dfbf1",
+  "sha256": "310ab60bf0591bbd2981c728a34c32143083301bce5ab9393548e780e4946ae5",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/467/caf/467caf67-bad5-475c-9d0d-7c24349ba73f",
+  "download": "https://api.dandiarchive.org/api/assets/f1e08eff-4c7e-4b97-acea-ff7bf74dfbf1/download/",
+  "subject": "34"
+ },
+ {
+  "path": "sub-47/sub-47_ses-20211130T161742_behavior+ophys.nwb",
+  "size": 1447040416,
+  "asset_id": "72bd6a15-b36a-4748-b71f-fa1155a99ab0",
+  "sha256": "e07d2d389c9375b9505cd8efa7d33b036224b6dbc34169571c36b033a00db937",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/f0b/c3c/f0bc3c23-b620-41ec-be0f-e95d5ff23c83",
+  "download": "https://api.dandiarchive.org/api/assets/72bd6a15-b36a-4748-b71f-fa1155a99ab0/download/",
+  "subject": "47"
+ },
+ {
+  "path": "sub-37/sub-37_ses-20210923T112817_behavior+ophys.nwb",
+  "size": 1448498016,
+  "asset_id": "e92408be-c8af-44f8-8530-0ecf60a79ebc",
+  "sha256": "c3c83590f31eea155f0f0f53d38da9d3acc3cff9d238f22e93b3ad66cc843dae",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/d25/3f0/d253f03d-d280-44f9-bbe1-61c461c8f832",
+  "download": "https://api.dandiarchive.org/api/assets/e92408be-c8af-44f8-8530-0ecf60a79ebc/download/",
+  "subject": "37"
+ },
+ {
+  "path": "sub-37/sub-37_ses-20210923T113541_behavior+ophys.nwb",
+  "size": 1448498016,
+  "asset_id": "1c5e8d71-921e-4e0b-b3ef-734263894b1e",
+  "sha256": "2e99205bbc035e26bb36340f35d4c4099bc1f5ef10189a2c09315ce79c95ae7d",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/2cc/a1e/2cca1e54-dd71-4d39-a046-c93c0b07ed7c",
+  "download": "https://api.dandiarchive.org/api/assets/1c5e8d71-921e-4e0b-b3ef-734263894b1e/download/",
+  "subject": "37"
+ },
+ {
+  "path": "sub-32/sub-32_ses-20210618T111407_behavior+ophys.nwb",
+  "size": 1449372576,
+  "asset_id": "3874463c-1e5b-4f4a-b3a6-e46cf12ee0cd",
+  "sha256": "5cf40bab0d2ec88a8f4d14f9ed9bf17d4761c1820f90a45f9d8e559f6b0578bc",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/294/9c2/2949c259-f0ae-4fa8-8b13-efd5ec6f324f",
+  "download": "https://api.dandiarchive.org/api/assets/3874463c-1e5b-4f4a-b3a6-e46cf12ee0cd/download/",
+  "subject": "32"
+ },
+ {
+  "path": "sub-32/sub-32_ses-20210618T111758_behavior+ophys.nwb",
+  "size": 1449664096,
+  "asset_id": "280eebc7-f425-4ca5-905a-7c6dd8bf80f0",
+  "sha256": "ffd579ee79bb33e25447e8584898699df677f258ff9a408acdc963ea25d1cc7c",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/cc8/bac/cc8bac71-325e-4f79-8457-46e52390b508",
+  "download": "https://api.dandiarchive.org/api/assets/280eebc7-f425-4ca5-905a-7c6dd8bf80f0/download/",
+  "subject": "32"
+ },
+ {
+  "path": "sub-30/sub-30_ses-20210617T104052_behavior+ophys.nwb",
+  "size": 1449867792,
+  "asset_id": "30dcf405-591b-4b62-96fa-b2171ba0f7cd",
+  "sha256": "1dbc712afc8dde7736a7e5fcc72943e664fc8292998caa45d06df352c486a87e",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/ef9/5c9/ef95c994-6a86-420a-a0d4-e957536fb319",
+  "download": "https://api.dandiarchive.org/api/assets/30dcf405-591b-4b62-96fa-b2171ba0f7cd/download/",
+  "subject": "30"
+ },
+ {
+  "path": "sub-30/sub-30_ses-20210617T104446_behavior+ophys.nwb",
+  "size": 1450159328,
+  "asset_id": "1e9d4c18-6670-4f69-a80e-854c624ed2ea",
+  "sha256": "2eb62e79f51023af093f188060aa2621dbb3c18814bfcb7211f679d1c7ed1548",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/3e4/50b/3e450b1a-6ad5-41ad-8eb5-8ddc25829b4d",
+  "download": "https://api.dandiarchive.org/api/assets/1e9d4c18-6670-4f69-a80e-854c624ed2ea/download/",
+  "subject": "30"
+ },
+ {
+  "path": "sub-32/sub-32_ses-20210618T103857_behavior+ophys.nwb",
+  "size": 1450159328,
+  "asset_id": "def52546-081c-44bb-b051-c638ef502a0b",
+  "sha256": "776a3ae78459ab3f47ef88116e70cf564fad56cbe407ca305f4cb51c7181925b",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/5b9/7b8/5b97b801-a189-4018-ada8-4a70a62c594b",
+  "download": "https://api.dandiarchive.org/api/assets/def52546-081c-44bb-b051-c638ef502a0b/download/",
+  "subject": "32"
+ },
+ {
+  "path": "sub-32/sub-32_ses-20210618T104309_behavior+ophys.nwb",
+  "size": 1450159328,
+  "asset_id": "36a894d4-ff15-454a-a768-658504716e98",
+  "sha256": "fa4bd08268b5c72cad66db593c0c6aeb04f9f29b264f7d60ac29d1010af7a3d0",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/8c1/6c4/8c16c46f-2e68-4425-b4e1-7af2285f2b68",
+  "download": "https://api.dandiarchive.org/api/assets/36a894d4-ff15-454a-a768-658504716e98/download/",
+  "subject": "32"
+ },
+ {
+  "path": "sub-31/sub-31_ses-20210617T120920_behavior+ophys.nwb",
+  "size": 1452054312,
+  "asset_id": "2013f96f-90c4-4dd2-b231-805b239dce5c",
+  "sha256": "cbf3b9a035a15dd4e060b0f0ec7e9a72e16d4e96ed7a5e001b5a0bedefa62b9b",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/8d5/f82/8d5f82bf-6088-4c4f-8c5f-f31ba3e1ccf9",
+  "download": "https://api.dandiarchive.org/api/assets/2013f96f-90c4-4dd2-b231-805b239dce5c/download/",
+  "subject": "31"
+ },
+ {
+  "path": "sub-31/sub-31_ses-20210617T121301_behavior+ophys.nwb",
+  "size": 1452054312,
+  "asset_id": "27d050a0-28e6-424a-a599-bc0145430264",
+  "sha256": "3e0f3a5ad366bce93de1b2c3892b45b8120d30e2894a91fab8151203f72a21b4",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/ae5/9d3/ae59d3a2-9296-4b93-85d0-effb07ac72c2",
+  "download": "https://api.dandiarchive.org/api/assets/27d050a0-28e6-424a-a599-bc0145430264/download/",
+  "subject": "31"
+ },
+ {
+  "path": "sub-33/sub-33_ses-20210913T133619_behavior+ophys.nwb",
+  "size": 1809595152,
+  "asset_id": "91e305f7-7bb0-423f-81a1-4920e26d1d58",
+  "sha256": "13423a8a0dec5bb8fe2338576c67c689374c2fabe0a56d59bb26564c28b55d62",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/51c/962/51c96214-58cb-44ef-9a20-86ce6112ab4e",
+  "download": "https://api.dandiarchive.org/api/assets/91e305f7-7bb0-423f-81a1-4920e26d1d58/download/",
+  "subject": "33"
+ },
+ {
+  "path": "sub-45/sub-45_ses-20211124T162912_behavior+ophys.nwb",
+  "size": 2168855040,
+  "asset_id": "34b933cb-e0b1-4d9e-8d83-d987d7b10b0b",
+  "sha256": "c3c85ab5a80b67784dfbce1b81ab3f5bf6dbdc849c9e70b9ca73cca54f6e045b",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/11c/bb3/11cbb300-04ab-4c16-982b-36d551be7104",
+  "download": "https://api.dandiarchive.org/api/assets/34b933cb-e0b1-4d9e-8d83-d987d7b10b0b/download/",
+  "subject": "45"
+ },
+ {
+  "path": "sub-43/sub-43_ses-20211123T175153_behavior+ophys.nwb",
+  "size": 2169008144,
+  "asset_id": "3ece6cf2-12f7-4c8d-8e2b-eb2a4010e64f",
+  "sha256": "b363e784f7dcbf1fb5b3d4b6614d602a86620b4fccfc1f1f87d09a6617ecb861",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/1ef/6c1/1ef6c1fc-7991-4788-87d6-1f2b95dfbfa5",
+  "download": "https://api.dandiarchive.org/api/assets/3ece6cf2-12f7-4c8d-8e2b-eb2a4010e64f/download/",
+  "subject": "43"
+ },
+ {
+  "path": "sub-45/sub-45_ses-20211124T162334_behavior+ophys.nwb",
+  "size": 2169008144,
+  "asset_id": "59fcb9a9-62c0-4221-a28e-0f38f16b6b7a",
+  "sha256": "04faf50811a6f8b704580e692deb852bed5b40eb0bb8124ab4e103cedc5d4fc1",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/ab9/528/ab952804-6485-4a5a-b736-7ffa718ae844",
+  "download": "https://api.dandiarchive.org/api/assets/59fcb9a9-62c0-4221-a28e-0f38f16b6b7a/download/",
+  "subject": "45"
+ },
+ {
+  "path": "sub-40/sub-40_ses-20211122T151452_behavior+ophys.nwb",
+  "size": 2169161248,
+  "asset_id": "690f8e20-8a15-4c2b-99c6-847e8f9772da",
+  "sha256": "a2caddb8ee34c0ef1c873d6a5916e05c03670c00da95f7d09a2932363ceefe52",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/b0e/a2e/b0ea2eaa-d962-469f-af01-c0e68faa65ef",
+  "download": "https://api.dandiarchive.org/api/assets/690f8e20-8a15-4c2b-99c6-847e8f9772da/download/",
+  "subject": "40"
+ },
+ {
+  "path": "sub-40/sub-40_ses-20211122T152037_behavior+ophys.nwb",
+  "size": 2169161248,
+  "asset_id": "f1f0fdd4-8b9e-49c0-8a0e-e51afea57134",
+  "sha256": "4b2bc4338d88ba5cc7253c29ff125fc1e6405eb80cfea83c012566ac4753e4fc",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/070/43c/07043c48-6c81-486d-ad15-ede1ec9306e2",
+  "download": "https://api.dandiarchive.org/api/assets/f1f0fdd4-8b9e-49c0-8a0e-e51afea57134/download/",
+  "subject": "40"
+ },
+ {
+  "path": "sub-43/sub-43_ses-20211123T175718_behavior+ophys.nwb",
+  "size": 2169161248,
+  "asset_id": "2da4e509-50d7-4bad-9cac-01c30d122fbb",
+  "sha256": "39dd8b965fa18d133305941ce57db6b51c8901e23e7f441b9871b3176827611f",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/b28/a55/b28a55e6-c2cc-4627-8b32-ebd25f540b89",
+  "download": "https://api.dandiarchive.org/api/assets/2da4e509-50d7-4bad-9cac-01c30d122fbb/download/",
+  "subject": "43"
+ },
+ {
+  "path": "sub-44/sub-44_ses-20211124T143612_behavior+ophys.nwb",
+  "size": 2169161248,
+  "asset_id": "4faee382-0c0c-44d1-a997-740b2dcfc755",
+  "sha256": "b206a06e7e57cc8b09c255e59b3e3ee8e031d3ad40865a68c0b0fadd924dbfda",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/bec/fb4/becfb45b-ede4-484c-9ff2-ba96e8353782",
+  "download": "https://api.dandiarchive.org/api/assets/4faee382-0c0c-44d1-a997-740b2dcfc755/download/",
+  "subject": "44"
+ },
+ {
+  "path": "sub-44/sub-44_ses-20211124T144136_behavior+ophys.nwb",
+  "size": 2169161248,
+  "asset_id": "78c29664-0b60-4e08-b246-e19490963bb3",
+  "sha256": "1cee264ad433fac14d2c77bd5178f9cb036c25224cdd8d381c7a6d82ee68c6a7",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/d8d/51f/d8d51fdb-136a-4054-bed5-5d179cb5021f",
+  "download": "https://api.dandiarchive.org/api/assets/78c29664-0b60-4e08-b246-e19490963bb3/download/",
+  "subject": "44"
+ },
+ {
+  "path": "sub-41/sub-41_ses-20211122T163642_behavior+ophys.nwb",
+  "size": 2169314352,
+  "asset_id": "ff4c4422-dbb4-40ad-91c8-e6fb5bb4e5e9",
+  "sha256": "610e0ef35e4f2c28169f588a80e3f7c44c1ea68da4edc42416c08cb192678712",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/d7b/6e0/d7b6e0dc-ef6d-46fe-985d-e69980518f29",
+  "download": "https://api.dandiarchive.org/api/assets/ff4c4422-dbb4-40ad-91c8-e6fb5bb4e5e9/download/",
+  "subject": "41"
+ },
+ {
+  "path": "sub-47/sub-47_ses-20211130T163540_behavior+ophys.nwb",
+  "size": 2169314352,
+  "asset_id": "08f6cf8e-dc12-4942-a7a5-549eced633d4",
+  "sha256": "d99d58ac6a2a5f696b6e285e8a4133a813f6d7485c9da7d14d8a8aa1fa9511a0",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/062/b82/062b8274-8e29-448f-84f0-56192604e18b",
+  "download": "https://api.dandiarchive.org/api/assets/08f6cf8e-dc12-4942-a7a5-549eced633d4/download/",
+  "subject": "47"
+ },
+ {
+  "path": "sub-47/sub-47_ses-20211130T164117_behavior+ophys.nwb",
+  "size": 2169314352,
+  "asset_id": "e61d2845-1653-4a5b-bc4a-52a5239a298c",
+  "sha256": "c0a11267f39964f11ed6f7c29aa45b6253c88ea6adf8e7787f59d0f4c2251c3e",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/652/14c/65214c20-0414-4a80-b32f-dd0e538e69bc",
+  "download": "https://api.dandiarchive.org/api/assets/e61d2845-1653-4a5b-bc4a-52a5239a298c/download/",
+  "subject": "47"
+ },
+ {
+  "path": "sub-41/sub-41_ses-20211122T164224_behavior+ophys.nwb",
+  "size": 2169467456,
+  "asset_id": "55bdfd87-cd6a-481e-a186-72ef8c4bc43c",
+  "sha256": "ac723e4581ecb01bdf8a7724567216ba1a1f438beb262723c2c227afd4d45999",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/4ba/071/4ba0718a-4f85-4f56-92f3-edef88283c54",
+  "download": "https://api.dandiarchive.org/api/assets/55bdfd87-cd6a-481e-a186-72ef8c4bc43c/download/",
+  "subject": "41"
+ },
+ {
+  "path": "sub-39/sub-39_ses-20210924T171756_behavior+ophys.nwb",
+  "size": 2169926768,
+  "asset_id": "f7d5a80b-265e-4f47-b2e4-57ae06be8be0",
+  "sha256": "b09f1cd74e6060cab7bf46ecce317df3e3e895dafd212490cb85d542a6e293d8",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/876/e94/876e949a-b850-4305-9987-0441ff7a41fb",
+  "download": "https://api.dandiarchive.org/api/assets/f7d5a80b-265e-4f47-b2e4-57ae06be8be0/download/",
+  "subject": "39"
+ },
+ {
+  "path": "sub-39/sub-39_ses-20210924T172334_behavior+ophys.nwb",
+  "size": 2169926768,
+  "asset_id": "9f881662-a167-48ef-8f35-3a81d5734586",
+  "sha256": "fe7db260c5530b77f74b051194c76d49d65105aa04c7c35762146526e3f2618f",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/64a/e64/64ae646f-f502-4482-9db3-062214df07c5",
+  "download": "https://api.dandiarchive.org/api/assets/9f881662-a167-48ef-8f35-3a81d5734586/download/",
+  "subject": "39"
+ },
+ {
+  "path": "sub-42/sub-42_ses-20211123T151514_behavior+ophys.nwb",
+  "size": 2170254096,
+  "asset_id": "e5a68f7c-2c93-4ac7-bdf7-10f9b797f335",
+  "sha256": "1c0260f0a422c07ea45ebead95b2a4836b83b7a23343d399ffeeb505da8f0648",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/e35/9ed/e359ed80-5dd9-4a43-88f4-da7a585dc5f6",
+  "download": "https://api.dandiarchive.org/api/assets/e5a68f7c-2c93-4ac7-bdf7-10f9b797f335/download/",
+  "subject": "42"
+ },
+ {
+  "path": "sub-42/sub-42_ses-20211123T152057_behavior+ophys.nwb",
+  "size": 2170254096,
+  "asset_id": "32abbba1-e725-487f-97b5-e07a57d50f37",
+  "sha256": "5359d4e3a0ac75259e4e6e7ffff413bd7c1b4dc62ac8821a4bf8ac8d93f35534",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/a8a/0d7/a8a0d765-db06-422c-9f75-9385786c4c26",
+  "download": "https://api.dandiarchive.org/api/assets/32abbba1-e725-487f-97b5-e07a57d50f37/download/",
+  "subject": "42"
+ },
+ {
+  "path": "sub-33/sub-33_ses-20210913T141201_behavior+ophys.nwb",
+  "size": 2170386080,
+  "asset_id": "d6b42cdc-ab73-415a-a15e-24282a6cb815",
+  "sha256": "8bb529b9734587a2f8dca158e815e0f151ce36d48ef643b49d37081ae2a6c55e",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/975/8c8/9758c816-53e3-4694-ac4e-438eb6446f45",
+  "download": "https://api.dandiarchive.org/api/assets/d6b42cdc-ab73-415a-a15e-24282a6cb815/download/",
+  "subject": "33"
+ },
+ {
+  "path": "sub-33/sub-33_ses-20210913T142110_behavior+ophys.nwb",
+  "size": 2170386080,
+  "asset_id": "8d39cb1b-a0a4-4be7-9157-2ccdf194b7ff",
+  "sha256": "ad790c145684cedc2999b60c5b0d408ea66d4ad6fb741cda7cc436edaced4555",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/fa5/c9f/fa5c9f7b-754a-4733-b10b-5b7b66cab767",
+  "download": "https://api.dandiarchive.org/api/assets/8d39cb1b-a0a4-4be7-9157-2ccdf194b7ff/download/",
+  "subject": "33"
+ },
+ {
+  "path": "sub-34/sub-34_ses-20210913T161236_behavior+ophys.nwb",
+  "size": 2170539184,
+  "asset_id": "032057e1-c2a2-4586-806a-0a6ac0007fee",
+  "sha256": "85c4ca8e975c220631281bcebec0d5d450f0e6616728bfb46fc17a44c9e94789",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/17d/0bf/17d0bff2-34f9-4af0-b723-00c8c87a3b51",
+  "download": "https://api.dandiarchive.org/api/assets/032057e1-c2a2-4586-806a-0a6ac0007fee/download/",
+  "subject": "34"
+ },
+ {
+  "path": "sub-34/sub-34_ses-20210913T162048_behavior+ophys.nwb",
+  "size": 2170539184,
+  "asset_id": "caa3c589-3a68-4332-80f1-def02a71c590",
+  "sha256": "469589aca0ef84c31ac189aed12501d608379feea7dd1128ddbb9963498c5ea8",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/bf5/183/bf51830a-c545-4367-88d2-69d75107dd02",
+  "download": "https://api.dandiarchive.org/api/assets/caa3c589-3a68-4332-80f1-def02a71c590/download/",
+  "subject": "34"
+ },
+ {
+  "path": "sub-36/sub-36_ses-20210922T155825_behavior+ophys.nwb",
+  "size": 2170692288,
+  "asset_id": "5f50ab27-b23c-4226-9d96-fc9787ef4e4a",
+  "sha256": "256e672a0a5eac4cee8cd5e06134aa8cea6e48ea2beaaf016c160c8233b951b3",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/50a/6ba/50a6baac-b555-4dda-82f7-13879d549a08",
+  "download": "https://api.dandiarchive.org/api/assets/5f50ab27-b23c-4226-9d96-fc9787ef4e4a/download/",
+  "subject": "36"
+ },
+ {
+  "path": "sub-35/sub-35_ses-20210914T165436_behavior+ophys.nwb",
+  "size": 2171151600,
+  "asset_id": "cf307410-0d6e-4be4-afff-b98c24c6e151",
+  "sha256": "2654aab0e7650e6160296f2fdc85f6ff857f256f9e8c7ac99b78263b06714a1d",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/a97/003/a9700349-9b9f-4a03-afeb-643de787951c",
+  "download": "https://api.dandiarchive.org/api/assets/cf307410-0d6e-4be4-afff-b98c24c6e151/download/",
+  "subject": "35"
+ },
+ {
+  "path": "sub-35/sub-35_ses-20210914T170306_behavior+ophys.nwb",
+  "size": 2171151600,
+  "asset_id": "1632af6f-5c10-476b-b55c-d19a0d4ac880",
+  "sha256": "33f19afb72220f1cdbd991ae548e70b5f0ac270422f2a1cf78522a1697aee6b8",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/b10/7ee/b107ee2e-536f-4237-9adc-139c02c64d55",
+  "download": "https://api.dandiarchive.org/api/assets/1632af6f-5c10-476b-b55c-d19a0d4ac880/download/",
+  "subject": "35"
+ },
+ {
+  "path": "sub-38/sub-38_ses-20210924T154533_behavior+ophys.nwb",
+  "size": 2892870984,
+  "asset_id": "8171dad2-92f0-4347-977a-525482f68a0c",
+  "sha256": "500c9ae2c8453af36c627df9ad5780aaed33a037856139db46de4fc6ba884e36",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/968/4dd/9684ddf1-fa35-4f38-b71b-f4f52b261112",
+  "download": "https://api.dandiarchive.org/api/assets/8171dad2-92f0-4347-977a-525482f68a0c/download/",
+  "subject": "38"
+ },
+ {
+  "path": "sub-38/sub-38_ses-20210924T155559_behavior+ophys.nwb",
+  "size": 2892870984,
+  "asset_id": "2f619245-5be3-4083-835c-5d7562fefd22",
+  "sha256": "e01cbbcb17758de621d262ffac996ecb49fc55ecc767fc217c7b7fa4c415d174",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/bf7/5b1/bf75b1bd-f37f-4449-9f77-6b13e4673c3a",
+  "download": "https://api.dandiarchive.org/api/assets/2f619245-5be3-4083-835c-5d7562fefd22/download/",
+  "subject": "38"
+ },
+ {
+  "path": "sub-37/sub-37_ses-20210923T110347_behavior+ophys.nwb",
+  "size": 2892886560,
+  "asset_id": "c399c8fd-7c01-439c-9327-8c72a893fd3f",
+  "sha256": "73223c5cae79fd9840c7f9193e38dc315c89e6d2e66a70b6a6f0b1f2c70075cf",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/a4f/fec/a4ffecfd-9bea-41f8-a141-575d5478ea4e",
+  "download": "https://api.dandiarchive.org/api/assets/c399c8fd-7c01-439c-9327-8c72a893fd3f/download/",
+  "subject": "37"
+ },
+ {
+  "path": "sub-30/sub-30_ses-20210617T100339_behavior+ophys.nwb",
+  "size": 2894475544,
+  "asset_id": "bdd8bd0a-d9bd-4911-a603-49c9e5155710",
+  "sha256": "0c54a2cd1a443d5b365f6e576f750bb16ef941c083ce33d33fc69916bbe02a8f",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/f94/a12/f94a1220-f652-4a8b-942c-5f96bbce1804",
+  "download": "https://api.dandiarchive.org/api/assets/bdd8bd0a-d9bd-4911-a603-49c9e5155710/download/",
+  "subject": "30"
+ },
+ {
+  "path": "sub-30/sub-30_ses-20210617T101132_behavior+ophys.nwb",
+  "size": 2894475544,
+  "asset_id": "490a90cc-e017-4b24-b837-d9cacc490ce0",
+  "sha256": "d5821ffa97f6a62713951254e86b54509b4e87fb2f57941b63f0369fb4b65a52",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/dc7/a4a/dc7a4a5d-dfc9-441f-a2f3-a27630249157",
+  "download": "https://api.dandiarchive.org/api/assets/490a90cc-e017-4b24-b837-d9cacc490ce0/download/",
+  "subject": "30"
+ },
+ {
+  "path": "sub-31/sub-31_ses-20210617T114012_behavior+ophys.nwb",
+  "size": 2897042840,
+  "asset_id": "93fbdf09-d493-4e20-a8fc-743303ae3692",
+  "sha256": "bfcf93ef2a0cd779254e1a9b02128400a2413fdb7e93e6054f63ec35dc342e52",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/c5b/c89/c5bc8975-9ef8-4765-b81d-4ccd1ba279c7",
+  "download": "https://api.dandiarchive.org/api/assets/93fbdf09-d493-4e20-a8fc-743303ae3692/download/",
+  "subject": "31"
+ },
+ {
+  "path": "sub-31/sub-31_ses-20210617T113258_behavior+ophys.nwb",
+  "size": 2897363752,
+  "asset_id": "971fce0f-e260-4271-8400-5c745b2e20f5",
+  "sha256": "150be0bb6dcfe81abe7f18f04a8a3ecf05a7a9923d67013d0c9f85d551b1959b",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/ba4/989/ba498987-0ac0-469f-80d8-caf58f568fc2",
+  "download": "https://api.dandiarchive.org/api/assets/971fce0f-e260-4271-8400-5c745b2e20f5/download/",
+  "subject": "31"
+ },
+ {
+  "path": "sub-34/sub-34_ses-20210913T154459_behavior+ophys.nwb",
+  "size": 3614913040,
+  "asset_id": "7df80172-f1e9-4cc1-b3b2-900fc3d086e8",
+  "sha256": "4b1f0c2e6c6f611233fd36eeaa4c705cc02617b8e5d95041cb68aa87dff26b8b",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/d51/5b0/d515b08a-88c2-48c9-8669-1abc483ead5c",
+  "download": "https://api.dandiarchive.org/api/assets/7df80172-f1e9-4cc1-b3b2-900fc3d086e8/download/",
+  "subject": "34"
+ },
+ {
+  "path": "sub-33/sub-33_ses-20210913T134539_behavior+ophys.nwb",
+  "size": 3615416416,
+  "asset_id": "63866b35-5acc-49c5-bd5a-4389c0a6c925",
+  "sha256": "a54033b7fe03ba2b1170afeb008125403690ba215b01d610857ff6df41698317",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/ad8/32d/ad832dba-c0d8-46b2-affe-a113c0ca3da3",
+  "download": "https://api.dandiarchive.org/api/assets/63866b35-5acc-49c5-bd5a-4389c0a6c925/download/",
+  "subject": "33"
+ },
+ {
+  "path": "sub-45/sub-45_ses-20211124T155845_behavior+ophys.nwb",
+  "size": 4334998336,
+  "asset_id": "eb6eda97-e8c4-4712-b9d0-f9322d4042f1",
+  "sha256": "82950ef2362085a87ce1fdf347ef08304c41c6d73194fa5b18b21f143ce7b7f0",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/47e/821/47e8215f-a467-402e-9223-dd1a3c21614a",
+  "download": "https://api.dandiarchive.org/api/assets/eb6eda97-e8c4-4712-b9d0-f9322d4042f1/download/",
+  "subject": "45"
+ },
+ {
+  "path": "sub-43/sub-43_ses-20211123T171629_behavior+ophys.nwb",
+  "size": 4335173472,
+  "asset_id": "8d0f921e-c6bf-4a4b-9ff1-f3e2ad609ade",
+  "sha256": "4d08d7f39d58222e87beaf53948bd52a4a97f598c8b3a07961fa9051117e239b",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/bfe/252/bfe2529b-3f98-4a67-ab92-a235861ee802",
+  "download": "https://api.dandiarchive.org/api/assets/8d0f921e-c6bf-4a4b-9ff1-f3e2ad609ade/download/",
+  "subject": "43"
+ },
+ {
+  "path": "sub-43/sub-43_ses-20211123T172659_behavior+ophys.nwb",
+  "size": 4335173472,
+  "asset_id": "fb23508e-31a7-4289-95bd-db4d7714d424",
+  "sha256": "4f3cdf7ea1945ecf92950134687c43fd4c6e3f57d1074e59edbcd7433390b567",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/8e1/b1a/8e1b1a19-49cb-4053-af41-fdb22ea2a6e9",
+  "download": "https://api.dandiarchive.org/api/assets/fb23508e-31a7-4289-95bd-db4d7714d424/download/",
+  "subject": "43"
+ },
+ {
+  "path": "sub-40/sub-40_ses-20211122T143855_behavior+ophys.nwb",
+  "size": 4335348608,
+  "asset_id": "12ee84c3-93cc-4018-a3e4-23bfd621709c",
+  "sha256": "b97335f96d6600cb9c978730e8a19154ce8a551c9e622d5f6b176a544242b4bd",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/ad8/8fa/ad88fae0-fa7f-434d-8944-6d19c29ee09f",
+  "download": "https://api.dandiarchive.org/api/assets/12ee84c3-93cc-4018-a3e4-23bfd621709c/download/",
+  "subject": "40"
+ },
+ {
+  "path": "sub-47/sub-47_ses-20211130T155546_behavior+ophys.nwb",
+  "size": 4335348608,
+  "asset_id": "39141248-fb09-43c7-85c1-68bd808993a6",
+  "sha256": "2e942c554beaac5512eaf14ab68540e949818466dbb2dd85b934e019149a5a1d",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/317/b0d/317b0d8b-586c-4601-93ec-e4f27b96f3e2",
+  "download": "https://api.dandiarchive.org/api/assets/39141248-fb09-43c7-85c1-68bd808993a6/download/",
+  "subject": "47"
+ },
+ {
+  "path": "sub-40/sub-40_ses-20211122T145006_behavior+ophys.nwb",
+  "size": 4335523744,
+  "asset_id": "3ac15b13-488a-41c3-93ad-40e4c66fc490",
+  "sha256": "759677d6940cacfc1bcfa80725360a48c8b7b139906b5a9bbb4e5d2b833f8f74",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/08c/3e4/08c3e455-48c7-475e-bfbc-6bdad9755519",
+  "download": "https://api.dandiarchive.org/api/assets/3ac15b13-488a-41c3-93ad-40e4c66fc490/download/",
+  "subject": "40"
+ },
+ {
+  "path": "sub-41/sub-41_ses-20211122T160103_behavior+ophys.nwb",
+  "size": 4335698880,
+  "asset_id": "68b89fa1-5344-43e5-89bc-fd0ee12228cc",
+  "sha256": "237a8efc6a863b6804a9d6463e9d1e4e2136cad498737e3b95dd295c7f6c5125",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/b09/963/b0996378-4abb-4c6b-b9c5-19d4582ed37d",
+  "download": "https://api.dandiarchive.org/api/assets/68b89fa1-5344-43e5-89bc-fd0ee12228cc/download/",
+  "subject": "41"
+ },
+ {
+  "path": "sub-41/sub-41_ses-20211122T161149_behavior+ophys.nwb",
+  "size": 4335698880,
+  "asset_id": "56f6e540-47aa-4b18-93e0-fb78b2656868",
+  "sha256": "13805229237a53a22afb861790c1b9e816c084a7c064cfc4825af1320c3b1572",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/24d/109/24d109b2-e7f4-425d-b6af-75725afd513a",
+  "download": "https://api.dandiarchive.org/api/assets/56f6e540-47aa-4b18-93e0-fb78b2656868/download/",
+  "subject": "41"
+ },
+ {
+  "path": "sub-44/sub-44_ses-20211124T140034_behavior+ophys.nwb",
+  "size": 4335698880,
+  "asset_id": "d316c7e2-be35-4532-91b0-cc0d44ace43c",
+  "sha256": "70ad15a6552ae3943278395f27c385e40f11b49c6e60137c689ebb169c7e5783",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/42c/051/42c051de-5b6f-4320-b5a8-6a52fc87243a",
+  "download": "https://api.dandiarchive.org/api/assets/d316c7e2-be35-4532-91b0-cc0d44ace43c/download/",
+  "subject": "44"
+ },
+ {
+  "path": "sub-44/sub-44_ses-20211124T141115_behavior+ophys.nwb",
+  "size": 4335698880,
+  "asset_id": "a5b2edbc-0087-45d8-bf4a-f4d050cb161a",
+  "sha256": "1f83fe8cddd68247dc47b14ac049856867d567f633e5403196fd4b16c8672081",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/9dd/9ab/9dd9abc8-f56c-42d6-8134-44a6a3cbcf97",
+  "download": "https://api.dandiarchive.org/api/assets/a5b2edbc-0087-45d8-bf4a-f4d050cb161a/download/",
+  "subject": "44"
+ },
+ {
+  "path": "sub-45/sub-45_ses-20211124T154759_behavior+ophys.nwb",
+  "size": 4335698880,
+  "asset_id": "df04b26a-bf17-4eb2-84fe-c789f562481e",
+  "sha256": "9dbf3fcaba41f4ade62659d78c2f20923ac848a1e7d5e7558320381cfed0474a",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/7f4/4bc/7f44bc33-6768-4ec2-bd04-b7c1fdc3a59c",
+  "download": "https://api.dandiarchive.org/api/assets/df04b26a-bf17-4eb2-84fe-c789f562481e/download/",
+  "subject": "45"
+ },
+ {
+  "path": "sub-39/sub-39_ses-20210924T163613_behavior+ophys.nwb",
+  "size": 4336224288,
+  "asset_id": "ea6ff4c8-c9d7-43c1-a6e3-8219eccf8f85",
+  "sha256": "21f4b31d7289eb1aa3190cc684c21b2bde60b5a1c9dc6d13a1e6d5cbf7046df1",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/915/ad4/915ad4c7-c2d1-4ff8-9630-97a4b37b754f",
+  "download": "https://api.dandiarchive.org/api/assets/ea6ff4c8-c9d7-43c1-a6e3-8219eccf8f85/download/",
+  "subject": "39"
+ },
+ {
+  "path": "sub-39/sub-39_ses-20210924T165311_behavior+ophys.nwb",
+  "size": 4336399424,
+  "asset_id": "633ee9a8-2ab9-457b-a46e-59dfab022c06",
+  "sha256": "18f333d391990f498033097dedaf590544d53b85979cf0fc717c9c6bfd7d4ef3",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/3c1/64f/3c164fc4-b6bc-421c-baa3-d120f5b1082b",
+  "download": "https://api.dandiarchive.org/api/assets/633ee9a8-2ab9-457b-a46e-59dfab022c06/download/",
+  "subject": "39"
+ },
+ {
+  "path": "sub-39/sub-39_ses-20210924T170624_behavior+ophys.nwb",
+  "size": 4336399424,
+  "asset_id": "68ed2e90-6bb6-4313-9074-0fa35b95f7a7",
+  "sha256": "ffd63e23921f9aaeaf7de6debe8399626aa8e5897ca8fba2eb75f023552f9810",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/430/dd3/430dd390-72f1-4b87-80a2-611cad0e68e4",
+  "download": "https://api.dandiarchive.org/api/assets/68ed2e90-6bb6-4313-9074-0fa35b95f7a7/download/",
+  "subject": "39"
+ },
+ {
+  "path": "sub-42/sub-42_ses-20211123T145033_behavior+ophys.nwb",
+  "size": 4336485512,
+  "asset_id": "aa774499-0fb5-4fb3-b317-564d07419f45",
+  "sha256": "7945b3f9aa8fbbc2e19a31b570cfccb52cb9a07d9aa112f67f80870d614d58bd",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/a61/bef/a61befa2-3350-4e02-be13-ad16c1b248af",
+  "download": "https://api.dandiarchive.org/api/assets/aa774499-0fb5-4fb3-b317-564d07419f45/download/",
+  "subject": "42"
+ },
+ {
+  "path": "sub-38/sub-38_ses-20210924T150143_behavior+ophys.nwb",
+  "size": 4336749696,
+  "asset_id": "9d4d04eb-97df-4e3e-884b-4882e4c9f233",
+  "sha256": "fbd33d1a9597a1a243c25e9e3ad54256391e80e6e08d579884320a2e3c21723e",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/6cc/0f6/6cc0f65a-aed3-4ac8-9c22-1ce7ae2ec5a0",
+  "download": "https://api.dandiarchive.org/api/assets/9d4d04eb-97df-4e3e-884b-4882e4c9f233/download/",
+  "subject": "38"
+ },
+ {
+  "path": "sub-42/sub-42_ses-20211123T143921_behavior+ophys.nwb",
+  "size": 4336835800,
+  "asset_id": "55bd2b9b-a877-4f63-b9f6-a644540217df",
+  "sha256": "0635682831f6a089b1ae69af4ba3c3328935a2d5f21df5a493b2822d0fcd841b",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/af9/262/af926281-4968-49d3-8a6f-e51597a2f073",
+  "download": "https://api.dandiarchive.org/api/assets/55bd2b9b-a877-4f63-b9f6-a644540217df/download/",
+  "subject": "42"
+ },
+ {
+  "path": "sub-36/sub-36_ses-20210922T144719_behavior+ophys.nwb",
+  "size": 4337099968,
+  "asset_id": "869ec42a-4dce-43ee-98aa-3b62a32e3b18",
+  "sha256": "bd12fea1e4dc9b44e4cd0a574c84a19a4078e61bc0feec79963bc4cdcbe0d9b3",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/1c4/53d/1c453d59-53d3-413b-8427-f6383f325dba",
+  "download": "https://api.dandiarchive.org/api/assets/869ec42a-4dce-43ee-98aa-3b62a32e3b18/download/",
+  "subject": "36"
+ },
+ {
+  "path": "sub-36/sub-36_ses-20210922T150532_behavior+ophys.nwb",
+  "size": 4337099968,
+  "asset_id": "f85c2a5c-3710-4a11-b13f-c7422ed7439a",
+  "sha256": "daeaedf73972979e32253b33e267ad7012e6365801ccf14bc770570b5c543823",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/cb7/5b7/cb75b7b7-5aca-4873-a65b-cbedb5861fe0",
+  "download": "https://api.dandiarchive.org/api/assets/f85c2a5c-3710-4a11-b13f-c7422ed7439a/download/",
+  "subject": "36"
+ },
+ {
+  "path": "sub-36/sub-36_ses-20210922T153914_behavior+ophys.nwb",
+  "size": 4337275104,
+  "asset_id": "7c40d822-f261-4931-a4b5-8a990b302879",
+  "sha256": "524931009769523c37d187468a0c36075194d2cf0e1ce60ba23cb52f7ae9da25",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/d9f/8f9/d9f8f9fe-9643-4a9f-8a77-4afc9b29ff2f",
+  "download": "https://api.dandiarchive.org/api/assets/7c40d822-f261-4931-a4b5-8a990b302879/download/",
+  "subject": "36"
+ },
+ {
+  "path": "sub-38/sub-38_ses-20210924T151638_behavior+ophys.nwb",
+  "size": 4337361232,
+  "asset_id": "42d50b35-5f7c-4538-8560-def374a6e1f9",
+  "sha256": "213999f54d458ff327db651056171441a7c0e1c5c46539c3cc9d7cf18fe17f5e",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/fe9/0ce/fe90ce7e-99ad-4c0a-96e9-25d0f0dac63c",
+  "download": "https://api.dandiarchive.org/api/assets/42d50b35-5f7c-4538-8560-def374a6e1f9/download/",
+  "subject": "38"
+ },
+ {
+  "path": "sub-37/sub-37_ses-20210923T111726_behavior+ophys.nwb",
+  "size": 4337450240,
+  "asset_id": "29aa68a9-5cb8-44c3-982f-6a299fbafb5c",
+  "sha256": "0a3c73fe9d13c9e47120cf3c3ceb468deceae4a21a959d1f0a56a86ab4a9efc4",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/1f4/1da/1f41da06-191c-42c8-873e-b265744f3dd1",
+  "download": "https://api.dandiarchive.org/api/assets/29aa68a9-5cb8-44c3-982f-6a299fbafb5c/download/",
+  "subject": "37"
+ },
+ {
+  "path": "sub-35/sub-35_ses-20210914T162404_behavior+ophys.nwb",
+  "size": 4337975648,
+  "asset_id": "7376c6f5-4a7c-4704-a013-ddd091a01d40",
+  "sha256": "66ecfe6a38a203f4aaabdf0116e1f287b59752f3cd31b82aaa89b25b584e472b",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/a3f/ba3/a3fba363-adfe-4299-bf6f-5c7fba9c6dc2",
+  "download": "https://api.dandiarchive.org/api/assets/7376c6f5-4a7c-4704-a013-ddd091a01d40/download/",
+  "subject": "35"
+ },
+ {
+  "path": "sub-35/sub-35_ses-20210914T171301_behavior+ophys.nwb",
+  "size": 4337975648,
+  "asset_id": "41123f47-e0d6-4307-8475-af2e12507930",
+  "sha256": "ca653eff4b9f87212d5794a1cf370cafb0e1f054ba121c514823b2e901ff7d10",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/5e6/03b/5e603b4a-1a43-4c48-91c9-0f4fffc32036",
+  "download": "https://api.dandiarchive.org/api/assets/41123f47-e0d6-4307-8475-af2e12507930/download/",
+  "subject": "35"
+ },
+ {
+  "path": "sub-45/sub-45_ses-20211124T160918_behavior+ophys.nwb",
+  "size": 5779385760,
+  "asset_id": "466f1b23-b274-426c-b650-457c39285464",
+  "sha256": "40b52ac1ac1eefd867865ea2967f22dd8eea1e9b0f661f23b3e2d1c3279694c5",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/232/89e/23289e8c-5589-4234-9f44-6e447006f1bd",
+  "download": "https://api.dandiarchive.org/api/assets/466f1b23-b274-426c-b650-457c39285464/download/",
+  "subject": "45"
+ },
+ {
+  "path": "sub-41/sub-41_ses-20211122T162224_behavior+ophys.nwb",
+  "size": 5779575584,
+  "asset_id": "3aaa8118-25ea-44d9-a42d-9e95de1862e3",
+  "sha256": "80df271b29edf40d45cf7083908d5fdecb72a94c77de6ca4017faf2d017625d7",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/e9f/c3e/e9fc3efd-1df0-4001-ba27-0635a92069ce",
+  "download": "https://api.dandiarchive.org/api/assets/3aaa8118-25ea-44d9-a42d-9e95de1862e3/download/",
+  "subject": "41"
+ },
+ {
+  "path": "sub-43/sub-43_ses-20211123T173743_behavior+ophys.nwb",
+  "size": 5779575584,
+  "asset_id": "21863274-80d1-4143-a70d-41328b21cd06",
+  "sha256": "ddf80461f524324a31ba16b822a429c6608d489a5dc91018c55d782cd0bb66ff",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/4a4/8b7/4a48b7fc-59f9-45ca-9557-082b533a978e",
+  "download": "https://api.dandiarchive.org/api/assets/21863274-80d1-4143-a70d-41328b21cd06/download/",
+  "subject": "43"
+ },
+ {
+  "path": "sub-40/sub-40_ses-20211122T150039_behavior+ophys.nwb",
+  "size": 5779765408,
+  "asset_id": "0114ea25-a072-4921-8476-0b709f66471a",
+  "sha256": "08408f793839fe1e932f9d8ae27e39e3d7ef1a338e3b864985476d01b402c475",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/627/f13/627f1324-d552-4c44-85d7-d72264c39412",
+  "download": "https://api.dandiarchive.org/api/assets/0114ea25-a072-4921-8476-0b709f66471a/download/",
+  "subject": "40"
+ },
+ {
+  "path": "sub-47/sub-47_ses-20211130T162132_behavior+ophys.nwb",
+  "size": 5779765408,
+  "asset_id": "1f4faa73-add7-43f3-b88f-d8a0f21f5f3f",
+  "sha256": "5bf65744b81f9895d51a14ff10a4877e56347aaf3a0713cf083c07d7af2ce790",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/f92/146/f921465b-5863-43ed-9813-094e38d26531",
+  "download": "https://api.dandiarchive.org/api/assets/1f4faa73-add7-43f3-b88f-d8a0f21f5f3f/download/",
+  "subject": "47"
+ },
+ {
+  "path": "sub-44/sub-44_ses-20211124T142203_behavior+ophys.nwb",
+  "size": 5779955232,
+  "asset_id": "8dd748a0-80cc-44ac-972d-d5ff89b25f57",
+  "sha256": "b92dc54333f012bc7ff1c2b1c06b63990408cc5ecb9176296454baa53c5237cc",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/2c1/d62/2c1d6292-6151-4d9c-9310-da9fb2c5007d",
+  "download": "https://api.dandiarchive.org/api/assets/8dd748a0-80cc-44ac-972d-d5ff89b25f57/download/",
+  "subject": "44"
+ },
+ {
+  "path": "sub-42/sub-42_ses-20211123T150105_behavior+ophys.nwb",
+  "size": 5781121528,
+  "asset_id": "473281f2-a6f9-4029-8a78-cb64c6c93f2b",
+  "sha256": "8a6a81637d3c6ae4c3791961bc463a5c5f40799bbf1916e33453f55a5e75f418",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/058/f4a/058f4a12-b1c9-499a-9890-014dd75edd2a",
+  "download": "https://api.dandiarchive.org/api/assets/473281f2-a6f9-4029-8a78-cb64c6c93f2b/download/",
+  "subject": "42"
+ },
+ {
+  "path": "sub-36/sub-36_ses-20210922T152349_behavior+ophys.nwb",
+  "size": 5781473824,
+  "asset_id": "e268ebc9-cb41-4c35-b0e4-f84a7bed8bf5",
+  "sha256": "c4e74ed745c481f820b0a4bb86fcadd9ddb5a637a332fb7acbe69f520ed895af",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/788/0cd/7880cd9d-1ec7-4830-be25-932753419bdf",
+  "download": "https://api.dandiarchive.org/api/assets/e268ebc9-cb41-4c35-b0e4-f84a7bed8bf5/download/",
+  "subject": "36"
+ },
+ {
+  "path": "sub-38/sub-38_ses-20210924T153057_behavior+ophys.nwb",
+  "size": 5781501192,
+  "asset_id": "a562502c-aa58-464d-bf36-33772e43237c",
+  "sha256": "a05ce4b363ae22f3144441bb88507222f4b82760e25c31fdc5c775c89a252441",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/f5f/554/f5f55461-bbea-4db7-9dde-bfcf565bb602",
+  "download": "https://api.dandiarchive.org/api/assets/a562502c-aa58-464d-bf36-33772e43237c/download/",
+  "subject": "38"
+ },
+ {
+  "path": "sub-33/sub-33_ses-20210913T135736_behavior+ophys.nwb",
+  "size": 5781853472,
+  "asset_id": "de2fc46b-b47a-49a1-8cb4-489e8d1fcd2b",
+  "sha256": "405f6933c579c85488ae3e08deda4023d770330db2152b2cea97740ffa4fb043",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/b83/2d8/b832d84b-a06f-40f6-a913-1f48a97f0357",
+  "download": "https://api.dandiarchive.org/api/assets/de2fc46b-b47a-49a1-8cb4-489e8d1fcd2b/download/",
+  "subject": "33"
+ },
+ {
+  "path": "sub-34/sub-34_ses-20210913T155803_behavior+ophys.nwb",
+  "size": 5782422944,
+  "asset_id": "5e4948e9-0860-4c66-b490-42bcbdd6f6f9",
+  "sha256": "3aec0ff09f833e005aa48a5d6e72e8413541cf680ad023924ef2ef26e2cac802",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/1a0/fa0/1a0fa08d-baa9-4b6d-95d6-83971564cce4",
+  "download": "https://api.dandiarchive.org/api/assets/5e4948e9-0860-4c66-b490-42bcbdd6f6f9/download/",
+  "subject": "34"
+ },
+ {
+  "path": "sub-35/sub-35_ses-20210914T163835_behavior+ophys.nwb",
+  "size": 5782802592,
+  "asset_id": "e771421c-532f-403c-9fc8-847d2b2f0276",
+  "sha256": "07a6fc92d62d1e7f021ce4c58ecd95babe622e1475a04aeb1ec00a6cfd6f7b24",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/d7b/384/d7b3849a-64dd-44f1-96f7-2b111e9c124d",
+  "download": "https://api.dandiarchive.org/api/assets/e771421c-532f-403c-9fc8-847d2b2f0276/download/",
+  "subject": "35"
+ },
+ {
+  "path": "sub-29/sub-29_ses-20220415T151250_behavior+ophys.nwb",
+  "size": 8670393088,
+  "asset_id": "ede9f34a-c3f1-446a-bee1-3b96b06d4f35",
+  "sha256": "93963f726b7f5a543581e5bfb85628347adda38573da4e74ad1332729a00d4c4",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/8c0/391/8c039132-0aac-476f-b5d7-3cfd7dc16db0",
+  "download": "https://api.dandiarchive.org/api/assets/ede9f34a-c3f1-446a-bee1-3b96b06d4f35/download/",
+  "subject": "29"
+ },
+ {
+  "path": "sub-26/sub-26_ses-20210218T134033_behavior+ophys.nwb",
+  "size": 8671837400,
+  "asset_id": "6f5f2485-0f29-496f-ab6b-afdc305d46ba",
+  "sha256": "b8d57ac5178a0e65f8b485da71355989c0068b5e65f618b63abf2fcf724f3017",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/ea9/6e9/ea96e90c-70b0-466c-b3ba-abd15580f81e",
+  "download": "https://api.dandiarchive.org/api/assets/6f5f2485-0f29-496f-ab6b-afdc305d46ba/download/",
+  "subject": "26"
+ },
+ {
+  "path": "sub-18/sub-18_ses-20210202T103436_behavior+ophys.nwb",
+  "size": 8672495096,
+  "asset_id": "ab7669a1-9238-426b-b6e1-82aa96639072",
+  "sha256": "4958597e1975595a24cee2d3e22f4bdcc3193dbd7857d77b066117786b2dfd59",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/001/a4d/001a4d59-9bf8-4474-9124-1c72eae4ba53",
+  "download": "https://api.dandiarchive.org/api/assets/ab7669a1-9238-426b-b6e1-82aa96639072/download/",
+  "subject": "18"
+ },
+ {
+  "path": "sub-20/sub-20_ses-20210205T150429_behavior+ophys.nwb",
+  "size": 8672495096,
+  "asset_id": "38ebe32f-ce4e-4f2d-a5da-4259ff5cab5c",
+  "sha256": "609d319226d4cae36b702827e5cff2b2c9d0850b6d46675a1e83def94ef9eee0",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/326/c26/326c2691-117e-41dc-8de1-0d10ea9390cb",
+  "download": "https://api.dandiarchive.org/api/assets/38ebe32f-ce4e-4f2d-a5da-4259ff5cab5c/download/",
+  "subject": "20"
+ },
+ {
+  "path": "sub-17/sub-17_ses-20210129T151248_behavior+ophys.nwb",
+  "size": 8672714328,
+  "asset_id": "5bd016d1-fddb-44b4-8694-ffa038b14785",
+  "sha256": "2911109c0a513a3abac073683fca6c3adee292d89d6afead3fac5e487ed312b1",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/761/f0a/761f0a4a-a5f3-47c2-b0de-e775a561c576",
+  "download": "https://api.dandiarchive.org/api/assets/5bd016d1-fddb-44b4-8694-ffa038b14785/download/",
+  "subject": "17"
+ },
+ {
+  "path": "sub-19/sub-19_ses-20210204T105459_behavior+ophys.nwb",
+  "size": 8672714328,
+  "asset_id": "3cdc7d5b-a609-4506-ae63-b6201230c4b4",
+  "sha256": "196b7f19c2444f60403aad2e906f534f353d465b1833ddf4e9e632700dce87fa",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/b77/e6e/b77e6e04-f625-4346-9407-cc25723a15ca",
+  "download": "https://api.dandiarchive.org/api/assets/3cdc7d5b-a609-4506-ae63-b6201230c4b4/download/",
+  "subject": "19"
+ },
+ {
+  "path": "sub-21/sub-21_ses-20210210T124621_behavior+ophys.nwb",
+  "size": 8672714328,
+  "asset_id": "7eaf6c78-0459-40c8-9fb0-d2bdc33981c9",
+  "sha256": "892743be6f50d2e11b48bc326aacdd6a14bb2a38bfde44e6c2399d7580153440",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/475/9f6/4759f6f2-ddd4-4da0-9b63-dbc021d31838",
+  "download": "https://api.dandiarchive.org/api/assets/7eaf6c78-0459-40c8-9fb0-d2bdc33981c9/download/",
+  "subject": "21"
+ },
+ {
+  "path": "sub-30/sub-30_ses-20210617T101904_behavior+ophys.nwb",
+  "size": 8672891008,
+  "asset_id": "8602f112-e353-4dee-aac6-399caaead5b7",
+  "sha256": "2db096647d574663ae510a4f62183ef999341157c7e8e3a2e068a8553e90255c",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/84a/2ef/84a2efc8-a1bd-4ebc-bec2-394284697a3d",
+  "download": "https://api.dandiarchive.org/api/assets/8602f112-e353-4dee-aac6-399caaead5b7/download/",
+  "subject": "30"
+ },
+ {
+  "path": "sub-16/sub-16_ses-20210127T122834_behavior+ophys.nwb",
+  "size": 8672933560,
+  "asset_id": "4fca915a-1aad-4f1b-accb-1323e6333080",
+  "sha256": "61ba84fe06eec63b28767c1a564a0bf227f517a3c12695fbde49759551f95932",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/733/891/73389177-44fd-49e5-8160-f4e84aa36695",
+  "download": "https://api.dandiarchive.org/api/assets/4fca915a-1aad-4f1b-accb-1323e6333080/download/",
+  "subject": "16"
+ },
+ {
+  "path": "sub-22/sub-22_ses-20210211T144219_behavior+ophys.nwb",
+  "size": 8673152792,
+  "asset_id": "ed5313ca-5ea7-4e8c-83be-2325e5e2a555",
+  "sha256": "a864bc71808ed962b0e9fff35a05d6c282b89628af343798e6c6b051369243d5",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/263/3bd/2633bd6a-b95d-43f8-bab7-2014aad8609d",
+  "download": "https://api.dandiarchive.org/api/assets/ed5313ca-5ea7-4e8c-83be-2325e5e2a555/download/",
+  "subject": "22"
+ },
+ {
+  "path": "sub-32/sub-32_ses-20210618T104714_behavior+ophys.nwb",
+  "size": 8673329440,
+  "asset_id": "cf154a60-3b4e-4924-9f7b-e22940bc525d",
+  "sha256": "2fb1cae293c7552327da4840a017ceb63250a833616fa375e602c08f18b5214d",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/9f6/300/9f63002d-899e-4242-ab66-7002fbaf375a",
+  "download": "https://api.dandiarchive.org/api/assets/cf154a60-3b4e-4924-9f7b-e22940bc525d/download/",
+  "subject": "32"
+ },
+ {
+  "path": "sub-23/sub-23_ses-20210216T111909_behavior+ophys.nwb",
+  "size": 8673372024,
+  "asset_id": "2c207723-6f19-4f3a-8f1d-03a9f6871e6c",
+  "sha256": "f91ed868b35c03df2b47fa3f86344ba2d3be14b39e20fec042ebcb4f7a0b94d9",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/233/ce9/233ce99c-a4f2-4d16-97ab-9443217979e7",
+  "download": "https://api.dandiarchive.org/api/assets/2c207723-6f19-4f3a-8f1d-03a9f6871e6c/download/",
+  "subject": "23"
+ },
+ {
+  "path": "sub-25/sub-25_ses-20210216T165850_behavior+ophys.nwb",
+  "size": 8673372024,
+  "asset_id": "832657ba-456f-4cc6-bba6-5859a083674a",
+  "sha256": "afbe6b8bfd4880b8befb626fadb67011b8258072f2871d3f5eb226a8b966e40e",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/a6f/09b/a6f09b8e-9cd0-40ad-9d59-e29bfda7be31",
+  "download": "https://api.dandiarchive.org/api/assets/832657ba-456f-4cc6-bba6-5859a083674a/download/",
+  "subject": "25"
+ },
+ {
+  "path": "sub-28/sub-28_ses-20210219T134342_behavior+ophys.nwb",
+  "size": 8673372024,
+  "asset_id": "4086c3b6-f892-4e59-9b1c-2558e3275c00",
+  "sha256": "f0378a378cba843a53cd4b4c8e4647571b8c5d52fa6cf0caaa1c55fd6a616bdd",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/f63/5f6/f635f62c-cdcd-4c35-8bce-1908a7e92b3b",
+  "download": "https://api.dandiarchive.org/api/assets/4086c3b6-f892-4e59-9b1c-2558e3275c00/download/",
+  "subject": "28"
+ },
+ {
+  "path": "sub-24/sub-24_ses-20210216T125551_behavior+ophys.nwb",
+  "size": 8673591256,
+  "asset_id": "78b48f05-4470-41c4-9487-5a9a90db0409",
+  "sha256": "0989dd9a3e24330053daa031e397a6f32c058bf4d0123dd89830f66eb4cf446e",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/0f3/345/0f334535-2fd4-43df-92ae-6e053f030788",
+  "download": "https://api.dandiarchive.org/api/assets/78b48f05-4470-41c4-9487-5a9a90db0409/download/",
+  "subject": "24"
+ },
+ {
+  "path": "sub-27/sub-27_ses-20210219T120646_behavior+ophys.nwb",
+  "size": 8673591256,
+  "asset_id": "fe044521-4a9f-4b7e-8318-99aa3cf3b9d6",
+  "sha256": "d7cd305ddb321d0822e19258465bb74cbe042c7924a6cc85f462ea1b744c4fe4",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/bf6/f05/bf6f05e1-461d-4439-a725-19505d1906ad",
+  "download": "https://api.dandiarchive.org/api/assets/fe044521-4a9f-4b7e-8318-99aa3cf3b9d6/download/",
+  "subject": "27"
+ },
+ {
+  "path": "sub-1/sub-1_ses-20201019T000000_behavior+ophys.nwb",
+  "size": 8675125880,
+  "asset_id": "b9a74235-dfbc-47de-a914-21285df35bb9",
+  "sha256": "0b8eff6b0f9ee7686646e32f3554a7de30db646666774122aabee7b7bb6cb522",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/210/bb8/210bb8c6-0616-47dc-921f-b5c41575769c",
+  "download": "https://api.dandiarchive.org/api/assets/b9a74235-dfbc-47de-a914-21285df35bb9/download/",
+  "subject": "1"
+ },
+ {
+  "path": "sub-2/sub-2_ses-20201020T000000_behavior+ophys.nwb",
+  "size": 8675345112,
+  "asset_id": "5746c57f-dba8-4be4-a331-2feadc5e2edd",
+  "sha256": "cc68ede65c6a4d5fafc5c6da168789f1605f5324fddaf9a8e1dd6e4975a74f95",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/383/5b6/3835b6b2-474a-439b-b6e1-b54416b9d1ec",
+  "download": "https://api.dandiarchive.org/api/assets/5746c57f-dba8-4be4-a331-2feadc5e2edd/download/",
+  "subject": "2"
+ },
+ {
+  "path": "sub-31/sub-31_ses-20210617T114827_behavior+ophys.nwb",
+  "size": 8675392392,
+  "asset_id": "cef4e85f-ae6f-4d12-8477-a1377405641e",
+  "sha256": "025aa73541d8c506e3b69ee3ab2434fbce5e230d8c0423fc359a6238ea1d2463",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/10b/c3a/10bc3ab4-b406-43a8-88f8-475fb68c53cf",
+  "download": "https://api.dandiarchive.org/api/assets/cef4e85f-ae6f-4d12-8477-a1377405641e/download/",
+  "subject": "31"
+ },
+ {
+  "path": "sub-3/sub-3_ses-20201020T000000_behavior+ophys.nwb",
+  "size": 8675564344,
+  "asset_id": "9d005a84-a550-4d80-9eaf-168fd420ea70",
+  "sha256": "e5bf8cc1ba1973e1e6be0bd890828232b96c249e08fc3ded41782fae1f2aab2b",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/90c/bfc/90cbfca0-e6bd-4c41-bc07-d1d7e3d913a5",
+  "download": "https://api.dandiarchive.org/api/assets/9d005a84-a550-4d80-9eaf-168fd420ea70/download/",
+  "subject": "3"
+ },
+ {
+  "path": "sub-4/sub-4_ses-20201027T000000_behavior+ophys.nwb",
+  "size": 8675698312,
+  "asset_id": "8659ee1b-e635-4280-8962-b9754745d165",
+  "sha256": "2bfa5c2138382d502d1ab3b92a92fab9e8746d33eb9b0767bd325683e822ebca",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/743/877/743877ad-079d-4f32-aafe-52ab89599200",
+  "download": "https://api.dandiarchive.org/api/assets/8659ee1b-e635-4280-8962-b9754745d165/download/",
+  "subject": "4"
+ },
+ {
+  "path": "sub-15/sub-15_ses-20201208T000000_behavior+ophys.nwb",
+  "size": 8676002808,
+  "asset_id": "b785e003-730f-4649-a70c-1002ff12d132",
+  "sha256": "35b1208de73853435ae2be8b6aa51854820681938cccd57abbd8dc660477520e",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/13b/681/13b68133-d1c4-46f2-81c5-ab4cc804084c",
+  "download": "https://api.dandiarchive.org/api/assets/b785e003-730f-4649-a70c-1002ff12d132/download/",
+  "subject": "15"
+ },
+ {
+  "path": "sub-8/sub-8_ses-20201117T000000_behavior+ophys.nwb",
+  "size": 8676002808,
+  "asset_id": "a05a0b7b-4797-40f6-a67b-5c9cb2b54d9a",
+  "sha256": "d799c79a694ffc3406f5e8bd2fc2dae8eabb9ee7ffb99bac004b12c05482ff19",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/ae2/ff6/ae2ff6af-b846-4240-996f-b10e2ed4241b",
+  "download": "https://api.dandiarchive.org/api/assets/a05a0b7b-4797-40f6-a67b-5c9cb2b54d9a/download/",
+  "subject": "8"
+ },
+ {
+  "path": "sub-11/sub-11_ses-20201130T000000_behavior+ophys.nwb",
+  "size": 8676222040,
+  "asset_id": "04c53800-d54f-4cae-a5e6-1fdc1516ff61",
+  "sha256": "ce899705263e4fd7677b8209305eb9066e1ceef8c56b96a37443fe2fd5bda92a",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/016/705/01670587-9146-47a0-af2c-b9f20e037d94",
+  "download": "https://api.dandiarchive.org/api/assets/04c53800-d54f-4cae-a5e6-1fdc1516ff61/download/",
+  "subject": "11"
+ },
+ {
+  "path": "sub-13/sub-13_ses-20201201T000000_behavior+ophys.nwb",
+  "size": 8676222040,
+  "asset_id": "3f72e379-0a73-4558-b5be-e4faa2e74a29",
+  "sha256": "4337914a87e4969214a7da1504a4e72bae28552ba18608d96b58d11575d367b9",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/e3a/9a8/e3a9a83e-f4cb-474b-90e5-882a0e8f8be8",
+  "download": "https://api.dandiarchive.org/api/assets/3f72e379-0a73-4558-b5be-e4faa2e74a29/download/",
+  "subject": "13"
+ },
+ {
+  "path": "sub-5/sub-5_ses-20201110T000000_behavior+ophys.nwb",
+  "size": 8676222040,
+  "asset_id": "3e3f2c0e-44e9-489b-bf08-33dc3e57182b",
+  "sha256": "6396631f0ab9ba016284a0fbaf337f278e348017da954ecc0f0e99c730e66172",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/d18/9c2/d189c27e-d692-4f5e-91af-dbe1370ae86e",
+  "download": "https://api.dandiarchive.org/api/assets/3e3f2c0e-44e9-489b-bf08-33dc3e57182b/download/",
+  "subject": "5"
+ },
+ {
+  "path": "sub-10/sub-10_ses-20201127T000000_behavior+ophys.nwb",
+  "size": 8676318232,
+  "asset_id": "ca2303bd-df35-40a0-8125-e400ca2727dd",
+  "sha256": "7b99ae389ce37422e6fe482e632a5728dc9a7184a1a84ed295f4a9cf3d6c133e",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/0a4/a73/0a4a7354-988d-48aa-8cad-3f4afa835834",
+  "download": "https://api.dandiarchive.org/api/assets/ca2303bd-df35-40a0-8125-e400ca2727dd/download/",
+  "subject": "10"
+ },
+ {
+  "path": "sub-12/sub-12_ses-20201201T000000_behavior+ophys.nwb",
+  "size": 8676441272,
+  "asset_id": "8ccd192b-815b-4dfa-8708-dd7578376a4f",
+  "sha256": "c7e12fc4c5ad136bf764876584a388079358be66af8ee230f5e07a7197ca0d1e",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/e01/c70/e01c705c-b41f-4716-b433-cc756bd77315",
+  "download": "https://api.dandiarchive.org/api/assets/8ccd192b-815b-4dfa-8708-dd7578376a4f/download/",
+  "subject": "12"
+ },
+ {
+  "path": "sub-6/sub-6_ses-20201111T000000_behavior+ophys.nwb",
+  "size": 8676441272,
+  "asset_id": "9440113e-0e46-4238-8676-8656046b7c5c",
+  "sha256": "3348d32a1a58994abd0d69a8fe04d1c3a7753092a2ab543c1c81ebe09b18a541",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/beb/4f9/beb4f91b-1762-4406-abd9-325aeae34e63",
+  "download": "https://api.dandiarchive.org/api/assets/9440113e-0e46-4238-8676-8656046b7c5c/download/",
+  "subject": "6"
+ },
+ {
+  "path": "sub-14/sub-14_ses-20201203T000000_behavior+ophys.nwb",
+  "size": 8676660504,
+  "asset_id": "8be93430-e6f3-4efa-bb0d-fee7bafa210f",
+  "sha256": "00e34b8650ac94797bedee873659db87e1a5db06d35478d731ea11e1dcba16c9",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/f45/907/f45907ad-fa69-4db1-be8a-b994eae18f24",
+  "download": "https://api.dandiarchive.org/api/assets/8be93430-e6f3-4efa-bb0d-fee7bafa210f/download/",
+  "subject": "14"
+ },
+ {
+  "path": "sub-9/sub-9_ses-20201120T000000_behavior+ophys.nwb",
+  "size": 8676660504,
+  "asset_id": "f5e579fa-9686-4f78-bb1f-5b755c4cc6d9",
+  "sha256": "ec0b86d81787fe6735eec0f4b5540c01b7e224af984dcb6e121738eb0b32ab3e",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/2d5/9ed/2d59ed9d-4c21-4835-a29a-e37523575f36",
+  "download": "https://api.dandiarchive.org/api/assets/f5e579fa-9686-4f78-bb1f-5b755c4cc6d9/download/",
+  "subject": "9"
+ },
+ {
+  "path": "sub-7/sub-7_ses-20201113T000000_behavior+ophys.nwb",
+  "size": 8677318200,
+  "asset_id": "78fd2df6-fc30-4679-938f-de98c2e3dd98",
+  "sha256": "cfcc2650ff6f4781ab565a53839eeff3e7b3b2b924b82b743a61b812bf642bbb",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/e1b/ade/e1bade88-7f6d-44fc-9329-5ed51dd4ed04",
+  "download": "https://api.dandiarchive.org/api/assets/78fd2df6-fc30-4679-938f-de98c2e3dd98/download/",
+  "subject": "7"
+ },
+ {
+  "path": "sub-61/sub-61_ses-20220208T161218_behavior+ophys.nwb",
+  "size": 13638939031,
+  "asset_id": "8dd7c2c4-e17e-45f3-a314-5a55fe4345b8",
+  "sha256": "1300a6c637033184b3d71dee7edd542255af7ee975929085b7ba995fe1463a4f",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/820/c1b/820c1b96-7a97-47db-9b27-fbb917bb48cd",
+  "download": "https://api.dandiarchive.org/api/assets/8dd7c2c4-e17e-45f3-a314-5a55fe4345b8/download/",
+  "subject": "61"
+ },
+ {
+  "path": "sub-59/sub-59_ses-20220203T150920_behavior+ophys.nwb",
+  "size": 13645406215,
+  "asset_id": "4df704fa-1197-42cf-831c-a5d3429794d7",
+  "sha256": "2b25a86c0945f3e699932006ca5991b1e8b1abdb193eaf54dc7071befcd8031c",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/7d6/d96/7d6d9640-b9b4-4782-84a2-2a4e66da0026",
+  "download": "https://api.dandiarchive.org/api/assets/4df704fa-1197-42cf-831c-a5d3429794d7/download/",
+  "subject": "59"
+ },
+ {
+  "path": "sub-48/sub-48_ses-20211228T121405_behavior+ophys.nwb",
+  "size": 13732214097,
+  "asset_id": "a0ce5461-374d-4ebf-954d-82732df5f389",
+  "sha256": "bed37e5d15313a82d6d165a5c2934712ca67090c8e1f9a4c1227a4ae7af016ba",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/7d4/467/7d44672e-11b3-4584-84e9-e880125770ae",
+  "download": "https://api.dandiarchive.org/api/assets/a0ce5461-374d-4ebf-954d-82732df5f389/download/",
+  "subject": "48"
+ },
+ {
+  "path": "sub-55/sub-55_ses-20220127T150558_behavior+ophys.nwb",
+  "size": 13902922649,
+  "asset_id": "126290ac-8491-45c0-9888-2f413551c316",
+  "sha256": "d1f8bc25afbf629b8e296217dc248482dfd8855ef1b12a846a900aaaef9e61aa",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/6e8/599/6e8599a5-71ae-4045-b17f-912744660795",
+  "download": "https://api.dandiarchive.org/api/assets/126290ac-8491-45c0-9888-2f413551c316/download/",
+  "subject": "55"
+ },
+ {
+  "path": "sub-52/sub-52_ses-20211231T095659_behavior+ophys.nwb",
+  "size": 13954762045,
+  "asset_id": "9eaee602-365f-489e-b187-dfcf912219d5",
+  "sha256": "7db1b071b81969d6b42c7502036371688657745df588e8ca668ca9210cb1e673",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/e90/631/e9063160-5253-4dc6-acb9-8460d80febb0",
+  "download": "https://api.dandiarchive.org/api/assets/9eaee602-365f-489e-b187-dfcf912219d5/download/",
+  "subject": "52"
+ },
+ {
+  "path": "sub-54/sub-54_ses-20220126T164552_behavior+ophys.nwb",
+  "size": 14149021704,
+  "asset_id": "dfad205a-df7c-4eaa-b416-5851380f19e7",
+  "sha256": "26eb6b5f9b280271f79fb10bd3e2b497bdf29556e04a13a5a62647fa68ab60e8",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/3de/356/3de356e8-ed14-4a82-8623-565985f11bc2",
+  "download": "https://api.dandiarchive.org/api/assets/dfad205a-df7c-4eaa-b416-5851380f19e7/download/",
+  "subject": "54"
+ },
+ {
+  "path": "sub-60/sub-60_ses-20220204T144141_behavior+ophys.nwb",
+  "size": 14197058546,
+  "asset_id": "dcc7a393-802a-4da9-9c98-0f2b13670f9c",
+  "sha256": "3d258d5880deb687f2054a2fc5abae3dd6c2cb4ed0cd2e1330b922fd96ae1509",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/623/5b7/6235b753-5511-4bf6-8cd4-1c2acc68c99f",
+  "download": "https://api.dandiarchive.org/api/assets/dcc7a393-802a-4da9-9c98-0f2b13670f9c/download/",
+  "subject": "60"
+ },
+ {
+  "path": "sub-58/sub-58_ses-20220203T134033_behavior+ophys.nwb",
+  "size": 14318059976,
+  "asset_id": "fff8c376-d0ce-4f7b-af69-8b6bf2424f14",
+  "sha256": "31384193f9367ba45316f3a804005573467167e0926c241376c8b41c982b4a58",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/190/f7d/190f7d16-af82-40b3-a410-70e51b9ff00c",
+  "download": "https://api.dandiarchive.org/api/assets/fff8c376-d0ce-4f7b-af69-8b6bf2424f14/download/",
+  "subject": "58"
+ },
+ {
+  "path": "sub-49/sub-49_ses-20211229T110202_behavior+ophys.nwb",
+  "size": 14396727077,
+  "asset_id": "8a843be8-c90f-4fb9-beda-840a1cfe5e13",
+  "sha256": "d671131aad4161800d4ec8e160b6ab9fbcafe7904042cf6b20a63e93e82fa400",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/90a/3c5/90a3c5e8-2f66-46cf-a9db-b162160fb8a0",
+  "download": "https://api.dandiarchive.org/api/assets/8a843be8-c90f-4fb9-beda-840a1cfe5e13/download/",
+  "subject": "49"
+ },
+ {
+  "path": "sub-57/sub-57_ses-20220201T145726_behavior+ophys.nwb",
+  "size": 14490874943,
+  "asset_id": "7bcccd89-b667-4165-8383-11e566b61580",
+  "sha256": "ec1d19918b52bf1a1cb53fbe29bfc532381573ef98bc362cf32579e591730020",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/247/8a6/2478a6eb-5df2-404b-aade-9dab40c005bc",
+  "download": "https://api.dandiarchive.org/api/assets/7bcccd89-b667-4165-8383-11e566b61580/download/",
+  "subject": "57"
+ },
+ {
+  "path": "sub-50/sub-50_ses-20211229T143805_behavior+ophys.nwb",
+  "size": 14825963872,
+  "asset_id": "8418ffc4-1500-4863-9766-af96f32b862b",
+  "sha256": "fe1b6aa2b91d6f6bf8919544665b9be5c3afade719319fc8b60fa8953293a3b5",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/107/634/107634f1-d43e-4eb7-8e6b-670b3335bd72",
+  "download": "https://api.dandiarchive.org/api/assets/8418ffc4-1500-4863-9766-af96f32b862b/download/",
+  "subject": "50"
+ },
+ {
+  "path": "sub-56/sub-56_ses-20220128T144854_behavior+ophys.nwb",
+  "size": 14939639025,
+  "asset_id": "88722f52-c0a1-44a7-a4c7-52695c1fe0c7",
+  "sha256": "713363f58e6f64ddecccb8f7c24c80dbe41a8b4b591ffbb0cbd3e31fefbe69d0",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/1de/52f/1de52f8c-84f0-4f6c-9e7f-913b146e2c57",
+  "download": "https://api.dandiarchive.org/api/assets/88722f52-c0a1-44a7-a4c7-52695c1fe0c7/download/",
+  "subject": "56"
+ },
+ {
+  "path": "sub-53/sub-53_ses-20220105T145617_behavior+ophys.nwb",
+  "size": 15229959784,
+  "asset_id": "d07b78b6-66fb-4ce9-beb9-712a2daaba16",
+  "sha256": "7b5ee796ec5569dd879d4e5a9f8ea32991998c57d13f9b2b5ff1c248c104ba9c",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/e53/e08/e53e084e-eed9-41ff-b138-92acdf6946d0",
+  "download": "https://api.dandiarchive.org/api/assets/d07b78b6-66fb-4ce9-beb9-712a2daaba16/download/",
+  "subject": "53"
+ },
+ {
+  "path": "sub-51/sub-51_ses-20211230T115615_behavior+ophys.nwb",
+  "size": 17044568523,
+  "asset_id": "4be60598-3f6f-4d6e-82e6-867252e14a57",
+  "sha256": "279fb0dea4b406063ceb7234e06822b9482eb262281b899f6bc21e0571c55e40",
+  "s3": "https://dandiarchive.s3.amazonaws.com/blobs/f51/7b2/f517b21d-3b9f-4a77-89a4-5a6929a77d2c",
+  "download": "https://api.dandiarchive.org/api/assets/4be60598-3f6f-4d6e-82e6-867252e14a57/download/",
+  "subject": "51"
+ }
+]

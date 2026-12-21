@@ -1,0 +1,21 @@
+{
+  "frozen_at": "2026-11-06 08:08:33 EST",
+  "sha256": {
+    "PREREG.md": "c452e95f60b6d5f0b9c04829dc53cced5274ee98c570fccf3dbede284f6423b4",
+    "system.py": "d0e48b03196811c020d8fbd9493b2ab7f629fa56d8a17fb7f552f06c32f46f6e",
+    "make_dataset.py": "d8bca6e1c1c8797476a041e86acb27af4c0b25f392ef6db025af44f1336c78c1",
+    "run_experiment.py": "0c9b7e5b409d91865fbcb25fba6c1cc5e7f56cd1274cc52760c298e652ad97b8",
+    "cards.json": "92306295cd704945e523904da0c72386fcac089617494dd25a834893e2654148",
+    "facts.json": "8269d63297cb33d7f8a33c89c77f076a9189bec020f3137790983260714a87c5",
+    "questions.json": "f35c872b2658f47cc3536431f048b8722c26aed75d6e686472aa3b3aa498822b",
+    "settings.json": "a8620833a32f127441133f3cd958a0ff81249c833e20724403880fc77dc36489",
+    "source_manifest.json": "e118b562a1f3040ba1f45ec5fc8a42fd12401b2646ddf6a6369242288442e96c",
+    "dataset_audit.json": "776435c4e8ceea51c17d0325e0bed38e62b3487c2d3ac25f77bb21e619fcfddc",
+    "prereg_lock.json": "be427403ecea2d197074174cb6122c01e8e0e3a157eecb9f15b6192759031f7e",
+    "RESEARCH.md": "b4beba3c74b965bf2447a7b22fb505a2bd6c9e1a1e63d759da2b1ed344bf0e07"
+  },
+  "post_run_doc_updates": [
+    "RESEARCH.md"
+  ],
+  "note": "Post-score documentation hash refresh only; questions/system/PREREG unchanged from scoring freeze."
+}

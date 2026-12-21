@@ -1,0 +1,92 @@
+{
+  "plant": {
+    "V0": 0.95,
+    "T": 55.0,
+    "w": 0.02,
+    "phi": -0.3
+  },
+  "recovered": true,
+  "recovery_detail": {
+    "fitted": {
+      "V0": 0.9347909850370895,
+      "T": 56.780137207737404,
+      "w": 0.019839666570287004,
+      "phi": -0.2710064222566331
+    },
+    "plant": {
+      "V0": 0.95,
+      "T": 55.0,
+      "w": 0.02,
+      "phi": -0.3
+    },
+    "rel_err_T": 0.032366131049770985,
+    "abs_err_w": 0.00016033342971299644,
+    "best_name": "template:drift",
+    "best_family": "drift",
+    "best_val_nll": 3285.250362944663,
+    "ramsey_val_nll": 3285.4704879732826
+  },
+  "test_nll_bits_ramsey_on_plant": 3998.1393112241994,
+  "search_best": {
+    "name": "template:drift",
+    "family": "drift",
+    "expr": "0.5*(1+V0*exp(-t/T)*cos((w0+alpha*t)*t+phi))",
+    "params": {
+      "V0": 0.9344798690721007,
+      "T": 56.93625642623092,
+      "w0": 0.021979269583408078,
+      "alpha": -3.770751672960752e-05,
+      "phi": -0.28025774267687475
+    },
+    "k": 5,
+    "train_nll_bits": 11136.115260368048,
+    "val_nll_bits": 3285.250362944663,
+    "train_tvd": 0.009284223388430234,
+    "val_tvd": 0.0033584246943767077,
+    "bic_train": 15485.78643590546,
+    "known_form": true,
+    "reparam_of": "B5_drift_detuning"
+  },
+  "null_false_discovery": false,
+  "null_best": {
+    "name": "gp:cos(t)",
+    "family": "gp",
+    "expr": "0.5*(1+clip(0.0317*cos(t))*cos(w*t+phi))",
+    "params": {
+      "consts": {
+        "c0": 7.815412967002451,
+        "c1": 198.81277472019954,
+        "c2": 178.04647725963932
+      },
+      "scale": 0.03169114708896372,
+      "w": 0.02217313276577536,
+      "phi": -1.117940194745183,
+      "tree": "cos(t)"
+    },
+    "k": 6,
+    "train_nll_bits": 14334.084987796614,
+    "val_nll_bits": 4094.5031793908565,
+    "train_tvd": 0.007549388449820263,
+    "val_tvd": 0.005646354613920365,
+    "bic_train": 19928.68436520701,
+    "known_form": false,
+    "reparam_of": null
+  },
+  "null_const_val_nll": 4096.0,
+  "null_boot": {
+    "delta_mean": -0.7484103045719621,
+    "ci95": [
+      -1.4705941351298861,
+      -0.026226474014038104
+    ],
+    "excludes_0": true,
+    "n_boot": 2000,
+    "n_conditions": 2
+  },
+  "null_bic": {
+    "osc": 19928.68436520701,
+    "const": 19873.91596101475
+  },
+  "budget": 60,
+  "gate_pass": true
+}

@@ -1,0 +1,15 @@
+{
+  "study": "NEURON-11",
+  "arms": ["A1", "A2", "A3", "A4"],
+  "primary_downstream": "n7_hsr",
+  "confound_report": "jarvis_cad",
+  "threads": 1,
+  "nice": 19,
+  "deterministic": true,
+  "tie_break": ["lower_intent_name", "lower_interpretation_id"],
+  "gold_path": "gold/reviewed_situations_amended.json",
+  "utterances_path": "gold/reviewed_utterances_amended.jsonl",
+  "primary_slice_S": ["u009","u010","u012","u013","u014","u016","u017","u018","u019","u020","u021","u022","u023","u024","u025","u026","u027","u028","u029","u030","u031","u032","u033","u041","u043"],
+  "regression_slice_R": ["u001","u002","u003","u004","u005","u006","u007","u008"],
+  "missing_denied_ids": ["u030","u031","u032","u033","u034","u035","u036"]
+}

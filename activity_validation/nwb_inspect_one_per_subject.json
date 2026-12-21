@@ -1,0 +1,2415 @@
+[
+ {
+  "path": "sub-63/sub-63_ses-20210614T113446_behavior+ophys.nwb",
+  "size": 131389530,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly63",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   276,
+   48
+  ],
+  "nframes": 276,
+  "dur_s": 29.98,
+  "intervals": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": null,
+  "ntrials": null,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    276
+   ]
+  }
+ },
+ {
+  "path": "sub-64/sub-64_ses-20210615T094500_behavior+ophys.nwb",
+  "size": 127829985,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly64",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   276,
+   49
+  ],
+  "nframes": 276,
+  "dur_s": 29.98,
+  "intervals": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": null,
+  "ntrials": null,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    276
+   ]
+  }
+ },
+ {
+  "path": "sub-68/sub-68_ses-20210618T140240_behavior+ophys.nwb",
+  "size": 130074590,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly68",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   276,
+   36
+  ],
+  "nframes": 276,
+  "dur_s": 29.98,
+  "intervals": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": null,
+  "ntrials": null,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    276
+   ]
+  }
+ },
+ {
+  "path": "sub-62/sub-62_ses-20210609T150615_behavior+ophys.nwb",
+  "size": 116202320,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly62",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   276,
+   43
+  ],
+  "nframes": 276,
+  "dur_s": 29.98,
+  "intervals": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": null,
+  "ntrials": null,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    276
+   ]
+  }
+ },
+ {
+  "path": "sub-66/sub-66_ses-20210616T152846_behavior+ophys.nwb",
+  "size": 136631195,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly66",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   276,
+   51
+  ],
+  "nframes": 276,
+  "dur_s": 29.98,
+  "intervals": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": null,
+  "ntrials": null,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    276
+   ]
+  }
+ },
+ {
+  "path": "sub-30/sub-30_ses-20210617T101904_behavior+ophys.nwb",
+  "size": 8672891008,
+  "desc": "fly presented with both cues in closed-loop",
+  "ident": "Fly30",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   11018,
+   34
+  ],
+  "nframes": 11018,
+  "dur_s": 1199.98,
+  "intervals": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": null,
+  "ntrials": null,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    11018
+   ]
+  }
+ },
+ {
+  "path": "sub-65/sub-65_ses-20210615T104742_behavior+ophys.nwb",
+  "size": 117963373,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly65",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   276,
+   50
+  ],
+  "nframes": 276,
+  "dur_s": 29.98,
+  "intervals": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": null,
+  "ntrials": null,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    276
+   ]
+  }
+ },
+ {
+  "path": "sub-37/sub-37_ses-20210923T111726_behavior+ophys.nwb",
+  "size": 4337450240,
+  "desc": "fly presented with both cues in closed-loop",
+  "ident": "Fly37",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   5508,
+   31
+  ],
+  "nframes": 5508,
+  "dur_s": 599.98,
+  "intervals": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": null,
+  "ntrials": null,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    5508
+   ]
+  }
+ },
+ {
+  "path": "sub-34/sub-34_ses-20210913T155803_behavior+ophys.nwb",
+  "size": 5782422944,
+  "desc": "fly presented with both cues in closed-loop",
+  "ident": "Fly34",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   7344,
+   34
+  ],
+  "nframes": 7344,
+  "dur_s": 799.98,
+  "intervals": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": null,
+  "ntrials": null,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    7344
+   ]
+  }
+ },
+ {
+  "path": "sub-32/sub-32_ses-20210618T104714_behavior+ophys.nwb",
+  "size": 8673329440,
+  "desc": "fly presented with both cues in closed-loop",
+  "ident": "Fly32",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   11018,
+   36
+  ],
+  "nframes": 11018,
+  "dur_s": 1199.98,
+  "intervals": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": null,
+  "ntrials": null,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    11018
+   ]
+  }
+ },
+ {
+  "path": "sub-43/sub-43_ses-20211123T173743_behavior+ophys.nwb",
+  "size": 5779575584,
+  "desc": "fly presented with both cues in closed-loop",
+  "ident": "Fly43",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   7344,
+   19
+  ],
+  "nframes": 7344,
+  "dur_s": 799.98,
+  "intervals": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": null,
+  "ntrials": null,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    7344
+   ]
+  }
+ },
+ {
+  "path": "sub-47/sub-47_ses-20211130T162132_behavior+ophys.nwb",
+  "size": 5779765408,
+  "desc": "fly presented with both cues in closed-loop",
+  "ident": "Fly47",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   7344,
+   20
+  ],
+  "nframes": 7344,
+  "dur_s": 799.98,
+  "intervals": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": null,
+  "ntrials": null,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    7344
+   ]
+  }
+ },
+ {
+  "path": "sub-31/sub-31_ses-20210617T114827_behavior+ophys.nwb",
+  "size": 8675392392,
+  "desc": "fly presented with both cues in closed-loop",
+  "ident": "Fly31",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   11017,
+   49
+  ],
+  "nframes": 11017,
+  "dur_s": 1199.98,
+  "intervals": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": null,
+  "ntrials": null,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    11017
+   ]
+  }
+ },
+ {
+  "path": "sub-33/sub-33_ses-20210913T135736_behavior+ophys.nwb",
+  "size": 5781853472,
+  "desc": "fly presented with both cues in closed-loop",
+  "ident": "Fly33",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   7344,
+   31
+  ],
+  "nframes": 7344,
+  "dur_s": 799.98,
+  "intervals": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": null,
+  "ntrials": null,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    7344
+   ]
+  }
+ },
+ {
+  "path": "sub-44/sub-44_ses-20211124T142203_behavior+ophys.nwb",
+  "size": 5779955232,
+  "desc": "fly presented with both cues in closed-loop",
+  "ident": "Fly44",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   7344,
+   21
+  ],
+  "nframes": 7344,
+  "dur_s": 799.98,
+  "intervals": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": null,
+  "ntrials": null,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    7344
+   ]
+  }
+ },
+ {
+  "path": "sub-40/sub-40_ses-20211122T150039_behavior+ophys.nwb",
+  "size": 5779765408,
+  "desc": "fly presented with both cues in closed-loop",
+  "ident": "Fly40",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   7344,
+   20
+  ],
+  "nframes": 7344,
+  "dur_s": 799.98,
+  "intervals": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": null,
+  "ntrials": null,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    7344
+   ]
+  }
+ },
+ {
+  "path": "sub-45/sub-45_ses-20211124T160918_behavior+ophys.nwb",
+  "size": 5779385760,
+  "desc": "fly presented with both cues in closed-loop",
+  "ident": "Fly45",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   7344,
+   18
+  ],
+  "nframes": 7344,
+  "dur_s": 799.98,
+  "intervals": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": null,
+  "ntrials": null,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    7344
+   ]
+  }
+ },
+ {
+  "path": "sub-41/sub-41_ses-20211122T162224_behavior+ophys.nwb",
+  "size": 5779575584,
+  "desc": "fly presented with both cues in closed-loop",
+  "ident": "Fly41",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   7344,
+   19
+  ],
+  "nframes": 7344,
+  "dur_s": 799.98,
+  "intervals": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": null,
+  "ntrials": null,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    7344
+   ]
+  }
+ },
+ {
+  "path": "sub-39/sub-39_ses-20210924T165311_behavior+ophys.nwb",
+  "size": 4336399424,
+  "desc": "fly presented with an initial block of a closed-loop visual cue",
+  "ident": "Fly39",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   5508,
+   25
+  ],
+  "nframes": 5508,
+  "dur_s": 599.98,
+  "intervals": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": null,
+  "ntrials": null,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    5508
+   ]
+  }
+ },
+ {
+  "path": "sub-38/sub-38_ses-20210924T153057_behavior+ophys.nwb",
+  "size": 5781501192,
+  "desc": "fly presented with both cues in closed-loop",
+  "ident": "Fly38",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   7345,
+   25
+  ],
+  "nframes": 7345,
+  "dur_s": 799.98,
+  "intervals": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": null,
+  "ntrials": null,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    7345
+   ]
+  }
+ },
+ {
+  "path": "sub-18/sub-18_ses-20210202T103436_behavior+ophys.nwb",
+  "size": 8672495096,
+  "desc": "fly presented with a bright visual cue of varying gain",
+  "ident": "Fly18",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   11020,
+   25
+  ],
+  "nframes": 11020,
+  "dur_s": 1199.9800000000002,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_gain",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 3,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    11020
+   ]
+  }
+ },
+ {
+  "path": "sub-36/sub-36_ses-20210922T152349_behavior+ophys.nwb",
+  "size": 5781473824,
+  "desc": "fly presented with both cues in closed-loop",
+  "ident": "Fly36",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   7344,
+   29
+  ],
+  "nframes": 7344,
+  "dur_s": 799.98,
+  "intervals": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": null,
+  "ntrials": null,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    7344
+   ]
+  }
+ },
+ {
+  "path": "sub-42/sub-42_ses-20211123T150105_behavior+ophys.nwb",
+  "size": 5781121528,
+  "desc": "fly presented with both cues in closed-loop",
+  "ident": "Fly42",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   7345,
+   23
+  ],
+  "nframes": 7345,
+  "dur_s": 799.98,
+  "intervals": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": null,
+  "ntrials": null,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    7345
+   ]
+  }
+ },
+ {
+  "path": "sub-20/sub-20_ses-20210205T150429_behavior+ophys.nwb",
+  "size": 8672495096,
+  "desc": "fly presented with a bright visual cue of varying gain",
+  "ident": "Fly20",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   11020,
+   25
+  ],
+  "nframes": 11020,
+  "dur_s": 1199.9800000000002,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_gain",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 3,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    11020
+   ]
+  }
+ },
+ {
+  "path": "sub-35/sub-35_ses-20210914T163835_behavior+ophys.nwb",
+  "size": 5782802592,
+  "desc": "fly presented with both cues in closed-loop",
+  "ident": "Fly35",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   7344,
+   36
+  ],
+  "nframes": 7344,
+  "dur_s": 799.98,
+  "intervals": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": null,
+  "ntrials": null,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    7344
+   ]
+  }
+ },
+ {
+  "path": "sub-26/sub-26_ses-20210218T134033_behavior+ophys.nwb",
+  "size": 8671837400,
+  "desc": "fly presented with a bright visual cue of varying gain",
+  "ident": "Fly26",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   11020,
+   22
+  ],
+  "nframes": 11020,
+  "dur_s": 1199.9800000000002,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_gain",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 3,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    11020
+   ]
+  }
+ },
+ {
+  "path": "sub-29/sub-29_ses-20220415T151250_behavior+ophys.nwb",
+  "size": 8670393088,
+  "desc": "fly presented with a bright visual cue of varying gain",
+  "ident": "Fly29",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   11019,
+   19
+  ],
+  "nframes": 11019,
+  "dur_s": 1199.98,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_gain",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 3,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    11019
+   ]
+  }
+ },
+ {
+  "path": "sub-17/sub-17_ses-20210129T151248_behavior+ophys.nwb",
+  "size": 8672714328,
+  "desc": "fly presented with a bright visual cue of varying gain",
+  "ident": "Fly17",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   11020,
+   26
+  ],
+  "nframes": 11020,
+  "dur_s": 1199.9800000000002,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_gain",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 3,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    11020
+   ]
+  }
+ },
+ {
+  "path": "sub-16/sub-16_ses-20210127T122834_behavior+ophys.nwb",
+  "size": 8672933560,
+  "desc": "fly presented with a bright visual cue of varying gain",
+  "ident": "Fly16",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   11020,
+   27
+  ],
+  "nframes": 11020,
+  "dur_s": 1199.9800000000002,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_gain",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 3,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    11020
+   ]
+  }
+ },
+ {
+  "path": "sub-28/sub-28_ses-20210219T134342_behavior+ophys.nwb",
+  "size": 8673372024,
+  "desc": "fly presented with a bright visual cue of varying gain",
+  "ident": "Fly28",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   11020,
+   29
+  ],
+  "nframes": 11020,
+  "dur_s": 1199.9800000000002,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_gain",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 3,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    11020
+   ]
+  }
+ },
+ {
+  "path": "sub-19/sub-19_ses-20210204T105459_behavior+ophys.nwb",
+  "size": 8672714328,
+  "desc": "fly presented with a bright visual cue of varying gain",
+  "ident": "Fly19",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   11020,
+   26
+  ],
+  "nframes": 11020,
+  "dur_s": 1199.9800000000002,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_gain",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 3,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    11020
+   ]
+  }
+ },
+ {
+  "path": "sub-22/sub-22_ses-20210211T144219_behavior+ophys.nwb",
+  "size": 8673152792,
+  "desc": "fly presented with a bright visual cue of varying gain",
+  "ident": "Fly22",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   11020,
+   28
+  ],
+  "nframes": 11020,
+  "dur_s": 1199.9800000000002,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_gain",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 3,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    11020
+   ]
+  }
+ },
+ {
+  "path": "sub-25/sub-25_ses-20210216T165850_behavior+ophys.nwb",
+  "size": 8673372024,
+  "desc": "fly presented with a bright visual cue of varying gain",
+  "ident": "Fly25",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   11020,
+   29
+  ],
+  "nframes": 11020,
+  "dur_s": 1199.9800000000002,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_gain",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 3,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    11020
+   ]
+  }
+ },
+ {
+  "path": "sub-21/sub-21_ses-20210210T124621_behavior+ophys.nwb",
+  "size": 8672714328,
+  "desc": "fly presented with a bright visual cue of varying gain",
+  "ident": "Fly21",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   11020,
+   26
+  ],
+  "nframes": 11020,
+  "dur_s": 1199.9800000000002,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_gain",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 3,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    11020
+   ]
+  }
+ },
+ {
+  "path": "sub-23/sub-23_ses-20210216T111909_behavior+ophys.nwb",
+  "size": 8673372024,
+  "desc": "fly presented with a bright visual cue of varying gain",
+  "ident": "Fly23",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   11020,
+   29
+  ],
+  "nframes": 11020,
+  "dur_s": 1199.9800000000002,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_gain",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 3,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    11020
+   ]
+  }
+ },
+ {
+  "path": "sub-27/sub-27_ses-20210219T120646_behavior+ophys.nwb",
+  "size": 8673591256,
+  "desc": "fly presented with a bright visual cue of varying gain",
+  "ident": "Fly27",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   11020,
+   30
+  ],
+  "nframes": 11020,
+  "dur_s": 1199.9800000000002,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_gain",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 3,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    11020
+   ]
+  }
+ },
+ {
+  "path": "sub-24/sub-24_ses-20210216T125551_behavior+ophys.nwb",
+  "size": 8673591256,
+  "desc": "fly presented with a bright visual cue of varying gain",
+  "ident": "Fly24",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   11020,
+   30
+  ],
+  "nframes": 11020,
+  "dur_s": 1199.9800000000002,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_gain",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 3,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    11020
+   ]
+  }
+ },
+ {
+  "path": "sub-1/sub-1_ses-20201019T000000_behavior+ophys.nwb",
+  "size": 8675125880,
+  "desc": "fly presented with visual cues of varying contrast",
+  "ident": "Fly1",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   11020,
+   37
+  ],
+  "nframes": 11020,
+  "dur_s": 1199.9800000000002,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_contrast",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 6,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    11020
+   ]
+  }
+ },
+ {
+  "path": "sub-3/sub-3_ses-20201020T000000_behavior+ophys.nwb",
+  "size": 8675564344,
+  "desc": "fly presented with visual cues of varying contrast",
+  "ident": "Fly3",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   11020,
+   39
+  ],
+  "nframes": 11020,
+  "dur_s": 1199.9800000000002,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_contrast",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 6,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    11020
+   ]
+  }
+ },
+ {
+  "path": "sub-11/sub-11_ses-20201130T000000_behavior+ophys.nwb",
+  "size": 8676222040,
+  "desc": "fly presented with visual cues of varying contrast",
+  "ident": "Fly11",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   11020,
+   42
+  ],
+  "nframes": 11020,
+  "dur_s": 1199.9800000000002,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_contrast",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 6,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    11020
+   ]
+  }
+ },
+ {
+  "path": "sub-15/sub-15_ses-20201208T000000_behavior+ophys.nwb",
+  "size": 8676002808,
+  "desc": "fly presented with visual cues of varying contrast",
+  "ident": "Fly15",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   11020,
+   41
+  ],
+  "nframes": 11020,
+  "dur_s": 1199.9800000000002,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_contrast",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 6,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    11020
+   ]
+  }
+ },
+ {
+  "path": "sub-2/sub-2_ses-20201020T000000_behavior+ophys.nwb",
+  "size": 8675345112,
+  "desc": "fly presented with visual cues of varying contrast",
+  "ident": "Fly2",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   11020,
+   38
+  ],
+  "nframes": 11020,
+  "dur_s": 1199.9800000000002,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_contrast",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 5,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    11020
+   ]
+  }
+ },
+ {
+  "path": "sub-4/sub-4_ses-20201027T000000_behavior+ophys.nwb",
+  "size": 8675698312,
+  "desc": "fly presented with visual cues of varying contrast",
+  "ident": "Fly4",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   9446,
+   41
+  ],
+  "nframes": 9446,
+  "dur_s": 1199.9800000000002,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_contrast",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 6,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    9446
+   ]
+  }
+ },
+ {
+  "path": "sub-8/sub-8_ses-20201117T000000_behavior+ophys.nwb",
+  "size": 8676002808,
+  "desc": "fly presented with visual cues of varying contrast",
+  "ident": "Fly8",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   11020,
+   41
+  ],
+  "nframes": 11020,
+  "dur_s": 1199.9800000000002,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_contrast",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 6,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    11020
+   ]
+  }
+ },
+ {
+  "path": "sub-10/sub-10_ses-20201127T000000_behavior+ophys.nwb",
+  "size": 8676318232,
+  "desc": "fly presented with visual cues of varying contrast",
+  "ident": "Fly10",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   9446,
+   44
+  ],
+  "nframes": 9446,
+  "dur_s": 1199.9800000000002,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_contrast",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 6,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    9446
+   ]
+  }
+ },
+ {
+  "path": "sub-7/sub-7_ses-20201113T000000_behavior+ophys.nwb",
+  "size": 8677318200,
+  "desc": "fly presented with visual cues of varying contrast",
+  "ident": "Fly7",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   11020,
+   47
+  ],
+  "nframes": 11020,
+  "dur_s": 1199.9800000000002,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_contrast",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 6,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    11020
+   ]
+  }
+ },
+ {
+  "path": "sub-5/sub-5_ses-20201110T000000_behavior+ophys.nwb",
+  "size": 8676222040,
+  "desc": "fly presented with visual cues of varying contrast",
+  "ident": "Fly5",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   11020,
+   42
+  ],
+  "nframes": 11020,
+  "dur_s": 1199.9800000000002,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_contrast",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 6,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    11020
+   ]
+  }
+ },
+ {
+  "path": "sub-13/sub-13_ses-20201201T000000_behavior+ophys.nwb",
+  "size": 8676222040,
+  "desc": "fly presented with visual cues of varying contrast",
+  "ident": "Fly13",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   11020,
+   42
+  ],
+  "nframes": 11020,
+  "dur_s": 1199.9800000000002,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_contrast",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 6,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    11020
+   ]
+  }
+ },
+ {
+  "path": "sub-6/sub-6_ses-20201111T000000_behavior+ophys.nwb",
+  "size": 8676441272,
+  "desc": "fly presented with visual cues of varying contrast",
+  "ident": "Fly6",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   11020,
+   43
+  ],
+  "nframes": 11020,
+  "dur_s": 1199.9800000000002,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_contrast",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 6,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    11020
+   ]
+  }
+ },
+ {
+  "path": "sub-9/sub-9_ses-20201120T000000_behavior+ophys.nwb",
+  "size": 8676660504,
+  "desc": "fly presented with visual cues of varying contrast",
+  "ident": "Fly9",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   11020,
+   44
+  ],
+  "nframes": 11020,
+  "dur_s": 1199.9800000000002,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_contrast",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 6,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    11020
+   ]
+  }
+ },
+ {
+  "path": "sub-14/sub-14_ses-20201203T000000_behavior+ophys.nwb",
+  "size": 8676660504,
+  "desc": "fly presented with visual cues of varying contrast",
+  "ident": "Fly14",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   11020,
+   44
+  ],
+  "nframes": 11020,
+  "dur_s": 1199.9800000000002,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_contrast",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 6,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    11020
+   ]
+  }
+ },
+ {
+  "path": "sub-12/sub-12_ses-20201201T000000_behavior+ophys.nwb",
+  "size": 8676441272,
+  "desc": "fly presented with visual cues of varying contrast",
+  "ident": "Fly12",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   11020,
+   43
+  ],
+  "nframes": 11020,
+  "dur_s": 1199.9800000000002,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_contrast",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 6,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    11020
+   ]
+  }
+ },
+ {
+  "path": "sub-54/sub-54_ses-20220126T164552_behavior+ophys.nwb",
+  "size": 14149021704,
+  "desc": "fly presented with a a bright visual cue and a wind cue, with one cue being shifted every 5 min",
+  "ident": "Fly54",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   33049,
+   23
+  ],
+  "nframes": 33049,
+  "dur_s": 3599.9800000000005,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_type",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 3,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    33049
+   ]
+  }
+ },
+ {
+  "path": "sub-60/sub-60_ses-20220204T144141_behavior+ophys.nwb",
+  "size": 14197058546,
+  "desc": "fly presented with a a bright visual cue and a wind cue, with one cue being shifted every 5 min",
+  "ident": "Fly60",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   33052,
+   23
+  ],
+  "nframes": 33052,
+  "dur_s": 3599.9800000000005,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_type",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 3,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    33052
+   ]
+  }
+ },
+ {
+  "path": "sub-55/sub-55_ses-20220127T150558_behavior+ophys.nwb",
+  "size": 13902922649,
+  "desc": "fly presented with a a bright visual cue and a wind cue, with one cue being shifted every 5 min",
+  "ident": "Fly55",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   33054,
+   20
+  ],
+  "nframes": 33054,
+  "dur_s": 3599.9800000000005,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_type",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 3,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    33054
+   ]
+  }
+ },
+ {
+  "path": "sub-59/sub-59_ses-20220203T150920_behavior+ophys.nwb",
+  "size": 13645406215,
+  "desc": "fly presented with a a bright visual cue and a wind cue, with one cue being shifted every 5 min",
+  "ident": "Fly59",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   33045,
+   19
+  ],
+  "nframes": 33045,
+  "dur_s": 3599.9800000000005,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_type",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 3,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    33045
+   ]
+  }
+ },
+ {
+  "path": "sub-52/sub-52_ses-20211231T095659_behavior+ophys.nwb",
+  "size": 13954762045,
+  "desc": "fly presented with a a bright visual cue and a wind cue, with one cue being shifted every 5 min",
+  "ident": "Fly52",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   33058,
+   22
+  ],
+  "nframes": 33058,
+  "dur_s": 3599.9800000000005,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_type",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 3,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    33058
+   ]
+  }
+ },
+ {
+  "path": "sub-48/sub-48_ses-20211228T121405_behavior+ophys.nwb",
+  "size": 13732214097,
+  "desc": "fly presented with a a bright visual cue and a wind cue, with one cue being shifted every 5 min",
+  "ident": "Fly48",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   33045,
+   21
+  ],
+  "nframes": 33045,
+  "dur_s": 3599.9800000000005,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_type",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 3,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    33045
+   ]
+  }
+ },
+ {
+  "path": "sub-61/sub-61_ses-20220208T161218_behavior+ophys.nwb",
+  "size": 13638939031,
+  "desc": "fly presented with a a bright visual cue and a wind cue, with one cue being shifted every 5 min",
+  "ident": "Fly61",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   33050,
+   21
+  ],
+  "nframes": 33050,
+  "dur_s": 3599.9800000000005,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_type",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 3,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    33050
+   ]
+  }
+ },
+ {
+  "path": "sub-56/sub-56_ses-20220128T144854_behavior+ophys.nwb",
+  "size": 14939639025,
+  "desc": "fly presented with a a bright visual cue and a wind cue, with one cue being shifted every 5 min",
+  "ident": "Fly56",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   33055,
+   21
+  ],
+  "nframes": 33055,
+  "dur_s": 3599.9800000000005,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_type",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 3,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    33055
+   ]
+  }
+ },
+ {
+  "path": "sub-58/sub-58_ses-20220203T134033_behavior+ophys.nwb",
+  "size": 14318059976,
+  "desc": "fly presented with a a bright visual cue and a wind cue, with one cue being shifted every 5 min",
+  "ident": "Fly58",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   33053,
+   22
+  ],
+  "nframes": 33053,
+  "dur_s": 3599.9800000000005,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_type",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 3,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    33053
+   ]
+  }
+ },
+ {
+  "path": "sub-57/sub-57_ses-20220201T145726_behavior+ophys.nwb",
+  "size": 14490874943,
+  "desc": "fly presented with a a bright visual cue and a wind cue, with one cue being shifted every 5 min",
+  "ident": "Fly57",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   33054,
+   20
+  ],
+  "nframes": 33054,
+  "dur_s": 3599.9800000000005,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_type",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 3,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    33054
+   ]
+  }
+ },
+ {
+  "path": "sub-50/sub-50_ses-20211229T143805_behavior+ophys.nwb",
+  "size": 14825963872,
+  "desc": "fly presented with a a bright visual cue and a wind cue, with one cue being shifted every 5 min",
+  "ident": "Fly50",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   33052,
+   22
+  ],
+  "nframes": 33052,
+  "dur_s": 3599.9800000000005,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_type",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 3,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    33052
+   ]
+  }
+ },
+ {
+  "path": "sub-49/sub-49_ses-20211229T110202_behavior+ophys.nwb",
+  "size": 14396727077,
+  "desc": "fly presented with a a bright visual cue and a wind cue, with one cue being shifted every 5 min",
+  "ident": "Fly49",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   33055,
+   21
+  ],
+  "nframes": 33055,
+  "dur_s": 3599.9800000000005,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_type",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 3,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    33055
+   ]
+  }
+ },
+ {
+  "path": "sub-53/sub-53_ses-20220105T145617_behavior+ophys.nwb",
+  "size": 15229959784,
+  "desc": "fly presented with a a bright visual cue and a wind cue, with one cue being shifted every 5 min",
+  "ident": "Fly53",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   33056,
+   20
+  ],
+  "nframes": 33056,
+  "dur_s": 3599.9800000000005,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_type",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 3,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    33056
+   ]
+  }
+ },
+ {
+  "path": "sub-51/sub-51_ses-20211230T115615_behavior+ophys.nwb",
+  "size": 17044568523,
+  "desc": "fly presented with a a bright visual cue and a wind cue, with one cue being shifted every 5 min",
+  "ident": "Fly51",
+  "loc": "PB",
+  "rate": 9.18,
+  "fluor": [
+   33045,
+   21
+  ],
+  "nframes": 33045,
+  "dur_s": 3599.9800000000005,
+  "intervals": [
+   "trials"
+  ],
+  "beh_keys": [
+   "Position"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "trial_cols": [
+   "cue_type",
+   "id",
+   "start_time",
+   "stop_time"
+  ],
+  "ntrials": 3,
+  "beh_shapes": {
+   "Position/SpatialSeries/data": [
+    33045
+   ]
+  }
+ }
+]

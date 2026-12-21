@@ -1,0 +1,1689 @@
+{
+  "analyzed_at_et": "2026-11-03T13:28:03.127058-05:00",
+  "prereg": "/workspace/ibmq/eureka/PREREG.md",
+  "qpu_used_seconds": 0,
+  "synthetic": {
+    "plant": {
+      "V0": 0.95,
+      "T": 55.0,
+      "w": 0.02,
+      "phi": -0.3
+    },
+    "recovered": true,
+    "recovery_detail": {
+      "fitted": {
+        "V0": 0.9347909850370895,
+        "T": 56.780137207737404,
+        "w": 0.019839666570287004,
+        "phi": -0.2710064222566331
+      },
+      "plant": {
+        "V0": 0.95,
+        "T": 55.0,
+        "w": 0.02,
+        "phi": -0.3
+      },
+      "rel_err_T": 0.032366131049770985,
+      "abs_err_w": 0.00016033342971299644,
+      "best_name": "template:drift",
+      "best_family": "drift",
+      "best_val_nll": 3285.250362944663,
+      "ramsey_val_nll": 3285.4704879732826
+    },
+    "test_nll_bits_ramsey_on_plant": 3998.1393112241994,
+    "null_false_discovery": false,
+    "null_best": {
+      "name": "gp:cos(t)",
+      "family": "gp",
+      "expr": "0.5*(1+clip(0.0317*cos(t))*cos(w*t+phi))",
+      "params": {
+        "consts": {
+          "c0": 7.815412967002451,
+          "c1": 198.81277472019954,
+          "c2": 178.04647725963932
+        },
+        "scale": 0.03169114708896372,
+        "w": 0.02217313276577536,
+        "phi": -1.117940194745183,
+        "tree": "cos(t)"
+      },
+      "k": 6,
+      "train_nll_bits": 14334.084987796614,
+      "val_nll_bits": 4094.5031793908565,
+      "train_tvd": 0.007549388449820263,
+      "val_tvd": 0.005646354613920365,
+      "bic_train": 19928.68436520701,
+      "known_form": false,
+      "reparam_of": null
+    },
+    "null_const_val_nll": 4096.0,
+    "null_boot": {
+      "delta_mean": -0.7484103045719621,
+      "ci95": [
+        -1.4705941351298861,
+        -0.026226474014038104
+      ],
+      "excludes_0": true,
+      "n_boot": 2000,
+      "n_conditions": 2
+    },
+    "null_bic": {
+      "osc": 19928.68436520701,
+      "const": 19873.91596101475
+    },
+    "budget": 60,
+    "gate_pass": true,
+    "search_best": {
+      "name": "template:drift",
+      "family": "drift",
+      "expr": "0.5*(1+V0*exp(-t/T)*cos((w0+alpha*t)*t+phi))",
+      "params": {
+        "V0": 0.9344798690721007,
+        "T": 56.93625642623092,
+        "w0": 0.021979269583408078,
+        "alpha": -3.770751672960752e-05,
+        "phi": -0.28025774267687475
+      },
+      "k": 5,
+      "train_nll_bits": 11136.115260368048,
+      "val_nll_bits": 3285.250362944663,
+      "train_tvd": 0.009284223388430234,
+      "val_tvd": 0.0033584246943767077,
+      "bic_train": 15485.78643590546,
+      "known_form": true,
+      "reparam_of": "B5_drift_detuning"
+    }
+  },
+  "reconciled_canonical": {
+    "T2_star_us": 80.49734618086958,
+    "T2_echo_us": 84.43713275269653,
+    "omega_rad_per_us": -0.004880698373078197,
+    "eta_rad_per_us": -0.05745954252017377,
+    "eta_kHz": -9.144970219884597,
+    "rule": "joint XY train-only; ignore prior RESULTS point estimates"
+  },
+  "reconcile_fingerprint": "0540ec59b35d3dfd",
+  "baselines_val": {
+    "B0_ideal": {
+      "name": "B0_ideal",
+      "family": "ideal",
+      "expr": "0.5*(1+V0*cos(w*t+phi))",
+      "params": {
+        "V0": 0.9271588379527522,
+        "w": -0.004880698373078197,
+        "phi": 0.012089894261493511
+      },
+      "k": 3,
+      "train_nll_bits": 11776.740468151056,
+      "val_nll_bits": 3362.432722335191,
+      "train_tvd": 0.06426196567920485,
+      "val_tvd": 0.04833108183768543,
+      "bic_train": 16354.740490775874,
+      "known_form": true,
+      "reparam_of": "ideal"
+    },
+    "B1_cal_T2": {
+      "name": "B1_cal_T2",
+      "family": "cal",
+      "expr": "0.5*(1+V0*exp(-t/T2_cal)*cos(w*t+phi))",
+      "params": {
+        "V0": 0.9271588379527522,
+        "T2_cal": 135.8700968269113,
+        "w": -0.004880698373078197,
+        "phi": 0.012089894261493511
+      },
+      "k": 3,
+      "train_nll_bits": 10848.239944543106,
+      "val_nll_bits": 3159.2232627652866,
+      "train_tvd": 0.02628061086901074,
+      "val_tvd": 0.022961939423288613,
+      "bic_train": 15067.565450601305,
+      "known_form": true,
+      "reparam_of": "cal_lindblad"
+    },
+    "template:ramsey": {
+      "name": "template:ramsey",
+      "family": "ramsey",
+      "expr": "0.5*(1+V0*exp(-t/T)*cos(w*t+phi))  [Y uses sin]",
+      "params": {
+        "V0": 0.9271588671957564,
+        "T": 80.49732768184228,
+        "w": -0.004880700442352118,
+        "phi": 0.012089917019904155
+      },
+      "k": 4,
+      "train_nll_bits": 10782.302843275378,
+      "val_nll_bits": 3145.106498561117,
+      "train_tvd": 0.010342656298276628,
+      "val_tvd": 0.014304311921447654,
+      "bic_train": 14985.727748060479,
+      "known_form": true,
+      "reparam_of": "B2_fitted_lindblad_ramsey"
+    },
+    "B3_blackbox_affine": {
+      "name": "B3_blackbox_affine",
+      "family": "blackbox",
+      "expr": "p0x=a0+a1*t; p0y=b0+b1*t",
+      "params": {
+        "ax": [
+          0.9506348687025734,
+          -0.0038014451810064443
+        ],
+        "ay": [
+          0.4976398857387889,
+          -0.0009210956221115985
+        ]
+      },
+      "k": 4,
+      "train_nll_bits": 10796.259456182483,
+      "val_nll_bits": 3147.1598690837127,
+      "train_tvd": 0.015664336630626993,
+      "val_tvd": 0.016147234166839275,
+      "bic_train": 15005.075721833931,
+      "known_form": false,
+      "reparam_of": null
+    },
+    "B3b_blackbox_cubic": {
+      "name": "B3b_blackbox_cubic",
+      "family": "blackbox",
+      "expr": "cubic polys on t for p0x,p0y",
+      "params": {
+        "ax": [
+          0.9694210313300844,
+          -0.007227329752442148,
+          7.875080408270784e-05,
+          -4.534095132195786e-07
+        ],
+        "ay": [
+          0.501397281053665,
+          -0.0012302887079433948,
+          -7.473842512984645e-06,
+          1.46951120625015e-07
+        ]
+      },
+      "k": 8,
+      "train_nll_bits": 10780.686297416625,
+      "val_nll_bits": 3146.3202884819957,
+      "train_tvd": 0.0083365649449829,
+      "val_tvd": 0.01661850944638278,
+      "bic_train": 15021.768856192857,
+      "known_form": false,
+      "reparam_of": null
+    },
+    "template:drift": {
+      "name": "template:drift",
+      "family": "drift",
+      "expr": "0.5*(1+V0*exp(-t/T)*cos((w0+alpha*t)*t+phi))",
+      "params": {
+        "V0": 0.9271524039527823,
+        "T": 80.51985498397818,
+        "w0": -0.0036981623324668614,
+        "alpha": -1.8356608077696104e-05,
+        "phi": 0.006212776975188283
+      },
+      "k": 5,
+      "train_nll_bits": 10782.136483111126,
+      "val_nll_bits": 3145.837192867768,
+      "train_tvd": 0.010132937936085273,
+      "val_tvd": 0.01536285523177229,
+      "bic_train": 14995.067653038075,
+      "known_form": true,
+      "reparam_of": "B5_drift_detuning"
+    }
+  },
+  "ai_search": {
+    "n_eval": 60,
+    "best": {
+      "name": "template:product",
+      "family": "product",
+      "expr": "0.5*(1+V0*exp(-t/T1)*exp(-(t/Tg)^2)*cos(w*t+phi))",
+      "params": {
+        "V0": 0.9266945047092909,
+        "T1": 81.14601243145968,
+        "Tg": 799.9999999999985,
+        "w": -0.004880071758438658,
+        "phi": 0.01208832333221921
+      },
+      "k": 5,
+      "train_nll_bits": 10782.428575098951,
+      "val_nll_bits": 3145.0691188924025,
+      "train_tvd": 0.01043976331180522,
+      "val_tvd": 0.014221686424948546,
+      "bic_train": 14995.472578513727,
+      "known_form": true,
+      "reparam_of": "product_exp_gaussian"
+    },
+    "trials_top": [
+      {
+        "name": "template:product",
+        "family": "product",
+        "expr": "0.5*(1+V0*exp(-t/T1)*exp(-(t/Tg)^2)*cos(w*t+phi))",
+        "params": {
+          "V0": 0.9266945047092909,
+          "T1": 81.14601243145968,
+          "Tg": 799.9999999999985,
+          "w": -0.004880071758438658,
+          "phi": 0.01208832333221921
+        },
+        "k": 5,
+        "train_nll_bits": 10782.428575098951,
+        "val_nll_bits": 3145.0691188924025,
+        "train_tvd": 0.01043976331180522,
+        "val_tvd": 0.014221686424948546,
+        "bic_train": 14995.472578513727,
+        "known_form": true,
+        "reparam_of": "product_exp_gaussian"
+      },
+      {
+        "name": "template:ramsey",
+        "family": "ramsey",
+        "expr": "0.5*(1+V0*exp(-t/T)*cos(w*t+phi))  [Y uses sin]",
+        "params": {
+          "V0": 0.9271588671957564,
+          "T": 80.49732768184228,
+          "w": -0.004880700442352118,
+          "phi": 0.012089917019904155
+        },
+        "k": 4,
+        "train_nll_bits": 10782.302843275378,
+        "val_nll_bits": 3145.106498561117,
+        "train_tvd": 0.010342656298276628,
+        "val_tvd": 0.014304311921447654,
+        "bic_train": 14985.727748060479,
+        "known_form": true,
+        "reparam_of": "B2_fitted_lindblad_ramsey"
+      },
+      {
+        "name": "template:power_poly_vis",
+        "family": "power_poly_vis",
+        "expr": "0.5*(1+clip(V0*(1-c*t),0)*exp(-t/T)*cos(w*t+phi))",
+        "params": {
+          "V0": 0.9271590871872281,
+          "T": 80.49542721519158,
+          "c": -2.716496676592084e-07,
+          "w": -0.004880701258157671,
+          "phi": 0.012089926281179442
+        },
+        "k": 5,
+        "train_nll_bits": 10782.302812858823,
+        "val_nll_bits": 3145.1065255232356,
+        "train_tvd": 0.010342683754115607,
+        "val_tvd": 0.014304357190281183,
+        "bic_train": 14995.298235029395,
+        "known_form": false,
+        "reparam_of": null
+      },
+      {
+        "name": "template:stretched",
+        "family": "stretched",
+        "expr": "0.5*(1+V0*exp(-(t/T)^beta)*cos(w*t+phi))",
+        "params": {
+          "V0": 0.9406988323678943,
+          "T": 82.58527953298866,
+          "beta": 0.9010260701070482,
+          "w": -0.004894481505776399,
+          "phi": 0.012232129564059925
+        },
+        "k": 5,
+        "train_nll_bits": 10781.024652047136,
+        "val_nll_bits": 3145.2992236188898,
+        "train_tvd": 0.009359093825244639,
+        "val_tvd": 0.014873429138060848,
+        "bic_train": 14993.526327903548,
+        "known_form": true,
+        "reparam_of": "stretched_exponential_envelope"
+      },
+      {
+        "name": "template:drift",
+        "family": "drift",
+        "expr": "0.5*(1+V0*exp(-t/T)*cos((w0+alpha*t)*t+phi))",
+        "params": {
+          "V0": 0.9271524039527823,
+          "T": 80.51985498397818,
+          "w0": -0.0036981623324668614,
+          "alpha": -1.8356608077696104e-05,
+          "phi": 0.006212776975188283
+        },
+        "k": 5,
+        "train_nll_bits": 10782.136483111126,
+        "val_nll_bits": 3145.837192867768,
+        "train_tvd": 0.010132937936085273,
+        "val_tvd": 0.01536285523177229,
+        "bic_train": 14995.067653038075,
+        "known_form": true,
+        "reparam_of": "B5_drift_detuning"
+      },
+      {
+        "name": "template:gaussian",
+        "family": "gaussian",
+        "expr": "0.5*(1+V0*exp(-(t/Tg)^2)*cos(w*t+phi))",
+        "params": {
+          "V0": 0.8545941431435345,
+          "Tg": 76.75498575328969,
+          "w": -0.004835114544541285,
+          "phi": 0.012174589056255201
+        },
+        "k": 4,
+        "train_nll_bits": 10845.528683756638,
+        "val_nll_bits": 3150.0913886251674,
+        "train_tvd": 0.02470318739847463,
+        "val_tvd": 0.018046549325270694,
+        "bic_train": 15073.377374196714,
+        "known_form": true,
+        "reparam_of": "gaussian_envelope"
+      },
+      {
+        "name": "gp:neg(c1)",
+        "family": "gp",
+        "expr": "0.5*(1+clip(0.325*neg(c1))*cos(w*t+phi))",
+        "params": {
+          "consts": {
+            "c0": 15.889154413547137,
+            "c1": 2.2678479767452036,
+            "c2": 9.036079275185358
+          },
+          "scale": 0.3246858437402633,
+          "w": -0.004712852865944915,
+          "phi": 3.141592653332916,
+          "tree": "neg(c1)"
+        },
+        "k": 6,
+        "train_nll_bits": 11178.121015822944,
+        "val_nll_bits": 3164.4552676827116,
+        "train_tvd": 0.05377778764273176,
+        "val_tvd": 0.025850207915369128,
+        "bic_train": 15553.58930696238,
+        "known_form": false,
+        "reparam_of": null
+      },
+      {
+        "name": "gp:cos(neg(c1))",
+        "family": "gp",
+        "expr": "0.5*(1+clip(0.866*cos(neg(c1)))*cos(w*t+phi))",
+        "params": {
+          "consts": {
+            "c0": 9.53842957377728,
+            "c1": 81.12692966145289,
+            "c2": 12.764636442161086
+          },
+          "scale": 0.8661571395094871,
+          "w": -0.005023866526081996,
+          "phi": 0.013938531958847821,
+          "tree": "cos(neg(c1))"
+        },
+        "k": 6,
+        "train_nll_bits": 11176.501573474732,
+        "val_nll_bits": 3164.794566318349,
+        "train_tvd": 0.05373026216935759,
+        "val_tvd": 0.02738088223113766,
+        "bic_train": 15551.344283166894,
+        "known_form": false,
+        "reparam_of": null
+      },
+      {
+        "name": "gp:c1",
+        "family": "gp",
+        "expr": "0.5*(1+clip(0.58*c1)*cos(w*t+phi))",
+        "params": {
+          "consts": {
+            "c0": 62.65466921674171,
+            "c1": 1.2695931928741035,
+            "c2": 134.44391794591945
+          },
+          "scale": 0.5800166066447391,
+          "w": -0.005023459706410579,
+          "phi": 0.01393576442375677,
+          "tree": "c1"
+        },
+        "k": 6,
+        "train_nll_bits": 11176.505430038505,
+        "val_nll_bits": 3164.7952121954095,
+        "train_tvd": 0.053729383762238535,
+        "val_tvd": 0.027381863027681322,
+        "bic_train": 15551.349629499506,
+        "known_form": false,
+        "reparam_of": null
+      },
+      {
+        "name": "gp:exp(cos((sin(c0)-(c0-t))))",
+        "family": "gp",
+        "expr": "0.5*(1+clip(1.07*exp(cos((sin(c0)-(c0-t)))))*cos(w*t+phi))",
+        "params": {
+          "consts": {
+            "c0": 45.47752571680637,
+            "c1": 107.25976566518118,
+            "c2": 27.858553408520777
+          },
+          "scale": 1.0746169143872206,
+          "w": -0.004710498381416969,
+          "phi": -0.00493745120427928,
+          "tree": "exp(cos((sin(c0)-(c0-t))))"
+        },
+        "k": 6,
+        "train_nll_bits": 13271.607659898535,
+        "val_nll_bits": 3355.5880507189004,
+        "train_tvd": 0.07354144095030511,
+        "val_tvd": 0.07117267957004673,
+        "bic_train": 18455.778036724172,
+        "known_form": false,
+        "reparam_of": null
+      },
+      {
+        "name": "gp:(sin(c0)-t)",
+        "family": "gp",
+        "expr": "0.5*(1+clip(-0.00955*(sin(c0)-t))*cos(w*t+phi))",
+        "params": {
+          "consts": {
+            "c0": 86.39411201337738,
+            "c1": 159.24429080046917,
+            "c2": 83.30996985033183
+          },
+          "scale": -0.009546558901828355,
+          "w": -0.005351156032054154,
+          "phi": 0.02804375615681516,
+          "tree": "(sin(c0)-t)"
+        },
+        "k": 6,
+        "train_nll_bits": 13792.25994779682,
+        "val_nll_bits": 3772.0460345385472,
+        "train_tvd": 0.1704325727013114,
+        "val_tvd": 0.15608377627763947,
+        "bic_train": 19177.555367541736,
+        "known_form": false,
+        "reparam_of": null
+      },
+      {
+        "name": "gp:(t/c2)",
+        "family": "gp",
+        "expr": "0.5*(1+clip(0.472*(t/c2))*cos(w*t+phi))",
+        "params": {
+          "consts": {
+            "c0": 29.336316043033996,
+            "c1": 40.78889649323901,
+            "c2": 50.63292430032089
+          },
+          "scale": 0.4717678772716648,
+          "w": -0.0053336085715494745,
+          "phi": 0.026735587880561434,
+          "tree": "(t/c2)"
+        },
+        "k": 6,
+        "train_nll_bits": 13830.538921382124,
+        "val_nll_bits": 3794.674211576354,
+        "train_tvd": 0.1719330322495788,
+        "val_tvd": 0.15976342224701578,
+        "bic_train": 19230.6212927725,
+        "known_form": false,
+        "reparam_of": null
+      },
+      {
+        "name": "gp:cos(neg(t))",
+        "family": "gp",
+        "expr": "0.5*(1+clip(0.842*cos(neg(t)))*cos(w*t+phi))",
+        "params": {
+          "consts": {
+            "c0": 55.98866380916928,
+            "c1": 146.3490404374659,
+            "c2": 20.950457934331414
+          },
+          "scale": 0.8424986935397638,
+          "w": 0.9923871415689101,
+          "phi": 0.15474829667159995,
+          "tree": "cos(neg(t))"
+        },
+        "k": 6,
+        "train_nll_bits": 12826.57995889699,
+        "val_nll_bits": 3854.977509122732,
+        "train_tvd": 0.1708360094450067,
+        "val_tvd": 0.19345682072217196,
+        "bic_train": 17838.83864428358,
+        "known_form": false,
+        "reparam_of": null
+      },
+      {
+        "name": "gp:((sin(t)-c1)/((c2*c1)+t))",
+        "family": "gp",
+        "expr": "0.5*(1+clip(-2*((sin(t)-c1)/((c2*c1)+t)))*cos(w*t+phi))",
+        "params": {
+          "consts": {
+            "c0": 36.66807084002678,
+            "c1": 125.0078331108558,
+            "c2": 191.1946902165068
+          },
+          "scale": -1.9993218664511097,
+          "w": -0.004938763420487061,
+          "phi": 0.013927651420394009,
+          "tree": "((sin(t)-c1)/((c2*c1)+t))"
+        },
+        "k": 6,
+        "train_nll_bits": 14257.011811453835,
+        "val_nll_bits": 4072.9883900910563,
+        "train_tvd": 0.19571131459216645,
+        "val_tvd": 0.2044688970884862,
+        "bic_train": 19821.838255449413,
+        "known_form": false,
+        "reparam_of": null
+      },
+      {
+        "name": "gp:(t-t)",
+        "family": "gp",
+        "expr": "0.5*(1+clip(1*(t-t))*cos(w*t+phi))",
+        "params": {
+          "consts": {
+            "c0": 7.388200167119706,
+            "c1": 64.4596319715805,
+            "c2": 56.01559533578722
+          },
+          "scale": 1.0,
+          "w": -0.005130090958910683,
+          "phi": 0.062289376913584105,
+          "tree": "(t-t)"
+        },
+        "k": 6,
+        "train_nll_bits": 14336.0,
+        "val_nll_bits": 4096.0,
+        "train_tvd": 0.19852120535714288,
+        "val_tvd": 0.207275390625,
+        "bic_train": 19931.339135826038,
+        "known_form": false,
+        "reparam_of": null
+      }
+    ]
+  },
+  "random_search": {
+    "n_eval": 60,
+    "best": {
+      "name": "random:cos(sq(c1))",
+      "family": "random",
+      "expr": "0.5*(1+clip(1*cos(sq(c1)))*cos(w*t+phi))",
+      "params": {
+        "consts": {
+          "c0": 17.68492231093925,
+          "c1": 31.396097291943477,
+          "c2": 98.99950519399289
+        },
+        "scale": 1.001921021219035,
+        "w": -0.005024203251582665,
+        "phi": 0.013940792532371005,
+        "tree": "cos(sq(c1))"
+      },
+      "k": 6,
+      "train_nll_bits": 11176.498049630685,
+      "val_nll_bits": 3164.7939309379826,
+      "train_tvd": 0.053730972765701886,
+      "val_tvd": 0.02738003976450301,
+      "bic_train": 15551.339398081762,
+      "known_form": false,
+      "reparam_of": null
+    },
+    "trials_top": [
+      {
+        "name": "random:cos(sq(c1))",
+        "family": "random",
+        "expr": "0.5*(1+clip(1*cos(sq(c1)))*cos(w*t+phi))",
+        "params": {
+          "consts": {
+            "c0": 17.68492231093925,
+            "c1": 31.396097291943477,
+            "c2": 98.99950519399289
+          },
+          "scale": 1.001921021219035,
+          "w": -0.005024203251582665,
+          "phi": 0.013940792532371005,
+          "tree": "cos(sq(c1))"
+        },
+        "k": 6,
+        "train_nll_bits": 11176.498049630685,
+        "val_nll_bits": 3164.7939309379826,
+        "train_tvd": 0.053730972765701886,
+        "val_tvd": 0.02738003976450301,
+        "bic_train": 15551.339398081762,
+        "known_form": false,
+        "reparam_of": null
+      },
+      {
+        "name": "random:c2",
+        "family": "random",
+        "expr": "0.5*(1+clip(0.79*c2)*cos(w*t+phi))",
+        "params": {
+          "consts": {
+            "c0": 16.66490536520478,
+            "c1": 102.4121781294404,
+            "c2": 0.93219464515681
+          },
+          "scale": 0.7899485597526967,
+          "w": -0.005024115954873371,
+          "phi": 0.013940236500308942,
+          "tree": "c2"
+        },
+        "k": 6,
+        "train_nll_bits": 11176.498907543173,
+        "val_nll_bits": 3164.7940799119688,
+        "train_tvd": 0.05373078338618677,
+        "val_tvd": 0.027380259430936124,
+        "bic_train": 15551.340587401008,
+        "known_form": false,
+        "reparam_of": null
+      },
+      {
+        "name": "random:exp(sin((c2*c2)))",
+        "family": "random",
+        "expr": "0.5*(1+clip(0.994*exp(sin((c2*c2))))*cos(w*t+phi))",
+        "params": {
+          "consts": {
+            "c0": 36.18530238498408,
+            "c1": 112.41188243426727,
+            "c2": 94.33889380700867
+          },
+          "scale": 0.9944060551915958,
+          "w": -0.005023479296490792,
+          "phi": 0.01393517546127708,
+          "tree": "exp(sin((c2*c2)))"
+        },
+        "k": 6,
+        "train_nll_bits": 11176.504916755859,
+        "val_nll_bits": 3164.79505920419,
+        "train_tvd": 0.05372945737609908,
+        "val_tvd": 0.027381659437322126,
+        "bic_train": 15551.348917938669,
+        "known_form": false,
+        "reparam_of": null
+      },
+      {
+        "name": "random:c2",
+        "family": "random",
+        "expr": "0.5*(1+clip(1.01*c2)*cos(w*t+phi))",
+        "params": {
+          "consts": {
+            "c0": 40.457985826396595,
+            "c1": 41.48649107717587,
+            "c2": 0.7300667793921789
+          },
+          "scale": 1.0086514894138674,
+          "w": -0.00502357203542228,
+          "phi": 0.013936020042384445,
+          "tree": "c2"
+        },
+        "k": 6,
+        "train_nll_bits": 11176.504869550603,
+        "val_nll_bits": 3164.7951690231566,
+        "train_tvd": 0.053729689307317814,
+        "val_tvd": 0.02738153781263558,
+        "bic_train": 15551.348852498288,
+        "known_form": false,
+        "reparam_of": null
+      },
+      {
+        "name": "random:exp(sq(exp(c0)))",
+        "family": "random",
+        "expr": "0.5*(1+clip(0.736*exp(sq(exp(c0))))*cos(w*t+phi))",
+        "params": {
+          "consts": {
+            "c0": 51.66222198363865,
+            "c1": 0.6685995558127331,
+            "c2": 26.763701030615806
+          },
+          "scale": 0.7363859085605983,
+          "w": -0.005023148810943229,
+          "phi": 0.013930734089547788,
+          "tree": "exp(sq(exp(c0)))"
+        },
+        "k": 6,
+        "train_nll_bits": 11176.507770282149,
+        "val_nll_bits": 3164.795428724948,
+        "train_tvd": 0.0537288786868904,
+        "val_tvd": 0.0273820355619952,
+        "bic_train": 15551.352873766073,
+        "known_form": false,
+        "reparam_of": null
+      },
+      {
+        "name": "random:sin(c0)",
+        "family": "random",
+        "expr": "0.5*(1+clip(0.925*sin(c0))*cos(w*t+phi))",
+        "params": {
+          "consts": {
+            "c0": 101.45211063153096,
+            "c1": 18.746989159556385,
+            "c2": 169.41401496731626
+          },
+          "scale": 0.924760975363032,
+          "w": -0.005023354465768218,
+          "phi": 0.013935045712918396,
+          "tree": "sin(c0)"
+        },
+        "k": 6,
+        "train_nll_bits": 11176.507109516828,
+        "val_nll_bits": 3164.795584166195,
+        "train_tvd": 0.05372919469341583,
+        "val_tvd": 0.027382167898154203,
+        "bic_train": 15551.351957750834,
+        "known_form": false,
+        "reparam_of": null
+      },
+      {
+        "name": "random:sin(c1)",
+        "family": "random",
+        "expr": "0.5*(1+clip(1*sin(c1))*cos(w*t+phi))",
+        "params": {
+          "consts": {
+            "c0": 47.73503482717689,
+            "c1": 8.59765682360355,
+            "c2": 82.1841238593633
+          },
+          "scale": 1.0005310348632603,
+          "w": -0.005023363052187271,
+          "phi": 0.013935136334492898,
+          "tree": "sin(c1)"
+        },
+        "k": 6,
+        "train_nll_bits": 11176.5088049469,
+        "val_nll_bits": 3164.7961058057826,
+        "train_tvd": 0.05372930998944711,
+        "val_tvd": 0.027382287648936618,
+        "bic_train": 15551.354308115982,
+        "known_form": false,
+        "reparam_of": null
+      },
+      {
+        "name": "random:cos(cos(cos((c1-c1))))",
+        "family": "random",
+        "expr": "0.5*(1+clip(0.859*cos(cos(cos((c1-c1)))))*cos(w*t+phi))",
+        "params": {
+          "consts": {
+            "c0": 6.460808048608965,
+            "c1": 122.51542627632259,
+            "c2": 196.0230149114182
+          },
+          "scale": 0.8587057831399567,
+          "w": -0.0050223085604697735,
+          "phi": 0.013919628100444035,
+          "tree": "cos(cos(cos((c1-c1))))"
+        },
+        "k": 6,
+        "train_nll_bits": 11176.515055653303,
+        "val_nll_bits": 3164.7963830460194,
+        "train_tvd": 0.053727396142571285,
+        "val_tvd": 0.027383027918085792,
+        "bic_train": 15551.362973435022,
+        "known_form": false,
+        "reparam_of": null
+      },
+      {
+        "name": "random:((sin(c2)/t)*t)",
+        "family": "random",
+        "expr": "0.5*(1+clip(1.49*((sin(c2)/t)*t))*cos(w*t+phi))",
+        "params": {
+          "consts": {
+            "c0": 35.505592654958214,
+            "c1": 48.652854615670535,
+            "c2": 38.19072507067602
+          },
+          "scale": 1.4881660944792459,
+          "w": -0.004609075649870152,
+          "phi": -0.0046618432444267555,
+          "tree": "((sin(c2)/t)*t)"
+        },
+        "k": 6,
+        "train_nll_bits": 11906.125186046429,
+        "val_nll_bits": 3170.5146529124518,
+        "train_tvd": 0.07984339651657577,
+        "val_tvd": 0.026138813089329263,
+        "bic_train": 16562.81738301496,
+        "known_form": false,
+        "reparam_of": null
+      },
+      {
+        "name": "random:(c1/sq(t))",
+        "family": "random",
+        "expr": "0.5*(1+clip(1.01*(c1/sq(t)))*cos(w*t+phi))",
+        "params": {
+          "consts": {
+            "c0": 86.35259374859459,
+            "c1": 26.62377268949,
+            "c2": 193.54204266158368
+          },
+          "scale": 1.0065555935365764,
+          "w": -0.0076176302863035575,
+          "phi": 0.010196138102344168,
+          "tree": "(c1/sq(t))"
+        },
+        "k": 6,
+        "train_nll_bits": 16450.737583398502,
+        "val_nll_bits": 3578.166312827182,
+        "train_tvd": 0.09630584164463551,
+        "val_tvd": 0.13158871321988042,
+        "bic_train": 22862.987922939687,
+        "known_form": false,
+        "reparam_of": null
+      },
+      {
+        "name": "random:cos((c0+t))",
+        "family": "random",
+        "expr": "0.5*(1+clip(-0.794*cos((c0+t)))*cos(w*t+phi))",
+        "params": {
+          "consts": {
+            "c0": 25.899380595759737,
+            "c1": 49.79247419993129,
+            "c2": 119.2546799409783
+          },
+          "scale": -0.7937956047612044,
+          "w": 1.0044235847586085,
+          "phi": -2.3575730757833226,
+          "tree": "cos((c0+t))"
+        },
+        "k": 6,
+        "train_nll_bits": 12498.747967164083,
+        "val_nll_bits": 3766.9619304995695,
+        "train_tvd": 0.15013601375225044,
+        "val_tvd": 0.1479003197629302,
+        "bic_train": 17384.36700274955,
+        "known_form": false,
+        "reparam_of": null
+      },
+      {
+        "name": "random:(((c1/c0)*t)/c0)",
+        "family": "random",
+        "expr": "0.5*(1+clip(0.838*(((c1/c0)*t)/c0))*cos(w*t+phi))",
+        "params": {
+          "consts": {
+            "c0": 61.077113066398205,
+            "c1": 41.408717432749164,
+            "c2": 0.6964619042850302
+          },
+          "scale": 0.8379528727702588,
+          "w": -0.005390793251172384,
+          "phi": 0.03034921001415241,
+          "tree": "(((c1/c0)*t)/c0)"
+        },
+        "k": 6,
+        "train_nll_bits": 13829.887186546684,
+        "val_nll_bits": 3795.1454963335254,
+        "train_tvd": 0.17196199901889464,
+        "val_tvd": 0.15992722615942176,
+        "bic_train": 19229.717796445184,
+        "known_form": false,
+        "reparam_of": null
+      },
+      {
+        "name": "random:(exp(t)*(c1*t))",
+        "family": "random",
+        "expr": "0.5*(1+clip(0.882*(exp(t)*(c1*t)))*cos(w*t+phi))",
+        "params": {
+          "consts": {
+            "c0": 67.8081646030175,
+            "c1": 30.343623818497296,
+            "c2": 128.07835148605915
+          },
+          "scale": 0.8815229652356551,
+          "w": -0.004746826543205413,
+          "phi": -0.03923283274229498,
+          "tree": "(exp(t)*(c1*t))"
+        },
+        "k": 6,
+        "train_nll_bits": 14621.481358594789,
+        "val_nll_bits": 3906.964180486366,
+        "train_tvd": 0.13568593459307104,
+        "val_tvd": 0.18444362850348384,
+        "bic_train": 20327.10033345084,
+        "known_form": false,
+        "reparam_of": null
+      },
+      {
+        "name": "random:(cos(sin(c1))/c1)",
+        "family": "random",
+        "expr": "0.5*(1+clip(1.99*(cos(sin(c1))/c1))*cos(w*t+phi))",
+        "params": {
+          "consts": {
+            "c0": 52.44854112789055,
+            "c1": 47.10265603656649,
+            "c2": 16.82508020744897
+          },
+          "scale": 1.994173852631171,
+          "w": -0.005049134699522323,
+          "phi": 0.013936047169977803,
+          "tree": "(cos(sin(c1))/c1)"
+        },
+        "k": 6,
+        "train_nll_bits": 14022.756322012836,
+        "val_nll_bits": 4004.7777145780356,
+        "train_tvd": 0.1871207220949457,
+        "val_tvd": 0.19590609652184207,
+        "bic_train": 19497.091191375977,
+        "known_form": false,
+        "reparam_of": null
+      },
+      {
+        "name": "random:(t*exp(t))",
+        "family": "random",
+        "expr": "0.5*(1+clip(2*(t*exp(t)))*cos(w*t+phi))",
+        "params": {
+          "consts": {
+            "c0": 48.394209486566744,
+            "c1": 85.30660758863169,
+            "c2": 71.56074449335304
+          },
+          "scale": 1.9999993232210225,
+          "w": -0.005046587821725506,
+          "phi": -0.037612942962500485,
+          "tree": "(t*exp(t))"
+        },
+        "k": 6,
+        "train_nll_bits": 13698.84248344984,
+        "val_nll_bits": 4080.50508705021,
+        "train_tvd": 0.17570536968422576,
+        "val_tvd": 0.20556754828497514,
+        "bic_train": 19048.0512634874,
+        "known_form": false,
+        "reparam_of": null
+      }
+    ]
+  },
+  "selection_val": {
+    "winner_id": "AI",
+    "winner": {
+      "name": "template:product",
+      "family": "product",
+      "expr": "0.5*(1+V0*exp(-t/T1)*exp(-(t/Tg)^2)*cos(w*t+phi))",
+      "params": {
+        "V0": 0.9266945047092909,
+        "T1": 81.14601243145968,
+        "Tg": 799.9999999999985,
+        "w": -0.004880071758438658,
+        "phi": 0.01208832333221921
+      },
+      "k": 5,
+      "train_nll_bits": 10782.428575098951,
+      "val_nll_bits": 3145.0691188924025,
+      "train_tvd": 0.01043976331180522,
+      "val_tvd": 0.014221686424948546,
+      "bic_train": 14995.472578513727,
+      "known_form": true,
+      "reparam_of": "product_exp_gaussian"
+    },
+    "val_ranking": [
+      {
+        "id": "AI",
+        "name": "template:product",
+        "family": "product",
+        "expr": "0.5*(1+V0*exp(-t/T1)*exp(-(t/Tg)^2)*cos(w*t+phi))",
+        "params": {
+          "V0": 0.9266945047092909,
+          "T1": 81.14601243145968,
+          "Tg": 799.9999999999985,
+          "w": -0.004880071758438658,
+          "phi": 0.01208832333221921
+        },
+        "k": 5,
+        "train_nll_bits": 10782.428575098951,
+        "val_nll_bits": 3145.0691188924025,
+        "train_tvd": 0.01043976331180522,
+        "val_tvd": 0.014221686424948546,
+        "bic_train": 14995.472578513727,
+        "known_form": true,
+        "reparam_of": "product_exp_gaussian"
+      },
+      {
+        "id": "B2",
+        "name": "template:ramsey",
+        "family": "ramsey",
+        "expr": "0.5*(1+V0*exp(-t/T)*cos(w*t+phi))  [Y uses sin]",
+        "params": {
+          "V0": 0.9271588671957564,
+          "T": 80.49732768184228,
+          "w": -0.004880700442352118,
+          "phi": 0.012089917019904155
+        },
+        "k": 4,
+        "train_nll_bits": 10782.302843275378,
+        "val_nll_bits": 3145.106498561117,
+        "train_tvd": 0.010342656298276628,
+        "val_tvd": 0.014304311921447654,
+        "bic_train": 14985.727748060479,
+        "known_form": true,
+        "reparam_of": "B2_fitted_lindblad_ramsey"
+      },
+      {
+        "id": "B5",
+        "name": "template:drift",
+        "family": "drift",
+        "expr": "0.5*(1+V0*exp(-t/T)*cos((w0+alpha*t)*t+phi))",
+        "params": {
+          "V0": 0.9271524039527823,
+          "T": 80.51985498397818,
+          "w0": -0.0036981623324668614,
+          "alpha": -1.8356608077696104e-05,
+          "phi": 0.006212776975188283
+        },
+        "k": 5,
+        "train_nll_bits": 10782.136483111126,
+        "val_nll_bits": 3145.837192867768,
+        "train_tvd": 0.010132937936085273,
+        "val_tvd": 0.01536285523177229,
+        "bic_train": 14995.067653038075,
+        "known_form": true,
+        "reparam_of": "B5_drift_detuning"
+      },
+      {
+        "id": "B3",
+        "name": "B3_blackbox_affine",
+        "family": "blackbox",
+        "expr": "p0x=a0+a1*t; p0y=b0+b1*t",
+        "params": {
+          "ax": [
+            0.9506348687025734,
+            -0.0038014451810064443
+          ],
+          "ay": [
+            0.4976398857387889,
+            -0.0009210956221115985
+          ]
+        },
+        "k": 4,
+        "train_nll_bits": 10796.259456182483,
+        "val_nll_bits": 3147.1598690837127,
+        "train_tvd": 0.015664336630626993,
+        "val_tvd": 0.016147234166839275,
+        "bic_train": 15005.075721833931,
+        "known_form": false,
+        "reparam_of": null
+      },
+      {
+        "id": "B1",
+        "name": "B1_cal_T2",
+        "family": "cal",
+        "expr": "0.5*(1+V0*exp(-t/T2_cal)*cos(w*t+phi))",
+        "params": {
+          "V0": 0.9271588379527522,
+          "T2_cal": 135.8700968269113,
+          "w": -0.004880698373078197,
+          "phi": 0.012089894261493511
+        },
+        "k": 3,
+        "train_nll_bits": 10848.239944543106,
+        "val_nll_bits": 3159.2232627652866,
+        "train_tvd": 0.02628061086901074,
+        "val_tvd": 0.022961939423288613,
+        "bic_train": 15067.565450601305,
+        "known_form": true,
+        "reparam_of": "cal_lindblad"
+      },
+      {
+        "id": "RAND",
+        "name": "random:cos(sq(c1))",
+        "family": "random",
+        "expr": "0.5*(1+clip(1*cos(sq(c1)))*cos(w*t+phi))",
+        "params": {
+          "consts": {
+            "c0": 17.68492231093925,
+            "c1": 31.396097291943477,
+            "c2": 98.99950519399289
+          },
+          "scale": 1.001921021219035,
+          "w": -0.005024203251582665,
+          "phi": 0.013940792532371005,
+          "tree": "cos(sq(c1))"
+        },
+        "k": 6,
+        "train_nll_bits": 11176.498049630685,
+        "val_nll_bits": 3164.7939309379826,
+        "train_tvd": 0.053730972765701886,
+        "val_tvd": 0.02738003976450301,
+        "bic_train": 15551.339398081762,
+        "known_form": false,
+        "reparam_of": null
+      },
+      {
+        "id": "B0",
+        "name": "B0_ideal",
+        "family": "ideal",
+        "expr": "0.5*(1+V0*cos(w*t+phi))",
+        "params": {
+          "V0": 0.9271588379527522,
+          "w": -0.004880698373078197,
+          "phi": 0.012089894261493511
+        },
+        "k": 3,
+        "train_nll_bits": 11776.740468151056,
+        "val_nll_bits": 3362.432722335191,
+        "train_tvd": 0.06426196567920485,
+        "val_tvd": 0.04833108183768543,
+        "bic_train": 16354.740490775874,
+        "known_form": true,
+        "reparam_of": "ideal"
+      }
+    ]
+  },
+  "test_scores": {
+    "B0": {
+      "nll_bits": 4853.393375207896,
+      "tvd_mean": 0.17727136468977173,
+      "per_condition_nll_bits": [
+        2285.6197329178613,
+        2567.773642290035
+      ],
+      "k": 3,
+      "known_form": true,
+      "expr": "0.5*(1+V0*cos(w*t+phi))",
+      "name": "B0_ideal"
+    },
+    "B1": {
+      "nll_bits": 3930.295196856572,
+      "tvd_mean": 0.0532297566326371,
+      "per_condition_nll_bits": [
+        1901.3070066226278,
+        2028.9881902339444
+      ],
+      "k": 3,
+      "known_form": true,
+      "expr": "0.5*(1+V0*exp(-t/T2_cal)*cos(w*t+phi))",
+      "name": "B1_cal_T2"
+    },
+    "B2": {
+      "nll_bits": 3883.0884392184525,
+      "tvd_mean": 0.013951958244610124,
+      "per_condition_nll_bits": [
+        1883.4250551933346,
+        1999.6633840251184
+      ],
+      "k": 4,
+      "known_form": true,
+      "expr": "0.5*(1+V0*exp(-t/T)*cos(w*t+phi))  [Y uses sin]",
+      "name": "template:ramsey"
+    },
+    "B3": {
+      "nll_bits": 3890.776275234298,
+      "tvd_mean": 0.029403142406180416,
+      "per_condition_nll_bits": [
+        1884.4835222317554,
+        2006.2927530025422
+      ],
+      "k": 4,
+      "known_form": false,
+      "expr": "p0x=a0+a1*t; p0y=b0+b1*t",
+      "name": "B3_blackbox_affine"
+    },
+    "B5": {
+      "nll_bits": 3882.7806570693992,
+      "tvd_mean": 0.012288761307700125,
+      "per_condition_nll_bits": [
+        1883.3732593615005,
+        1999.4073977078988
+      ],
+      "k": 5,
+      "known_form": true,
+      "expr": "0.5*(1+V0*exp(-t/T)*cos((w0+alpha*t)*t+phi))",
+      "name": "template:drift"
+    },
+    "AI": {
+      "nll_bits": 3883.0631317352168,
+      "tvd_mean": 0.013878468319933682,
+      "per_condition_nll_bits": [
+        1883.429790625455,
+        1999.633341109762
+      ],
+      "k": 5,
+      "known_form": true,
+      "expr": "0.5*(1+V0*exp(-t/T1)*exp(-(t/Tg)^2)*cos(w*t+phi))",
+      "name": "template:product"
+    },
+    "RAND": {
+      "nll_bits": 4199.364449188454,
+      "tvd_mean": 0.11653693534233038,
+      "per_condition_nll_bits": [
+        1972.8376846313422,
+        2226.526764557112
+      ],
+      "k": 6,
+      "known_form": false,
+      "expr": "0.5*(1+clip(1*cos(sq(c1)))*cos(w*t+phi))",
+      "name": "random:cos(sq(c1))"
+    }
+  },
+  "test_comparisons_vs_B2": {
+    "B0": {
+      "delta_mean": 485.1524679947215,
+      "ci95": [
+        402.1946777245266,
+        568.1102582649164
+      ],
+      "excludes_0": true,
+      "n_boot": 2000,
+      "n_conditions": 2
+    },
+    "B1": {
+      "delta_mean": 23.60337881905957,
+      "ci95": [
+        17.881951429293167,
+        29.324806208825976
+      ],
+      "excludes_0": true,
+      "n_boot": 2000,
+      "n_conditions": 2
+    },
+    "B3": {
+      "delta_mean": 3.843918007922298,
+      "ci95": [
+        1.0584670384207584,
+        6.629368977423837
+      ],
+      "excludes_0": true,
+      "n_boot": 2000,
+      "n_conditions": 2
+    },
+    "B5": {
+      "delta_mean": -0.15389107452688222,
+      "ci95": [
+        -0.25598631721959464,
+        -0.0517958318341698
+      ],
+      "excludes_0": true,
+      "n_boot": 2000,
+      "n_conditions": 2
+    },
+    "AI": {
+      "delta_mean": -0.012653741618009917,
+      "ci95": [
+        -0.030042915356489175,
+        0.004735432120469341
+      ],
+      "excludes_0": false,
+      "n_boot": 2000,
+      "n_conditions": 2
+    },
+    "RAND": {
+      "delta_mean": 158.13800498500063,
+      "ci95": [
+        89.41262943800757,
+        226.8633805319937
+      ],
+      "excludes_0": true,
+      "n_boot": 2000,
+      "n_conditions": 2
+    }
+  },
+  "process_drift": {
+    "A_fit": [
+      [
+        -0.017509855505599345,
+        -0.00818614355465216,
+        -0.0006078016171157417
+      ],
+      [
+        0.008498328949981471,
+        -0.017293370652941495,
+        0.002268499775411045
+      ],
+      [
+        0.00293127607101278,
+        0.001589588650302894,
+        -0.013580757137265876
+      ]
+    ],
+    "b_fit": [
+      0.0013679131987564615,
+      -0.0005071352509972584,
+      0.01113483333892849
+    ],
+    "static_val_l2": 0.07550293914268781,
+    "drift_val_l2": 0.050352398632894244,
+    "static_test_l2": 0.08887944317102063,
+    "drift_test_l2": 0.1768700168000284,
+    "drift_vs_static_val_boot": {
+      "delta_mean": -0.025150540509793567,
+      "ci95": [
+        -0.03735135208250582,
+        -0.01359836180030893
+      ],
+      "excludes_0": true,
+      "n_boot": 2000,
+      "n_conditions": 4
+    },
+    "semigroup_gen_mean_fro": 4.9259841951114664e-17,
+    "semigroup_n_pairs": 18,
+    "qdr_semigroup_ref": {
+      "mean_fro": 0.18046520332948562,
+      "ci95": [
+        0.15278064369950115,
+        0.20974312254156122
+      ],
+      "n_boot": 2000,
+      "seed": 20261103,
+      "per_pair": [
+        {
+          "t": 0.0,
+          "s": 0.0,
+          "t_plus_s": 0.0,
+          "mean": 0.16693673773496942,
+          "ci95": [
+            0.12256739673000662,
+            0.2154243702299202
+          ]
+        },
+        {
+          "t": 0.0,
+          "s": 2.0,
+          "t_plus_s": 2.0,
+          "mean": 0.16750259885266167,
+          "ci95": [
+            0.12001828032589794,
+            0.22114743723535943
+          ]
+        },
+        {
+          "t": 0.0,
+          "s": 5.0,
+          "t_plus_s": 5.0,
+          "mean": 0.1580551325487457,
+          "ci95": [
+            0.11404595276485342,
+            0.20872457093668362
+          ]
+        },
+        {
+          "t": 0.0,
+          "s": 7.0,
+          "t_plus_s": 7.0,
+          "mean": 0.14987279692751543,
+          "ci95": [
+            0.10860509538264192,
+            0.197296966964543
+          ]
+        },
+        {
+          "t": 0.0,
+          "s": 10.0,
+          "t_plus_s": 10.0,
+          "mean": 0.14303586666354987,
+          "ci95": [
+            0.10342479355418667,
+            0.18608638895456708
+          ]
+        },
+        {
+          "t": 0.0,
+          "s": 20.0,
+          "t_plus_s": 20.0,
+          "mean": 0.1399982981091014,
+          "ci95": [
+            0.1003451958486498,
+            0.18659211235019502
+          ]
+        },
+        {
+          "t": 0.0,
+          "s": 30.0,
+          "t_plus_s": 30.0,
+          "mean": 0.11813366373686654,
+          "ci95": [
+            0.08388446721409817,
+            0.15542243691976662
+          ]
+        },
+        {
+          "t": 0.0,
+          "s": 40.0,
+          "t_plus_s": 40.0,
+          "mean": 0.10465903449013143,
+          "ci95": [
+            0.07509944669925565,
+            0.1386114308780545
+          ]
+        },
+        {
+          "t": 0.0,
+          "s": 60.0,
+          "t_plus_s": 60.0,
+          "mean": 0.06222605497102845,
+          "ci95": [
+            0.04432786200303971,
+            0.08232542868821338
+          ]
+        },
+        {
+          "t": 2.0,
+          "s": 5.0,
+          "t_plus_s": 7.0,
+          "mean": 0.18613704928650623,
+          "ci95": [
+            0.11441624084941465,
+            0.27594039184788816
+          ]
+        },
+        {
+          "t": 5.0,
+          "s": 5.0,
+          "t_plus_s": 10.0,
+          "mean": 0.30222582775643086,
+          "ci95": [
+            0.19382490195884242,
+            0.4283675561976682
+          ]
+        },
+        {
+          "t": 10.0,
+          "s": 10.0,
+          "t_plus_s": 20.0,
+          "mean": 0.2925097574768879,
+          "ci95": [
+            0.18588580547018235,
+            0.41479022768167334
+          ]
+        },
+        {
+          "t": 10.0,
+          "s": 20.0,
+          "t_plus_s": 30.0,
+          "mean": 0.22631915892700105,
+          "ci95": [
+            0.14555148491638606,
+            0.3192206582877838
+          ]
+        },
+        {
+          "t": 10.0,
+          "s": 30.0,
+          "t_plus_s": 40.0,
+          "mean": 0.18358721361852118,
+          "ci95": [
+            0.11131489888792687,
+            0.26684997121132514
+          ]
+        },
+        {
+          "t": 20.0,
+          "s": 20.0,
+          "t_plus_s": 40.0,
+          "mean": 0.21464721374823256,
+          "ci95": [
+            0.12375544897649633,
+            0.32396583454576905
+          ]
+        },
+        {
+          "t": 20.0,
+          "s": 40.0,
+          "t_plus_s": 60.0,
+          "mean": 0.216937295313827,
+          "ci95": [
+            0.14581424259663153,
+            0.30409722946434214
+          ]
+        },
+        {
+          "t": 30.0,
+          "s": 30.0,
+          "t_plus_s": 60.0,
+          "mean": 0.23512475643927916,
+          "ci95": [
+            0.1478244633568373,
+            0.3357329727890332
+          ]
+        }
+      ]
+    },
+    "k_static": 12,
+    "k_drift": 21,
+    "note": "Drift A(t)=A0+t Ad is a flexible time-dependent Markov model; val improvement tests whether slow variation explains semigroup stress. Test L2 reported once with Ramsey test protocol."
+  },
+  "zz_val": {
+    "train": {
+      "with_eta_shared": {
+        "nll_bits": 15059.327891358987,
+        "tvd_mean": 0.01445499239128779
+      },
+      "no_eta": {
+        "nll_bits": 16372.30194913131,
+        "tvd_mean": 0.08105253562184929
+      },
+      "indep_fits": {
+        "nll_bits": 15027.572685193298,
+        "tvd_mean": 0.007570688184929821
+      }
+    },
+    "val": {
+      "with_eta_shared": {
+        "nll_bits": 2888.9088404191225,
+        "tvd_mean": 0.010333321549721164
+      },
+      "no_eta": {
+        "nll_bits": 2977.7017868570947,
+        "tvd_mean": 0.05300568257237542
+      },
+      "indep_fits": {
+        "nll_bits": 2887.054792972607,
+        "tvd_mean": 0.0062342145975715635
+      }
+    },
+    "eta": {
+      "rad_per_us": -0.05745954252017377,
+      "kHz": -9.144970219884597
+    }
+  },
+  "zz_test": {
+    "with_eta": {
+      "nll_bits": 3547.2976003808503,
+      "tvd_mean": 0.02701888029747007
+    },
+    "no_eta": {
+      "nll_bits": 4179.335916412803,
+      "tvd_mean": 0.16207907624044615
+    }
+  },
+  "autocarto_control": {
+    "h1_directed_fail": true,
+    "source": "autocarto RESULTS / hardware_eval",
+    "summary_keys": [
+      "label",
+      "n_train_singles",
+      "n_held_singles",
+      "n_train_pairs",
+      "n_held_pairs",
+      "models",
+      "kernel_params",
+      "H1",
+      "H2",
+      "H3",
+      "n_boot",
+      "n_perm",
+      "hardware_notes",
+      "L_model",
+      "analyzed_at_et",
+      "amendment"
+    ],
+    "eureka_false_discovery_expected": false,
+    "note": "Hardware null: EUREKA must not claim a new pulse-response equation from autocarto alone.",
+    "snippet": "{'tests': [{'j': 25, 'tau': 2.0, 'abs_K': 0.015625, 'se': 0.027482904842715407, 'ci_abs_K': [0.006828166498570645, 0.08118031601083946], 'p': 0.850767699174311, 'sigma_id': 0.03886669676197734, 'holm_reject': False}, {'j': 25, 'tau': 8.0, 'abs_K': 0.051711727714350494, 'se': 0.027482904842715407, 'ci_abs_K': [0.014563805519823963, 0.1121818066612497], 'p': 0.17029858159619096, 'sigma_id': 0.03886669676197734, 'holm_reject': False}, {'j': 25, 'tau': 20.0, 'abs_K': 0.024705294220065465, 'se': 0.02"
+  },
+  "qec_secondary": {
+    "cet_test_nll": null,
+    "pairwise_test_nll": null,
+    "note": "Secondary only; frozen audit numbers.",
+    "fingerprint_or_keys": [
+      "script",
+      "run_id",
+      "prereg",
+      "backend",
+      "patch",
+      "h1_xtalk",
+      "h2_mi",
+      "h3_models",
+      "drift_mean_tvd",
+      "fingerprint_sha256"
+    ],
+    "loaded": "/workspace/ibmq/qec_map/results/models_audit.json",
+    "raw_keys": [
+      "holdout",
+      "n_train",
+      "n_test",
+      "units",
+      "models",
+      "delta_nll_pair_vs_indep_test",
+      "delta_nll_cet_vs_indep_test",
+      "delta_nll_cet_vs_pair_test",
+      "bic_prefers",
+      "h3_win",
+      "h3_checks"
+    ]
+  },
+  "hypotheses": {
+    "H1_ai_beats_B2_test": {
+      "pass": false,
+      "detail": {
+        "delta_mean": -0.012653741618009917,
+        "ci95": [
+          -0.030042915356489175,
+          0.004735432120469341
+        ],
+        "excludes_0": false,
+        "n_boot": 2000,
+        "n_conditions": 2
+      }
+    },
+    "H2_non_known_form": {
+      "pass": false,
+      "winner_id": "AI",
+      "known_form": true
+    },
+    "H3_drift_explains_semigroup": {
+      "pass": false,
+      "val_pass": true,
+      "test_ok": false,
+      "detail": {
+        "delta_mean": -0.025150540509793567,
+        "ci95": [
+          -0.03735135208250582,
+          -0.01359836180030893
+        ],
+        "excludes_0": true,
+        "n_boot": 2000,
+        "n_conditions": 4
+      },
+      "val_l2_static": 0.07550293914268781,
+      "val_l2_drift": 0.050352398632894244,
+      "test_l2_static": 0.08887944317102063,
+      "test_l2_drift": 0.1768700168000284,
+      "note": "Val-only drift win without test support => overfit; not accepted as semigroup explanation."
+    },
+    "H4_autocarto_no_false_discovery": {
+      "pass": true
+    }
+  },
+  "qpu_validation_proposal": {
+    "run": false,
+    "backend": "ibm_fez",
+    "qubit": 45,
+    "max_seconds": 40,
+    "account_remaining_assumed": 412,
+    "reserve_floor": 90,
+    "remaining_after": 372,
+    "circuits": "Ramsey XY at new delays {3,12,25,45,70,90} \u00b5s (12 circuits) + optional echo subset",
+    "shots": 1024,
+    "prereg_predictions": "Freeze winning equation params; write predicted p0x/p0y before submit",
+    "only_if": "Offline H1 pass AND H2 (non-known-form) pass; otherwise skip QPU",
+    "offline_triggers_qpu": false
+  },
+  "budget_per_search": 60,
+  "elapsed_s": 27.697500228881836,
+  "fingerprint": "db17a46f4b284f48"
+}

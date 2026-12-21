@@ -1,0 +1,495 @@
+{
+  "backend": "ibm_marrakesh",
+  "num_qubits": 156,
+  "last_update": "2026-11-03 14:42:26+00:00",
+  "captured_at": "2026-11-03T15:03:51.373248+00:00",
+  "job_id": "dbkva79kdqps739394r0",
+  "qubits": [
+    {
+      "q": 0,
+      "T1": 0.0002123565348609217,
+      "T2": 3.433795764174927e-05,
+      "readout_error": 0.00537109375,
+      "frequency": "err:BackendPropertyError"
+    },
+    {
+      "q": 1,
+      "T1": 0.0001982662217774532,
+      "T2": 0.00015153179059140852,
+      "readout_error": 0.0869140625,
+      "frequency": "err:BackendPropertyError"
+    },
+    {
+      "q": 2,
+      "T1": 0.00036280980521419726,
+      "T2": 0.0003320768159802864,
+      "readout_error": 0.00390625,
+      "frequency": "err:BackendPropertyError"
+    },
+    {
+      "q": 3,
+      "T1": 0.0003551404934899486,
+      "T2": 0.00028131192374805176,
+      "readout_error": 0.00732421875,
+      "frequency": "err:BackendPropertyError"
+    },
+    {
+      "q": 4,
+      "T1": 0.0001824960648080282,
+      "T2": 0.0002226592938717054,
+      "readout_error": 0.05126953125,
+      "frequency": "err:BackendPropertyError"
+    },
+    {
+      "q": 5,
+      "T1": 0.00028048283279799325,
+      "T2": 0.00021168776721849472,
+      "readout_error": 0.0224609375,
+      "frequency": "err:BackendPropertyError"
+    },
+    {
+      "q": 6,
+      "T1": 0.00037466897966769873,
+      "T2": 0.00033206295059786154,
+      "readout_error": 0.1181640625,
+      "frequency": "err:BackendPropertyError"
+    },
+    {
+      "q": 7,
+      "T1": 0.0002344358510508733,
+      "T2": 0.0001386363119766753,
+      "readout_error": 0.01904296875,
+      "frequency": "err:BackendPropertyError"
+    },
+    {
+      "q": 8,
+      "T1": 0.0001427754034929915,
+      "T2": 9.882314825523246e-05,
+      "readout_error": 0.00439453125,
+      "frequency": "err:BackendPropertyError"
+    },
+    {
+      "q": 9,
+      "T1": 0.00017406850331765872,
+      "T2": 0.00018513730730244102,
+      "readout_error": 0.025390625,
+      "frequency": "err:BackendPropertyError"
+    },
+    {
+      "q": 10,
+      "T1": 0.00028815058622039654,
+      "T2": 0.00014341348377982382,
+      "readout_error": 0.02490234375,
+      "frequency": "err:BackendPropertyError"
+    },
+    {
+      "q": 11,
+      "T1": 0.00024162632647350277,
+      "T2": 8.876858544732162e-05,
+      "readout_error": 0.02880859375,
+      "frequency": "err:BackendPropertyError"
+    }
+  ],
+  "gates_sample": [
+    {
+      "gate": "id",
+      "qubits": [
+        0
+      ],
+      "params": {
+        "gate_error": 0.0005649546478691128,
+        "gate_length": 36
+      }
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        1
+      ],
+      "params": {
+        "gate_error": 0.00033040826601042346,
+        "gate_length": 36
+      }
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        2
+      ],
+      "params": {
+        "gate_error": 0.00017549794214883173,
+        "gate_length": 36
+      }
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        3
+      ],
+      "params": {
+        "gate_error": 0.0005594065816748353,
+        "gate_length": 36
+      }
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        4
+      ],
+      "params": {
+        "gate_error": 0.0003568673632186927,
+        "gate_length": 36
+      }
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        5
+      ],
+      "params": {
+        "gate_error": 0.0005742661408456832,
+        "gate_length": 36
+      }
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        6
+      ],
+      "params": {
+        "gate_error": 0.00017833181061772748,
+        "gate_length": 36
+      }
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        7
+      ],
+      "params": {
+        "gate_error": 0.00021219394696261814,
+        "gate_length": 36
+      }
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        8
+      ],
+      "params": {
+        "gate_error": 0.00029423767590338603,
+        "gate_length": 36
+      }
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        9
+      ],
+      "params": {
+        "gate_error": 0.00016912593440642903,
+        "gate_length": 36
+      }
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        10
+      ],
+      "params": {
+        "gate_error": 0.00018779466622193103,
+        "gate_length": 36
+      }
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        11
+      ],
+      "params": {
+        "gate_error": 0.00029740760763629384,
+        "gate_length": 36
+      }
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        12
+      ],
+      "params": {
+        "gate_error": 0.00027145213843564564,
+        "gate_length": 36
+      }
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        13
+      ],
+      "params": {
+        "gate_error": 0.00019047878268547676,
+        "gate_length": 36
+      }
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        14
+      ],
+      "params": {
+        "gate_error": 0.0004404729954539716,
+        "gate_length": 36
+      }
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        15
+      ],
+      "params": {
+        "gate_error": 0.00011107304495858628,
+        "gate_length": 36
+      }
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        16
+      ],
+      "params": {
+        "gate_error": 0.0007467169936146593,
+        "gate_length": 36
+      }
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        17
+      ],
+      "params": {
+        "gate_error": 0.00044243782898333684,
+        "gate_length": 36
+      }
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        18
+      ],
+      "params": {
+        "gate_error": 0.0003783008849041807,
+        "gate_length": 36
+      }
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        19
+      ],
+      "params": {
+        "gate_error": 0.0002499188324288287,
+        "gate_length": 36
+      }
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        20
+      ],
+      "params": {
+        "gate_error": 0.0005498355059131695,
+        "gate_length": 36
+      }
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        21
+      ],
+      "params": {
+        "gate_error": 0.00031418366898317414,
+        "gate_length": 36
+      }
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        22
+      ],
+      "params": {
+        "gate_error": 0.0003976279113345867,
+        "gate_length": 36
+      }
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        23
+      ],
+      "params": {
+        "gate_error": 0.0002004516282438058,
+        "gate_length": 36
+      }
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        24
+      ],
+      "params": {
+        "gate_error": 0.0011111771286565397,
+        "gate_length": 36
+      }
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        25
+      ],
+      "params": {
+        "gate_error": 0.0006632843569491189,
+        "gate_length": 36
+      }
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        26
+      ],
+      "params": {
+        "gate_error": 0.00375925359905563,
+        "gate_length": 36
+      }
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        27
+      ],
+      "params": {
+        "gate_error": 0.00041348463710152,
+        "gate_length": 36
+      }
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        28
+      ],
+      "params": {
+        "gate_error": 0.0006558339011077831,
+        "gate_length": 36
+      }
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        29
+      ],
+      "params": {
+        "gate_error": 0.0007423667561094993,
+        "gate_length": 36
+      }
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        30
+      ],
+      "params": {
+        "gate_error": 0.0005467470024365064,
+        "gate_length": 36
+      }
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        31
+      ],
+      "params": {
+        "gate_error": 0.0003940299518772678,
+        "gate_length": 36
+      }
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        32
+      ],
+      "params": {
+        "gate_error": 0.0006711067726343433,
+        "gate_length": 36
+      }
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        33
+      ],
+      "params": {
+        "gate_error": 0.00031254489051389054,
+        "gate_length": 36
+      }
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        34
+      ],
+      "params": {
+        "gate_error": 0.0005936560829500238,
+        "gate_length": 36
+      }
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        35
+      ],
+      "params": {
+        "gate_error": 0.0003683833707328931,
+        "gate_length": 36
+      }
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        36
+      ],
+      "params": {
+        "gate_error": 0.004272295207306035,
+        "gate_length": 36
+      }
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        37
+      ],
+      "params": {
+        "gate_error": 0.0009156031815531238,
+        "gate_length": 36
+      }
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        38
+      ],
+      "params": {
+        "gate_error": 0.0007274727764295495,
+        "gate_length": 36
+      }
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        39
+      ],
+      "params": {
+        "gate_error": 0.0007176410788802782,
+        "gate_length": 36
+      }
+    }
+  ]
+}

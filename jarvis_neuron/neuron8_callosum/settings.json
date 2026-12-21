@@ -1,0 +1,18 @@
+{
+  "initial_evidence_max": 2,
+  "total_retrieval_evidence_max": 4,
+  "control_max": 6,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "confidence_threshold": 0.5,
+  "source": "corrected frozen N7 31 questions; two probe task labels directized",
+  "partition": "card line parity odd A/even B"
+}

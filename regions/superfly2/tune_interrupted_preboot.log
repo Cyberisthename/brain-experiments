@@ -1,0 +1,6 @@
+jobs 9
+SUPERFLY2 92 {'r_cx': 0.5, 'dmax': 3, 'k_cx': 32} 0.8 656 s
+SUPERFLY2 90 {'r_cx': 0.7, 'dmax': 3, 'k_cx': 32} 0.9 722 s
+SUPERFLY2 91 {'r_cx': 0.7, 'dmax': 3, 'k_cx': 32} 0.567 776 s
+SUPERFLY2 91 {'r_cx': 0.5, 'dmax': 3, 'k_cx': 32} 0.417 789 s
+SUPERFLY2 90 {'r_cx': 0.5, 'dmax': 3, 'k_cx': 32} 0.583 794 s

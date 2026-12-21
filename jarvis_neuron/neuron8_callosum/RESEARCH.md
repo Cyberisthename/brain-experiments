@@ -1,0 +1,2 @@
+# NEURON-8: bounded inter-module communication
+Question: does evidence sharing plus one challenge-back enable restricted specialized modules to compose conclusions? This is a local CPU engineering probe, not a biological analogy test or another association study. Reuse the frozen corrected N7 31-item dataset and source cards/facts. No new scientific claims, no production integration. N4-style boundary checking is a new adapter, not execution or modification of NEURON-4. N7 HSR is copied unchanged and given a restricted corpus facade.

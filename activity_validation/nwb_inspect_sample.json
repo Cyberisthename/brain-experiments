@@ -1,0 +1,3749 @@
+[
+ {
+  "path": "sub-62/sub-62_ses-20210609T150435_behavior+ophys.nwb",
+  "size": 114825893,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly62",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   34
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-62/sub-62_ses-20210609T145855_behavior+ophys.nwb",
+  "size": 114834912,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly62",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   32
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-62/sub-62_ses-20210609T150138_behavior+ophys.nwb",
+  "size": 114654779,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly62",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   34
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-62/sub-62_ses-20210609T150706_behavior+ophys.nwb",
+  "size": 115997264,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly62",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   43
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-62/sub-62_ses-20210609T145805_behavior+ophys.nwb",
+  "size": 115274599,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly62",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   32
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-62/sub-62_ses-20210609T145945_behavior+ophys.nwb",
+  "size": 115138026,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly62",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   32
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-62/sub-62_ses-20210609T150344_behavior+ophys.nwb",
+  "size": 115083252,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly62",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   34
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-62/sub-62_ses-20210609T150524_behavior+ophys.nwb",
+  "size": 115262207,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly62",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   34
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-62/sub-62_ses-20210609T150043_behavior+ophys.nwb",
+  "size": 115387209,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly62",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   34
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-65/sub-65_ses-20210615T105558_behavior+ophys.nwb",
+  "size": 117031522,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly65",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   50
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-65/sub-65_ses-20210615T105242_behavior+ophys.nwb",
+  "size": 117432921,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly65",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   50
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-65/sub-65_ses-20210615T105823_behavior+ophys.nwb",
+  "size": 117200544,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly65",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   50
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-65/sub-65_ses-20210615T105734_behavior+ophys.nwb",
+  "size": 117148173,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly65",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   50
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-62/sub-62_ses-20210609T150615_behavior+ophys.nwb",
+  "size": 116202320,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly62",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   43
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-65/sub-65_ses-20210615T105646_behavior+ophys.nwb",
+  "size": 117241254,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly65",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   50
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-65/sub-65_ses-20210615T105510_behavior+ophys.nwb",
+  "size": 117424831,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly65",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   50
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-65/sub-65_ses-20210615T105153_behavior+ophys.nwb",
+  "size": 117547123,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly65",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   50
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-65/sub-65_ses-20210615T105332_behavior+ophys.nwb",
+  "size": 117505214,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly65",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   50
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-65/sub-65_ses-20210615T105101_behavior+ophys.nwb",
+  "size": 117693059,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly65",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   50
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-65/sub-65_ses-20210615T105421_behavior+ophys.nwb",
+  "size": 117586695,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly65",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   50
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-65/sub-65_ses-20210615T105013_behavior+ophys.nwb",
+  "size": 117893168,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly65",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   50
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-65/sub-65_ses-20210615T104923_behavior+ophys.nwb",
+  "size": 117677081,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly65",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   50
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-65/sub-65_ses-20210615T104834_behavior+ophys.nwb",
+  "size": 117898103,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly65",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   50
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-64/sub-64_ses-20210615T095233_behavior+ophys.nwb",
+  "size": 126187169,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly64",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   49
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-63/sub-63_ses-20210614T114147_behavior+ophys.nwb",
+  "size": 125817298,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly63",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   48
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-64/sub-64_ses-20210615T094729_behavior+ophys.nwb",
+  "size": 125673357,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly64",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   49
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-63/sub-63_ses-20210614T114700_behavior+ophys.nwb",
+  "size": 125325014,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly63",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   48
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-63/sub-63_ses-20210614T114604_behavior+ophys.nwb",
+  "size": 125892960,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly63",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   48
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-64/sub-64_ses-20210615T094958_behavior+ophys.nwb",
+  "size": 125919922,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly64",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   49
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-65/sub-65_ses-20210615T104742_behavior+ophys.nwb",
+  "size": 117963373,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly65",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   50
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-63/sub-63_ses-20210614T114340_behavior+ophys.nwb",
+  "size": 126512370,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly63",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   48
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-64/sub-64_ses-20210615T094908_behavior+ophys.nwb",
+  "size": 126461373,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly64",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   49
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-64/sub-64_ses-20210615T095142_behavior+ophys.nwb",
+  "size": 126489156,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly64",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   49
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-64/sub-64_ses-20210615T095052_behavior+ophys.nwb",
+  "size": 126620609,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly64",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   49
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-64/sub-64_ses-20210615T095324_behavior+ophys.nwb",
+  "size": 126286932,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly64",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   49
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-64/sub-64_ses-20210615T095415_behavior+ophys.nwb",
+  "size": 126474651,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly64",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   49
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-64/sub-64_ses-20210615T094639_behavior+ophys.nwb",
+  "size": 126967789,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly64",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   49
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-64/sub-64_ses-20210615T094820_behavior+ophys.nwb",
+  "size": 126574996,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly64",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   49
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-63/sub-63_ses-20210614T114056_behavior+ophys.nwb",
+  "size": 127701562,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly63",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   48
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-64/sub-64_ses-20210615T094549_behavior+ophys.nwb",
+  "size": 126933624,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly64",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   49
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-63/sub-63_ses-20210614T114243_behavior+ophys.nwb",
+  "size": 127422962,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly63",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   48
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-64/sub-64_ses-20210615T095506_behavior+ophys.nwb",
+  "size": 126921282,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly64",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   49
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-63/sub-63_ses-20210614T114451_behavior+ophys.nwb",
+  "size": 127190183,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly63",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   48
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-63/sub-63_ses-20210614T113908_behavior+ophys.nwb",
+  "size": 127242999,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly63",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   48
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-63/sub-63_ses-20210614T114813_behavior+ophys.nwb",
+  "size": 125697876,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly63",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   48
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-68/sub-68_ses-20210618T135610_behavior+ophys.nwb",
+  "size": 128365473,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly68",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   36
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-68/sub-68_ses-20210618T135522_behavior+ophys.nwb",
+  "size": 128613016,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly68",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   36
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-63/sub-63_ses-20210614T113714_behavior+ophys.nwb",
+  "size": 128794822,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly63",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   48
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-63/sub-63_ses-20210614T114003_behavior+ophys.nwb",
+  "size": 128091524,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly63",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   48
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-68/sub-68_ses-20210618T140504_behavior+ophys.nwb",
+  "size": 128765565,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly68",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   36
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-64/sub-64_ses-20210615T094408_behavior+ophys.nwb",
+  "size": 127719973,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly64",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   49
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-66/sub-66_ses-20210616T152600_behavior+ophys.nwb",
+  "size": 128550545,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly66",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   51
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-68/sub-68_ses-20210618T140551_behavior+ophys.nwb",
+  "size": 129192776,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly68",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   36
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-68/sub-68_ses-20210618T135829_behavior+ophys.nwb",
+  "size": 128918253,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly68",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   36
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-68/sub-68_ses-20210618T135336_behavior+ophys.nwb",
+  "size": 128711604,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly68",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   36
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-63/sub-63_ses-20210614T113805_behavior+ophys.nwb",
+  "size": 129195905,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly63",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   48
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-64/sub-64_ses-20210615T094500_behavior+ophys.nwb",
+  "size": 127829985,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly64",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   49
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-68/sub-68_ses-20210618T140006_behavior+ophys.nwb",
+  "size": 129312733,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly68",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   36
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-68/sub-68_ses-20210618T140641_behavior+ophys.nwb",
+  "size": 130003593,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly68",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   36
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-68/sub-68_ses-20210618T140152_behavior+ophys.nwb",
+  "size": 129484623,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly68",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   36
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-68/sub-68_ses-20210618T140328_behavior+ophys.nwb",
+  "size": 129862944,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly68",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   36
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-68/sub-68_ses-20210618T135247_behavior+ophys.nwb",
+  "size": 129553579,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly68",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   36
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-68/sub-68_ses-20210618T140059_behavior+ophys.nwb",
+  "size": 129587501,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly68",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   36
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-68/sub-68_ses-20210618T135918_behavior+ophys.nwb",
+  "size": 129660440,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly68",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   36
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-66/sub-66_ses-20210616T153646_behavior+ophys.nwb",
+  "size": 134756500,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly66",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   51
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-63/sub-63_ses-20210614T113624_behavior+ophys.nwb",
+  "size": 130137443,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly63",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   48
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-68/sub-68_ses-20210618T140240_behavior+ophys.nwb",
+  "size": 130074590,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly68",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   36
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-63/sub-63_ses-20210614T113535_behavior+ophys.nwb",
+  "size": 130913370,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly63",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   48
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-63/sub-63_ses-20210614T113446_behavior+ophys.nwb",
+  "size": 131389530,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly63",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   48
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-68/sub-68_ses-20210618T140415_behavior+ophys.nwb",
+  "size": 129651133,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly68",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   36
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-63/sub-63_ses-20210614T113350_behavior+ophys.nwb",
+  "size": 130844386,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly63",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   48
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-66/sub-66_ses-20210616T153821_behavior+ophys.nwb",
+  "size": 135188981,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly66",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   51
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-66/sub-66_ses-20210616T153407_behavior+ophys.nwb",
+  "size": 135464145,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly66",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   51
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-66/sub-66_ses-20210616T153030_behavior+ophys.nwb",
+  "size": 135724447,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly66",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   51
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-66/sub-66_ses-20210616T152936_behavior+ophys.nwb",
+  "size": 135230845,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly66",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   51
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-66/sub-66_ses-20210616T153216_behavior+ophys.nwb",
+  "size": 135398411,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly66",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   51
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-66/sub-66_ses-20210616T153312_behavior+ophys.nwb",
+  "size": 135310263,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly66",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   51
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-66/sub-66_ses-20210616T153126_behavior+ophys.nwb",
+  "size": 135531611,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly66",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   51
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-66/sub-66_ses-20210616T153556_behavior+ophys.nwb",
+  "size": 135906620,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly66",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   51
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-66/sub-66_ses-20210616T152846_behavior+ophys.nwb",
+  "size": 136631195,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly66",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   51
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-66/sub-66_ses-20210616T152755_behavior+ophys.nwb",
+  "size": 136415758,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly66",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   51
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-66/sub-66_ses-20210616T152703_behavior+ophys.nwb",
+  "size": 136133032,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly66",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   51
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-56/sub-56_ses-20220128T144854_behavior+ophys.nwb",
+  "size": 14939639025,
+  "desc": "fly presented with a a bright visual cue and a wind cue, with one cue being shifted every 5 min",
+  "ident": "Fly56",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   33055,
+   21
+  ],
+  "dur_s": 3599.9800000000005,
+  "nframes": 33055,
+  "beh": [
+   33055
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [
+   "trials"
+  ],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   33055,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-66/sub-66_ses-20210616T153458_behavior+ophys.nwb",
+  "size": 135955397,
+  "desc": "fly presented with a bright visual cue rotating in open loop",
+  "ident": "Fly66",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   276,
+   51
+  ],
+  "dur_s": 29.98,
+  "nframes": 276,
+  "beh": [
+   276
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   276,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-53/sub-53_ses-20220105T145617_behavior+ophys.nwb",
+  "size": 15229959784,
+  "desc": "fly presented with a a bright visual cue and a wind cue, with one cue being shifted every 5 min",
+  "ident": "Fly53",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   33056,
+   20
+  ],
+  "dur_s": 3599.9800000000005,
+  "nframes": 33056,
+  "beh": [
+   33056
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [
+   "trials"
+  ],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   33056,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-51/sub-51_ses-20211230T115615_behavior+ophys.nwb",
+  "size": 17044568523,
+  "desc": "fly presented with a a bright visual cue and a wind cue, with one cue being shifted every 5 min",
+  "ident": "Fly51",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   33045,
+   21
+  ],
+  "dur_s": 3599.9800000000005,
+  "nframes": 33045,
+  "beh": [
+   33045
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [
+   "trials"
+  ],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   33045,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-50/sub-50_ses-20211229T143805_behavior+ophys.nwb",
+  "size": 14825963872,
+  "desc": "fly presented with a a bright visual cue and a wind cue, with one cue being shifted every 5 min",
+  "ident": "Fly50",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   33052,
+   22
+  ],
+  "dur_s": 3599.9800000000005,
+  "nframes": 33052,
+  "beh": [
+   33052
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [
+   "trials"
+  ],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   33052,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-60/sub-60_ses-20220204T144141_behavior+ophys.nwb",
+  "size": 14197058546,
+  "desc": "fly presented with a a bright visual cue and a wind cue, with one cue being shifted every 5 min",
+  "ident": "Fly60",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   33052,
+   23
+  ],
+  "dur_s": 3599.9800000000005,
+  "nframes": 33052,
+  "beh": [
+   33052
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [
+   "trials"
+  ],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   33052,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-57/sub-57_ses-20220201T145726_behavior+ophys.nwb",
+  "size": 14490874943,
+  "desc": "fly presented with a a bright visual cue and a wind cue, with one cue being shifted every 5 min",
+  "ident": "Fly57",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   33054,
+   20
+  ],
+  "dur_s": 3599.9800000000005,
+  "nframes": 33054,
+  "beh": [
+   33054
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [
+   "trials"
+  ],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   33054,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-58/sub-58_ses-20220203T134033_behavior+ophys.nwb",
+  "size": 14318059976,
+  "desc": "fly presented with a a bright visual cue and a wind cue, with one cue being shifted every 5 min",
+  "ident": "Fly58",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   33053,
+   22
+  ],
+  "dur_s": 3599.9800000000005,
+  "nframes": 33053,
+  "beh": [
+   33053
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [
+   "trials"
+  ],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   33053,
+   12,
+   256,
+   128
+  ]
+ },
+ {
+  "path": "sub-49/sub-49_ses-20211229T110202_behavior+ophys.nwb",
+  "size": 14396727077,
+  "desc": "fly presented with a a bright visual cue and a wind cue, with one cue being shifted every 5 min",
+  "ident": "Fly49",
+  "rate": 9.18,
+  "loc": "PB",
+  "fluor": [
+   33055,
+   21
+  ],
+  "dur_s": 3599.9800000000005,
+  "nframes": 33055,
+  "beh": [
+   33055
+  ],
+  "stim_pres": [],
+  "stim_tmp": [],
+  "intervals": [
+   "trials"
+  ],
+  "analysis": [],
+  "beh_keys": [
+   "Position"
+  ],
+  "ophys_keys": [
+   "Fluorescence",
+   "ImageSegmentation"
+  ],
+  "proc": [
+   "behavior",
+   "ophys"
+  ],
+  "acq": [
+   "TwoPhotonSeries"
+  ],
+  "tp": [
+   33055,
+   12,
+   256,
+   128
+  ]
+ }
+]

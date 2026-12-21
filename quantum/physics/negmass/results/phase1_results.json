@@ -1,0 +1,107 @@
+{
+  "experiment": "NEGATIVE_MASS_LAB_PHASE1",
+  "finished_local": "2026-11-05T13:26:00-05:00",
+  "qpu_seconds_spent": 0,
+  "H0_supported": true,
+  "H1_supported": false,
+  "stable_mixed_sign_found": false,
+  "bondi_N2_runaway_rate": 1.0,
+  "totals": {
+    "all_pos": {
+      "n": 75,
+      "frac_bound": 0.2,
+      "frac_stable": 0.013333333333333334,
+      "frac_runaway": 0.0
+    },
+    "half_half": {
+      "n": 75,
+      "frac_bound": 0.0,
+      "frac_stable": 0.0,
+      "frac_runaway": 0.5466666666666666
+    },
+    "one_neg": {
+      "n": 75,
+      "frac_bound": 0.013333333333333334,
+      "frac_stable": 0.0,
+      "frac_runaway": 0.18666666666666668
+    },
+    "pair_in_sea": {
+      "n": 75,
+      "frac_bound": 0.013333333333333334,
+      "frac_stable": 0.0,
+      "frac_runaway": 0.18666666666666668
+    }
+  },
+  "new_unexcluded_signature": false,
+  "phase2_recommended_for_discovery": false,
+  "phase2_note": "QPU would simulate the model, not evidence negative mass exists. Skip.",
+  "labels": {
+    "derivation": "derived",
+    "nbody": "numerical",
+    "gr_energy_conditions": "literature/derived",
+    "alpha_g": "literature (experiment)",
+    "farnes_critiques": "literature"
+  },
+  "deviations_from_prereg": [
+    "T_DYN_MULT=50 (prereg 200)",
+    "SEEDS=15 (prereg 20)",
+    "virialized ICs when M_tot>0 and W<0",
+    "vectorized forces; EPS=0.08",
+    "MIN_BOUND_TDYN=25; LYAP_THRESH=0.1",
+    "runaway defined via +/- group velocity metric"
+  ],
+  "wep_table": [
+    {
+      "m1": 1,
+      "m2": 1,
+      "a1_x": 1.0,
+      "a2_x": -1.0,
+      "F1_x": 1.0,
+      "F2_x": -1.0,
+      "same_direction_accel": false,
+      "closing": true,
+      "separating": false,
+      "bondi_runaway": false,
+      "label": "derived"
+    },
+    {
+      "m1": 1,
+      "m2": -1,
+      "a1_x": -1.0,
+      "a2_x": -1.0,
+      "F1_x": -1.0,
+      "F2_x": 1.0,
+      "same_direction_accel": true,
+      "closing": false,
+      "separating": false,
+      "bondi_runaway": true,
+      "label": "derived"
+    },
+    {
+      "m1": -1,
+      "m2": 1,
+      "a1_x": 1.0,
+      "a2_x": 1.0,
+      "F1_x": -1.0,
+      "F2_x": 1.0,
+      "same_direction_accel": true,
+      "closing": false,
+      "separating": false,
+      "bondi_runaway": true,
+      "label": "derived"
+    },
+    {
+      "m1": -1,
+      "m2": -1,
+      "a1_x": -1.0,
+      "a2_x": 1.0,
+      "F1_x": 1.0,
+      "F2_x": -1.0,
+      "same_direction_accel": false,
+      "closing": false,
+      "separating": true,
+      "bondi_runaway": false,
+      "label": "derived"
+    }
+  ]
+}

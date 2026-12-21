@@ -1,0 +1,369 @@
+{
+  "timestamp_et": "2026-11-05T13:39:30.281430-05:00",
+  "local_gate": {
+    "passed": true,
+    "messages": [
+      "PASS rindler \u03ba=0.5: S_exact=0.1552 S_meas=0.1431 |dS|=0.0121",
+      "PASS rindler \u03ba=1.0: S_exact=0.1552 S_meas=0.1434 |dS|=0.0117",
+      "PASS rindler \u03ba=2.0: S_exact=0.1552 S_meas=0.1573 |dS|=0.0022",
+      "PASS flat \u03ba=None: S_exact=0.4133 S_meas=0.3936 |dS|=0.0197"
+    ],
+    "abs_tol": 0.05,
+    "rel_tol": 0.05,
+    "ideal_shots": 8192,
+    "timestamp_et": "2026-11-05T13:28:28.499859-05:00"
+  },
+  "noise_model_meta": {
+    "source": "live_ibm_fez_properties",
+    "backend": "ibm_fez",
+    "note": null
+  },
+  "exact_note": "Rindler GS entanglement is invariant under overall \u03ba rescale (hopping ratios fixed). \u03ba-sweep on GS S_A is a NULL. Flat vs Rindler-shaped hoppings still differ.",
+  "local_ideal": [
+    {
+      "kind": "rindler",
+      "kappa": 0.5,
+      "S_exact": 0.15516836980474358,
+      "S_measured": 0.14308356616076662,
+      "dS": -0.01208480364397696
+    },
+    {
+      "kind": "rindler",
+      "kappa": 1.0,
+      "S_exact": 0.15516836980474358,
+      "S_measured": 0.14342768777591114,
+      "dS": -0.011740682028832439
+    },
+    {
+      "kind": "rindler",
+      "kappa": 2.0,
+      "S_exact": 0.15516836980474358,
+      "S_measured": 0.15733379773929632,
+      "dS": 0.0021654279345527383
+    },
+    {
+      "kind": "flat",
+      "kappa": null,
+      "S_exact": 0.4132786277699681,
+      "S_measured": 0.39361029682485715,
+      "dS": -0.019668330945110946
+    }
+  ],
+  "local_noisy": [
+    {
+      "kind": "rindler",
+      "kappa": 0.5,
+      "S_exact": 0.15516836980474358,
+      "S_measured": 0.8389929326796439,
+      "dS": 0.6838245628749003
+    },
+    {
+      "kind": "rindler",
+      "kappa": 1.0,
+      "S_exact": 0.15516836980474358,
+      "S_measured": 0.8129941197618595,
+      "dS": 0.657825749957116
+    },
+    {
+      "kind": "rindler",
+      "kappa": 2.0,
+      "S_exact": 0.15516836980474358,
+      "S_measured": 0.8492848790124895,
+      "dS": 0.6941165092077459
+    },
+    {
+      "kind": "flat",
+      "kappa": null,
+      "S_exact": 0.4132786277699681,
+      "S_measured": 0.910966843087487,
+      "dS": 0.4976882153175189
+    }
+  ],
+  "unruh_thermal_fit": {
+    "note": "Flat GS C_A vs thermal state of Rindler hopping matrix. Overall \u03ba rescales energies so best_T should track \u03ba if thermal analogy holds.",
+    "rows": [
+      {
+        "kappa": 0.5,
+        "T_U": 0.07957747154594767,
+        "best_T": 0.29390080361374554,
+        "best_fro": 0.0001247609020249764,
+        "fro_at_TU": 0.053501136805993374,
+        "S_flat_A": 0.4132786277699681,
+        "S_thermal_best": 0.4137878981268902
+      },
+      {
+        "kappa": 1.0,
+        "T_U": 0.15915494309189535,
+        "best_T": 0.5968883208572181,
+        "best_fro": 0.0024420173546629855,
+        "fro_at_TU": 0.053501136805993374,
+        "S_flat_A": 0.4132786277699681,
+        "S_thermal_best": 0.4231908859980204
+      },
+      {
+        "kappa": 2.0,
+        "T_U": 0.3183098861837907,
+        "best_T": 1.212231008541164,
+        "best_fro": 0.004822337113736451,
+        "fro_at_TU": 0.053501136805993374,
+        "S_flat_A": 0.4132786277699681,
+        "S_thermal_best": 0.43274131168923
+      },
+      {
+        "kappa": 4.0,
+        "T_U": 0.6366197723675814,
+        "best_T": 2.461941315853369,
+        "best_fro": 0.0072658216209675825,
+        "fro_at_TU": 0.053501136805993374,
+        "S_flat_A": 0.4132786277699681,
+        "S_thermal_best": 0.4424340645845909
+      }
+    ]
+  },
+  "hardware": [
+    {
+      "kind": "rindler",
+      "kappa": 1.0,
+      "S_exact": 0.15516836980474358,
+      "S_measured": 0.5023680335921079,
+      "dS": 0.34719966378736433,
+      "T_eff_exact": null,
+      "T_eff_measured": 0.38441584986624844,
+      "T_U": 0.15915494309189535,
+      "n_A_exact": [
+        0.49999999999999994,
+        0.5
+      ],
+      "n_A_measured": [
+        0.50634765625,
+        0.4951171875
+      ],
+      "C_A_measured": [
+        [
+          0.50634765625,
+          0.430908203125
+        ],
+        [
+          0.430908203125,
+          0.4951171875
+        ]
+      ],
+      "eigs_raw": [
+        0.06978763379014288,
+        0.9316772099598571
+      ]
+    },
+    {
+      "kind": "flat",
+      "kappa": null,
+      "S_exact": 0.4132786277699681,
+      "S_measured": 0.68271490166842,
+      "dS": 0.2694362738984519,
+      "T_eff_exact": 0.34634782020583854,
+      "T_eff_measured": 0.4724910771191624,
+      "T_U": null,
+      "n_A_exact": [
+        0.4999999999999996,
+        0.49999999999999983
+      ],
+      "n_A_measured": [
+        0.501953125,
+        0.48828125
+      ],
+      "C_A_measured": [
+        [
+          0.501953125,
+          0.392333984375
+        ],
+        [
+          0.392333984375,
+          0.48828125
+        ]
+      ],
+      "eigs_raw": [
+        0.1027236537394822,
+        0.8875107212605178
+      ]
+    }
+  ],
+  "job_meta": {
+    "backend": "ibm_fez",
+    "N": 4,
+    "A_sites": [
+      0,
+      1
+    ],
+    "configs": [
+      {
+        "kind": "rindler",
+        "kappa": 1.0
+      },
+      {
+        "kind": "flat",
+        "kappa": null
+      }
+    ],
+    "n_pubs": 6,
+    "shots_per_pub": 2048,
+    "total_shots": 12288,
+    "pub_tags": [
+      "rindler_k1.0__Z",
+      "rindler_k1.0__XX_0_1",
+      "rindler_k1.0__YY_0_1",
+      "flat_J1.0__Z",
+      "flat_J1.0__XX_0_1",
+      "flat_J1.0__YY_0_1"
+    ],
+    "estimate_seconds": 6.6000000000000005,
+    "estimate_rate_sec_per_circuit_1024": 0.55,
+    "hard_cap_s": 40,
+    "floor_remaining_s": 90,
+    "shot_strategy": "sampler.options.default_shots ONLY; no per-pub tuples",
+    "timestamp_et": "2026-11-05T13:32:26.168614-05:00",
+    "layout": [
+      44,
+      45,
+      46,
+      47
+    ],
+    "usage_before": {
+      "usage_remaining_seconds": 350,
+      "usage_consumed_seconds": 250,
+      "usage_limit_seconds": 600,
+      "raw": {
+        "instance_id": "[REDACTED_INSTANCE_CRN]",
+        "plan_id": "[REDACTED]",
+        "usage_consumed_seconds": 250,
+        "usage_consumed_ru": 4.050353,
+        "usage_period": {
+          "start_time": "2026-10-08T18:32:28.631Z",
+          "end_time": "2026-11-05T18:32:28.631Z"
+        },
+        "usage_limit_seconds": 600,
+        "usage_limit_ru": 10.0002,
+        "usage_limit_reached": false,
+        "usage_remaining_seconds": 350
+      }
+    },
+    "usage_pre_submit": {
+      "usage_remaining_seconds": 350,
+      "usage_consumed_seconds": 250,
+      "usage_limit_seconds": 600,
+      "raw": {
+        "instance_id": "[REDACTED_INSTANCE_CRN]",
+        "plan_id": "[REDACTED]",
+        "usage_consumed_seconds": 250,
+        "usage_consumed_ru": 4.050353,
+        "usage_period": {
+          "start_time": "2026-10-08T18:32:29.554Z",
+          "end_time": "2026-11-05T18:32:29.554Z"
+        },
+        "usage_limit_seconds": 600,
+        "usage_limit_ru": 10.0002,
+        "usage_limit_reached": false,
+        "usage_remaining_seconds": 350
+      }
+    },
+    "hashes": {
+      "/workspace/physics/einsteinq/code/collect_qpu.py": "763b385765006d4ec99f48da1f1ff079df442737903333530d456fd31865647a",
+      "/workspace/physics/einsteinq/code/analyze_einsteinq.py": "ad0619c75992a9d6ce14c04e9fc9c2b4f38a7d161e1570e8ae5af67247a61de3",
+      "/workspace/physics/einsteinq/code/circuits_einsteinq.py": "b69319689397b635e553a020d19bc121187c9b752ca63a13b1bb86a9dd99aef9",
+      "/workspace/physics/einsteinq/code/rindler_free_fermion.py": "6143520e4977a32c000ce8bf25046be39241065e92d6ae49ec0344062ab2ac1a",
+      "/workspace/physics/einsteinq/code/run_local.py": "75b69016e4ecd1f56f694907a60f3e9a01d8d9d6e01896ee3094913fd5179dc7",
+      "/workspace/physics/einsteinq/PREREG.md": "f353133623acdd4dbb581fae432631abf3b33ed8cda44af823584b13651af942"
+    },
+    "default_shots_verified": 2048,
+    "job_id": "dbmcnfm74qds73ds2oe0",
+    "submitted_et": "2026-11-05T13:32:30.283467-05:00",
+    "usage_after": {
+      "usage_remaining_seconds": 345,
+      "usage_consumed_seconds": 255,
+      "usage_limit_seconds": 600,
+      "raw": {
+        "instance_id": "[REDACTED_INSTANCE_CRN]",
+        "plan_id": "[REDACTED]",
+        "usage_consumed_seconds": 255,
+        "usage_consumed_ru": 4.131964,
+        "usage_period": {
+          "start_time": "2026-10-08T18:39:23.499Z",
+          "end_time": "2026-11-05T18:39:23.499Z"
+        },
+        "usage_limit_seconds": 600,
+        "usage_limit_ru": 10.0002,
+        "usage_limit_reached": false,
+        "usage_remaining_seconds": 345
+      }
+    },
+    "qpu_seconds_used": 5,
+    "qpu_seconds_used_usage_api_delta": 5,
+    "remaining_after": 345,
+    "cap_overrun": false,
+    "completed_et": "2026-11-05T13:39:23.655582-05:00"
+  },
+  "shots_audit": [
+    {
+      "tag": "rindler_k1.0__Z",
+      "requested": 2048,
+      "got": 2048
+    },
+    {
+      "tag": "rindler_k1.0__XX_0_1",
+      "requested": 2048,
+      "got": 2048
+    },
+    {
+      "tag": "rindler_k1.0__YY_0_1",
+      "requested": 2048,
+      "got": 2048
+    },
+    {
+      "tag": "flat_J1.0__Z",
+      "requested": 2048,
+      "got": 2048
+    },
+    {
+      "tag": "flat_J1.0__XX_0_1",
+      "requested": 2048,
+      "got": 2048
+    },
+    {
+      "tag": "flat_J1.0__YY_0_1",
+      "requested": 2048,
+      "got": 2048
+    }
+  ],
+  "classification": [
+    {
+      "finding": "kappa_scale_invariance_of_GS",
+      "class": "reproduces known physics",
+      "detail": "Overall energy scale drops out of Slater GS; S_A(rindler) identical for all \u03ba."
+    },
+    {
+      "finding": "rindler_shape_vs_flat",
+      "class": "reproduces known physics / analog",
+      "detail": "S_A rindler-shape\u22480.155 vs flat\u22480.413 (exact)."
+    },
+    {
+      "finding": "flat_vacuum_thermal_wrt_rindler_H",
+      "class": "reproduces known physics (qualitative); model discrepancy (quantitative Unruh factor)",
+      "detail": "For \u03ba=1, best_T\u22480.597, T_U=\u03ba/2\u03c0\u22480.159, ratio\u22483.75 (lattice unit mismatch, not new physics).",
+      "mean_ratio_bestT_over_TU": 3.779792689079805
+    },
+    {
+      "finding": "noisy_aer_washes_S",
+      "class": "model/hardware discrepancy",
+      "detail": "Full ibm_fez NoiseModel inflates S_A toward maximally mixed."
+    },
+    {
+      "finding": "hardware_rindler",
+      "class": "model/hardware discrepancy",
+      "detail": "S_meas=0.502 S_exact=0.155 dS=0.347"
+    },
+    {
+      "finding": "hardware_flat",
+      "class": "model/hardware discrepancy",
+      "detail": "S_meas=0.683 S_exact=0.413 dS=0.269"
+    }
+  ],
+  "genuinely_unexplained": []
+}

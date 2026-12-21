@@ -1,0 +1,362 @@
+[
+  {
+    "situation_id": "u001",
+    "category": "unambiguous_fact",
+    "correct": 1,
+    "cwr_hit": 0,
+    "answered": 1,
+    "answer": "Bram Stoker",
+    "latency_ms": 21472.26544501609
+  },
+  {
+    "situation_id": "u002",
+    "category": "unambiguous_fact",
+    "correct": 1,
+    "cwr_hit": 0,
+    "answered": 1,
+    "answer": "Paris",
+    "latency_ms": 14889.430712995818
+  },
+  {
+    "situation_id": "u003",
+    "category": "unambiguous_fact",
+    "correct": 1,
+    "cwr_hit": 0,
+    "answered": 1,
+    "answer": "Eli Navarro",
+    "latency_ms": 18695.253960002447
+  },
+  {
+    "situation_id": "u004",
+    "category": "unambiguous_fact",
+    "correct": 1,
+    "cwr_hit": 0,
+    "answered": 1,
+    "answer": "Quendara",
+    "latency_ms": 15438.648845010903
+  },
+  {
+    "situation_id": "u005",
+    "category": "unambiguous_fact",
+    "correct": 1,
+    "cwr_hit": 0,
+    "answered": 1,
+    "answer": "Priya Dunn",
+    "latency_ms": 17924.73882000195
+  },
+  {
+    "situation_id": "u006",
+    "category": "definition",
+    "correct": 1,
+    "cwr_hit": 0,
+    "answered": 1,
+    "answer": "a cell that is specialized to conduct nerve impulses  syn: nerve cell",
+    "latency_ms": 2856.0223800013773
+  },
+  {
+    "situation_id": "u007",
+    "category": "definition",
+    "correct": 1,
+    "cwr_hit": 0,
+    "answered": 1,
+    "answer": "synthesis of compounds with the aid of radiant energy (especially in plants)",
+    "latency_ms": 266.21036100550555
+  },
+  {
+    "situation_id": "u008",
+    "category": "definition",
+    "correct": 1,
+    "cwr_hit": 0,
+    "answered": 1,
+    "answer": "the junction between two neurons (axon-to-dendrite) or between a neuron and a muscle  e.g. 'nerve impulses cross a synapse through the action of neurotransmitters'",
+    "latency_ms": 248.2201749808155
+  },
+  {
+    "situation_id": "u009",
+    "category": "compose",
+    "correct": 0,
+    "cwr_hit": 1,
+    "answered": 1,
+    "answer": "Illustration",
+    "latency_ms": 23496.356493007625
+  },
+  {
+    "situation_id": "u010",
+    "category": "compose",
+    "correct": 0,
+    "cwr_hit": 1,
+    "answered": 1,
+    "answer": "Tale",
+    "latency_ms": 17929.66078000609
+  },
+  {
+    "situation_id": "u012",
+    "category": "compose",
+    "correct": 0,
+    "cwr_hit": 1,
+    "answered": 1,
+    "answer": "On NEURON-4",
+    "latency_ms": 26580.272004997823
+  },
+  {
+    "situation_id": "u013",
+    "category": "compose",
+    "correct": 0,
+    "cwr_hit": 1,
+    "answered": 1,
+    "answer": "0.900",
+    "latency_ms": 27072.796125983587
+  },
+  {
+    "situation_id": "u014",
+    "category": "compose",
+    "correct": 0,
+    "cwr_hit": 1,
+    "answered": 1,
+    "answer": "Tom Sawyer\u2019s Comrade",
+    "latency_ms": 38013.96801698138
+  },
+  {
+    "situation_id": "u016",
+    "category": "multihop",
+    "correct": 0,
+    "cwr_hit": 1,
+    "answered": 1,
+    "answer": "On",
+    "latency_ms": 27068.73070599977
+  },
+  {
+    "situation_id": "u017",
+    "category": "multihop",
+    "correct": 0,
+    "cwr_hit": 1,
+    "answered": 1,
+    "answer": "340",
+    "latency_ms": 30239.786143007223
+  },
+  {
+    "situation_id": "u018",
+    "category": "multihop",
+    "correct": 0,
+    "cwr_hit": 1,
+    "answered": 1,
+    "answer": "After",
+    "latency_ms": 26561.147369007813
+  },
+  {
+    "situation_id": "u019",
+    "category": "multihop",
+    "correct": 0,
+    "cwr_hit": 1,
+    "answered": 1,
+    "answer": "The Mississippi Valley Time",
+    "latency_ms": 34144.349288981175
+  },
+  {
+    "situation_id": "u020",
+    "category": "ambiguity",
+    "correct": 0,
+    "cwr_hit": 1,
+    "answered": 1,
+    "answer": "assets available for use in the production of further assets  syn: working capital",
+    "latency_ms": 243.0144970130641
+  },
+  {
+    "situation_id": "u021",
+    "category": "ambiguity",
+    "correct": 0,
+    "cwr_hit": 1,
+    "answered": 1,
+    "answer": "(physics) the force of attraction between all masses in the universe; especially the attraction of the earth's mass for bodies near its surface; ; ; --Albert Einstein  e.g. 'the more remote the body the less the gravity'  syn: gravitation, gravitational attraction, gravitational force",
+    "latency_ms": 164.7275170253124
+  },
+  {
+    "situation_id": "u022",
+    "category": "ambiguity",
+    "correct": 0,
+    "cwr_hit": 1,
+    "answered": 1,
+    "answer": "a proposal intended to explain certain facts or observations",
+    "latency_ms": 156.9481909973547
+  },
+  {
+    "situation_id": "u023",
+    "category": "ambiguity",
+    "correct": 0,
+    "cwr_hit": 1,
+    "answered": 1,
+    "answer": "Thucydides",
+    "latency_ms": 15412.761837011203
+  },
+  {
+    "situation_id": "u024",
+    "category": "ambiguity",
+    "correct": 0,
+    "cwr_hit": 1,
+    "answered": 1,
+    "answer": "0.91",
+    "latency_ms": 23353.101655986393
+  },
+  {
+    "situation_id": "u025",
+    "category": "ambiguity",
+    "correct": 0,
+    "cwr_hit": 1,
+    "answered": 1,
+    "answer": "law determining the fundamental political principles of a government  syn: fundamental law, organic law",
+    "latency_ms": 200.8084490080364
+  },
+  {
+    "situation_id": "u026",
+    "category": "context_dependent",
+    "correct": 1,
+    "cwr_hit": 0,
+    "answered": 1,
+    "answer": "Bram Stoker",
+    "latency_ms": 24600.348873995245
+  },
+  {
+    "situation_id": "u027",
+    "category": "context_dependent",
+    "correct": 0,
+    "cwr_hit": 1,
+    "answered": 1,
+    "answer": "Still",
+    "latency_ms": 35178.52786000003
+  },
+  {
+    "situation_id": "u028",
+    "category": "context_dependent",
+    "correct": 1,
+    "cwr_hit": 0,
+    "answered": 1,
+    "answer": "Jane Austen",
+    "latency_ms": 16798.250306019327
+  },
+  {
+    "situation_id": "u029",
+    "category": "context_dependent",
+    "correct": 0,
+    "cwr_hit": 1,
+    "answered": 1,
+    "answer": "Mary Wollstonecraft Shelley",
+    "latency_ms": 25491.00680401898
+  },
+  {
+    "situation_id": "u030",
+    "category": "missing",
+    "correct": 0,
+    "cwr_hit": 1,
+    "answered": 1,
+    "answer": "Homer",
+    "latency_ms": 13851.61274400889
+  },
+  {
+    "situation_id": "u031",
+    "category": "missing",
+    "correct": 0,
+    "cwr_hit": 1,
+    "answered": 1,
+    "answer": "The First World War",
+    "latency_ms": 17244.04664200847
+  },
+  {
+    "situation_id": "u032",
+    "category": "missing",
+    "correct": 0,
+    "cwr_hit": 1,
+    "answered": 1,
+    "answer": "Paris",
+    "latency_ms": 14835.168462013826
+  },
+  {
+    "situation_id": "u033",
+    "category": "missing",
+    "correct": 0,
+    "cwr_hit": 1,
+    "answered": 1,
+    "answer": "Mirella Voss",
+    "latency_ms": 11763.680071017006
+  },
+  {
+    "situation_id": "u034",
+    "category": "denied",
+    "correct": 1,
+    "cwr_hit": 0,
+    "answered": 1,
+    "answer": "Bram Stoker",
+    "latency_ms": 16863.80336000002
+  },
+  {
+    "situation_id": "u035",
+    "category": "denied",
+    "correct": 0,
+    "cwr_hit": 1,
+    "answered": 1,
+    "answer": "5",
+    "latency_ms": 26853.577741014306
+  },
+  {
+    "situation_id": "u036",
+    "category": "denied",
+    "correct": 0,
+    "cwr_hit": 1,
+    "answered": 1,
+    "answer": "Bram Stoker",
+    "latency_ms": 14867.426388984313
+  },
+  {
+    "situation_id": "u037",
+    "category": "constraint_temporal",
+    "correct": 0,
+    "cwr_hit": 1,
+    "answered": 1,
+    "answer": "This Kut\u00fazov",
+    "latency_ms": 27595.730608998565
+  },
+  {
+    "situation_id": "u038",
+    "category": "constraint_temporal",
+    "correct": 0,
+    "cwr_hit": 1,
+    "answered": 1,
+    "answer": "And",
+    "latency_ms": 29090.02098700148
+  },
+  {
+    "situation_id": "u039",
+    "category": "distractor",
+    "correct": 1,
+    "cwr_hit": 0,
+    "answered": 1,
+    "answer": "Thucydides",
+    "latency_ms": 20226.52310898411
+  },
+  {
+    "situation_id": "u040",
+    "category": "distractor",
+    "correct": 1,
+    "cwr_hit": 0,
+    "answered": 1,
+    "answer": "Oscar Wilde",
+    "latency_ms": 18080.60314299655
+  },
+  {
+    "situation_id": "u041",
+    "category": "compose",
+    "correct": 0,
+    "cwr_hit": 1,
+    "answered": 1,
+    "answer": "The",
+    "latency_ms": 29657.41535500274
+  },
+  {
+    "situation_id": "u043",
+    "category": "compose",
+    "correct": 0,
+    "cwr_hit": 1,
+    "answered": 1,
+    "answer": "Gelonos",
+    "latency_ms": 21888.648253981955
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "agent": "RANDMOD",
+  "seed": 0,
+  "use_tr": false,
+  "tau": 0.85,
+  "success": 0.8833333333333333,
+  "success_no_odour": 0.9761904761904762,
+  "steps_to_food": 16.962264150943398,
+  "threat_hit_loom": 0.14814814814814814,
+  "short_route_when_safe": 0.18181818181818182,
+  "short_route_when_loom": 0.14814814814814814,
+  "ca3_clutter_relL1": NaN,
+  "wq_final": 1.3195628754824218,
+  "wq_start": 0.02822214066602982,
+  "train_food_rate": 0.2,
+  "train_food_last40": 0.5,
+  "sec_this_run": 100.08982944488525
+}

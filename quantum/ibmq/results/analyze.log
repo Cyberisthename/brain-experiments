@@ -1,0 +1,24 @@
+qiskit_runtime_service._discover_account:WARNING:2026-11-03 15:03:21,508: Loading account with the given token. A saved account will not be used.
+Loading job dbkva79kdqps739394r0
+hw bell: shots=2048 keys=['00', '01', '10', '11']
+hw ghz3: shots=2048 keys=['000', '010', '011', '100', '101', '110', '111']
+hw chsh_AB: shots=1024 keys=['00', '01', '10', '11']
+hw chsh_AB': shots=1024 keys=['00', '01', '10', '11']
+hw chsh_A'B: shots=1024 keys=['00', '01', '10', '11']
+hw chsh_A'B': shots=1024 keys=['00', '01', '10', '11']
+hw ry_0: shots=1024 keys=['0', '1']
+hw ry_1: shots=1024 keys=['0', '1']
+hw ry_2: shots=1024 keys=['0', '1']
+hw ry_3: shots=1024 keys=['0', '1']
+hw hadamard_rng: shots=2048 keys=['0', '1']
+ideal bell {'00': 0.4999999999999999, '10': 0.0, '01': 0.0, '11': 0.4999999999999999}
+ideal ghz {'000': 0.4999999999999999, '100': 0.0, '010': 0.0, '110': 0.0, '001': 0.0, '101': 0.0, '011': 0.0, '111': 0.4999999999999999}
+Building/running noise model sims...
+noisy aer done
+QPU seconds: 6
+CHSH S hw/ideal/user/ybit: 2.701171875 2.828427124746189 2.865234375 2.41796875
+Bell TVDs {'ideal_statevector': {'tvd': 0.02880859375, 'ci95': [0.0224609375, 0.04052734375]}, 'sampling_noise_baseline': {'tvd': 0.02880859375, 'ci95': [0.0224609375, 0.0517578125]}, 'noisy_aer': {'tvd': 0.064453125, 'ci95': [0.0498046875, 0.08056640625]}, 'user_sim': {'tvd': 0.02880859375, 'ci95': [0.0224609375, 0.05030517578124993]}}
+GHZ TVDs {'ideal_statevector': {'tvd': 0.0283203125, 'ci95': [0.02197265625, 0.04638671875]}, 'sampling_noise_baseline': {'tvd': 0.0283203125, 'ci95': [0.02294921875, 0.056640625]}, 'noisy_aer': {'tvd': 0.0068359375, 'ci95': [0.00830078125, 0.04298095703124993]}, 'user_sim': {'tvd': 0.0283203125, 'ci95': [0.02197265625, 0.04931640625]}}
+CHSH mean TVDs {'user_plain_quantacap': 0.038330078125, 'user_ybit': 0.0419921875, 'ideal_statevector': 0.033222007796636914, 'sampling_noise_baseline': 0.037353515625, 'noisy_aer': 0.0517578125}
+random bits ones% 0.515
+DONE

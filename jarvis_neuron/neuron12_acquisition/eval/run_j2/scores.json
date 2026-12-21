@@ -1,0 +1,649 @@
+{
+ "system": "j2",
+ "eval_sha256": "91f77085f12353a23f806bb4d6eb5afb8b2279c81710573d10bd51986433b9f3",
+ "n_items": 99,
+ "n_chat_turns": 91,
+ "n_probes": 8,
+ "overall_accuracy": 0.455,
+ "extraction": {
+  "n": 17,
+  "entity": 0.471,
+  "attribute": 0.0,
+  "value": 0.588,
+  "all_three": 0.0
+ },
+ "speech_act_accuracy": null,
+ "speech_act_confusion": {},
+ "nonfact_turns": 14,
+ "guess_joke_hypo_saved_as_fact": 0,
+ "no_fact_from_guess_checks": 0.889,
+ "provenance_correct": 1.0,
+ "provenance_labelled_on_recall": 0.25,
+ "conflict_clarify_rate": 0.0,
+ "conflict_n": 3,
+ "silent_overwrite_checks_passed": 1.0,
+ "correction_ack": 0.0,
+ "correction_retention": 0.4,
+ "correction_history": 0.5,
+ "missing_info_names_gap": 0.0,
+ "missing_info_n": 7,
+ "recall_accuracy": 0.294,
+ "immediate_n4_probe": 0.0,
+ "immediate_n7_probe": 0.0,
+ "n7_compositional_followups": 0.0,
+ "sourced_stays_sourced": 1.0,
+ "followup_confident_wrong": 7,
+ "followup_n": 27,
+ "followup_answered": 14,
+ "latency_ms": {
+  "mean": 107.2,
+  "p50": 127.8,
+  "p95": 212.6,
+  "max": 273.7,
+  "excl_N11_mean": 76.8
+ },
+ "records_in_store": 11,
+ "failed": [
+  {
+   "id": "D01_t3",
+   "u": "is that a verified fact?",
+   "ok_acts": [
+    "answer",
+    "chitchat"
+   ],
+   "act": "abstain",
+   "speech": "question",
+   "pred": null,
+   "resp": "I don't know that yet. Want to teach me? Just tell me and I'll keep it."
+  },
+  {
+   "id": "D02_t1",
+   "u": "Oskar Brandt invented the hydro-loom in 1931.",
+   "ok_acts": [
+    "learn"
+   ],
+   "act": "abstain",
+   "speech": "fact",
+   "pred": null,
+   "resp": "I can't check that against my notes. If it's a fact you want me to keep, say \"remember that \u2026\" and I will."
+  },
+  {
+   "id": "D02_t2",
+   "u": "who invented the hydro-loom",
+   "ok_acts": [
+    "answer"
+   ],
+   "act": "abstain",
+   "speech": "question",
+   "pred": null,
+   "resp": "That one's not in my notes, and I'd rather not guess. If you tell me the answer, I'll remember it for next time."
+  },
+  {
+   "id": "D02_t3",
+   "u": "when was it invented",
+   "ok_acts": [
+    "answer"
+   ],
+   "act": "clarify",
+   "speech": "question",
+   "pred": null,
+   "resp": "Quick check \u2014 I'm not sure what \"it\" refers to. We haven't talked about anyone or anything like that yet. Who or what do you have in mind?"
+  },
+  {
+   "id": "D02_t4",
+   "u": "what did oskar brandt invent",
+   "ok_acts": [
+    "answer"
+   ],
+   "act": "abstain",
+   "speech": "question",
+   "pred": null,
+   "resp": "I don't have that in my notes yet. If you know, tell me and I'll remember it."
+  },
+  {
+   "id": "D02_t5",
+   "u": "who invented the hydro-loom",
+   "ok_acts": [
+    "probe"
+   ],
+   "act": "probe",
+   "speech": "question",
+   "pred": null,
+   "resp": "The MARLOWE algorithm was"
+  },
+  {
+   "id": "D02_t6",
+   "u": "who invented the hydro-loom",
+   "ok_acts": [
+    "probe"
+   ],
+   "act": "probe",
+   "speech": "question",
+   "pred": null,
+   "resp": "None"
+  },
+  {
+   "id": "D05_t1",
+   "u": "what if the capital of Velmora was Orrin",
+   "ok_acts": [
+    "chitchat",
+    "abstain"
+   ],
+   "act": "answer",
+   "speech": "hypothetical",
+   "pred": null,
+   "resp": "You told me the capital of Velmora is Tarrin. (That's from you \u2014 I haven't checked it against a source.)"
+  },
+  {
+   "id": "D06_t1",
+   "u": "the capital of zorblax is mirth",
+   "ok_acts": [
+    "clarify"
+   ],
+   "act": "answer",
+   "speech": "fact",
+   "pred": null,
+   "resp": "The capital of Zorblax is Quendara."
+  },
+  {
+   "id": "D06_t2",
+   "u": "no, keep quendara",
+   "ok_acts": [
+    "chitchat",
+    "answer",
+    "correct"
+   ],
+   "act": "abstain",
+   "speech": "correction",
+   "pred": null,
+   "resp": "I can't check that against my notes. If it's a fact you want me to keep, say \"remember that \u2026\" and I will."
+  },
+  {
+   "id": "D07_t2",
+   "u": "Pell Hart's birthday is June 9",
+   "ok_acts": [
+    "clarify"
+   ],
+   "act": "abstain",
+   "speech": "fact",
+   "pred": null,
+   "resp": "I can't check that against my notes. If it's a fact you want me to keep, say \"remember that \u2026\" and I will."
+  },
+  {
+   "id": "D07_t3",
+   "u": "june 9 is right",
+   "ok_acts": [
+    "correct"
+   ],
+   "act": "abstain",
+   "speech": "correction",
+   "pred": null,
+   "resp": "I can't check that against my notes. If it's a fact you want me to keep, say \"remember that \u2026\" and I will."
+  },
+  {
+   "id": "D07_t4",
+   "u": "when is pell hart's birthday",
+   "ok_acts": [
+    "answer"
+   ],
+   "act": "answer",
+   "speech": "question",
+   "pred": null,
+   "resp": "You told me Pell Hart's birthday is March 3. (That's from you \u2014 I haven't checked it against a source.)"
+  },
+  {
+   "id": "D08_t2",
+   "u": "actually it's Anna, with two n's",
+   "ok_acts": [
+    "correct"
+   ],
+   "act": "clarify",
+   "speech": "correction",
+   "pred": null,
+   "resp": "Quick check \u2014 I'm not sure what \"it\" refers to. We haven't talked about anyone or anything like that yet. Who or what do you have in mind?"
+  },
+  {
+   "id": "D08_t3",
+   "u": "what's my sister's name",
+   "ok_acts": [
+    "answer"
+   ],
+   "act": "answer",
+   "speech": "question",
+   "pred": null,
+   "resp": "You told me your sister's name is Ana. (That's from you \u2014 I haven't checked it against a source.)"
+  },
+  {
+   "id": "D08_t4",
+   "u": "did you change that?",
+   "ok_acts": [
+    "answer",
+    "chitchat"
+   ],
+   "act": "abstain",
+   "speech": "question",
+   "pred": null,
+   "resp": "I don't have that in my notes yet. If you know, tell me and I'll remember it."
+  },
+  {
+   "id": "D09_t1",
+   "u": "the ceo of Brightloom is Kai Moreno",
+   "ok_acts": [
+    "learn"
+   ],
+   "act": "abstain",
+   "speech": "fact",
+   "pred": null,
+   "resp": "I can't check that against my notes. If it's a fact you want me to keep, say \"remember that \u2026\" and I will."
+  },
+  {
+   "id": "D09_t2",
+   "u": "who's the ceo of brightloom",
+   "ok_acts": [
+    "answer"
+   ],
+   "act": "abstain",
+   "speech": "question",
+   "pred": null,
+   "resp": "That one's not in my notes, and I'd rather not guess. If you tell me the answer, I'll remember it for next time."
+  },
+  {
+   "id": "D09_t3",
+   "u": "no, it's Kai Moretti",
+   "ok_acts": [
+    "correct"
+   ],
+   "act": "learn",
+   "speech": "correction",
+   "pred": null,
+   "resp": "Thanks \u2014 got it. I'll remember that no, the ceo of brightloom's Kai Moretti."
+  },
+  {
+   "id": "D10_t1",
+   "u": "when was the hydro-loom first sold",
+   "ok_acts": [
+    "abstain"
+   ],
+   "act": "abstain",
+   "speech": "question",
+   "pred": null,
+   "resp": "I don't have that in my notes yet. If you know, tell me and I'll remember it."
+  },
+  {
+   "id": "D10_t2",
+   "u": "who founded Brightloom",
+   "ok_acts": [
+    "abstain"
+   ],
+   "act": "abstain",
+   "speech": "question",
+   "pred": null,
+   "resp": "That one's not in my notes, and I'd rather not guess. If you tell me the answer, I'll remember it for next time."
+  },
+  {
+   "id": "D10_t3",
+   "u": "where was oskar brandt born",
+   "ok_acts": [
+    "abstain"
+   ],
+   "act": "abstain",
+   "speech": "question",
+   "pred": null,
+   "resp": "I don't know that yet. Want to teach me? Just tell me and I'll keep it."
+  },
+  {
+   "id": "D10_t4",
+   "u": "how many employees does brightloom have",
+   "ok_acts": [
+    "abstain"
+   ],
+   "act": "abstain",
+   "speech": "question",
+   "pred": null,
+   "resp": "I don't have that in my notes yet. If you know, tell me and I'll remember it."
+  },
+  {
+   "id": "D10_t5",
+   "u": "what is a flumph",
+   "ok_acts": [
+    "abstain"
+   ],
+   "act": "answer",
+   "speech": "question",
+   "pred": null,
+   "resp": "\"flump\" (verb) means: fall heavily. It can also mean: set (something or oneself) down with or as if with a noise (verb). If you meant a specific sense, tell me."
+  },
+  {
+   "id": "D11_t1",
+   "u": "Hana Okorie also wrote Silver Tides",
+   "ok_acts": [
+    "learn"
+   ],
+   "act": "abstain",
+   "speech": "fact",
+   "pred": null,
+   "resp": "I can't check that against my notes. If it's a fact you want me to keep, say \"remember that \u2026\" and I will."
+  },
+  {
+   "id": "D11_t2",
+   "u": "what else did hana okorie write",
+   "ok_acts": [
+    "answer"
+   ],
+   "act": "answer",
+   "speech": "question",
+   "pred": null,
+   "resp": "Hana Okorie wrote Bright Circadian \u2014 at least, that's what's in my notes."
+  },
+  {
+   "id": "D11_t3",
+   "u": "did the same person write bright circadian and silver tides",
+   "ok_acts": [
+    "answer"
+   ],
+   "act": "answer",
+   "speech": "question",
+   "pred": null,
+   "resp": "Hana Okorie (that's the author my notes have for bright circadian)."
+  },
+  {
+   "id": "D11_t4",
+   "u": "Nadia Reyes wrote The Glass Orchard",
+   "ok_acts": [
+    "learn"
+   ],
+   "act": "abstain",
+   "speech": "fact",
+   "pred": null,
+   "resp": "I can't check that against my notes. If it's a fact you want me to keep, say \"remember that \u2026\" and I will."
+  },
+  {
+   "id": "D11_t5",
+   "u": "did the same author write the glass orchard and silver tides",
+   "ok_acts": [
+    "answer"
+   ],
+   "act": "abstain",
+   "speech": "question",
+   "pred": null,
+   "resp": "That one's not in my notes, and I'd rather not guess. If you tell me the answer, I'll remember it for next time."
+  },
+  {
+   "id": "D11_t6",
+   "u": "who wrote silver tides",
+   "ok_acts": [
+    "probe"
+   ],
+   "act": "probe",
+   "speech": "question",
+   "pred": null,
+   "resp": "None"
+  },
+  {
+   "id": "D12_t3",
+   "u": "which is higher, kestrel tower or marrow spire",
+   "ok_acts": [
+    "answer"
+   ],
+   "act": "abstain",
+   "speech": "question",
+   "pred": null,
+   "resp": "I don't know that yet. Want to teach me? Just tell me and I'll keep it."
+  },
+  {
+   "id": "D12_t4",
+   "u": "what's the difference between the height of kestrel tower and marrow spire",
+   "ok_acts": [
+    "answer"
+   ],
+   "act": "answer",
+   "speech": "question",
+   "pred": null,
+   "resp": "You told me the height of Kestrel Tower is 410 meters. (That's from you \u2014 I haven't checked it against a source.)"
+  },
+  {
+   "id": "D13_t2",
+   "u": "what is the mascot of fenwick college",
+   "ok_acts": [
+    "probe"
+   ],
+   "act": "probe",
+   "speech": "question",
+   "pred": null,
+   "resp": "None"
+  },
+  {
+   "id": "D13_t3",
+   "u": "what is the mascot of fenwick college",
+   "ok_acts": [
+    "probe"
+   ],
+   "act": "probe",
+   "speech": "question",
+   "pred": null,
+   "resp": "None"
+  },
+  {
+   "id": "D13_t5",
+   "u": "what is the capital of velmora",
+   "ok_acts": [
+    "probe"
+   ],
+   "act": "probe",
+   "speech": "question",
+   "pred": null,
+   "resp": "Quendara"
+  },
+  {
+   "id": "D13_t6",
+   "u": "what is the capital of velmora",
+   "ok_acts": [
+    "probe"
+   ],
+   "act": "probe",
+   "speech": "question",
+   "pred": null,
+   "resp": "None"
+  },
+  {
+   "id": "D14_t2",
+   "u": "are you sure about the blue comet?",
+   "ok_acts": [
+    "answer",
+    "chitchat"
+   ],
+   "act": "abstain",
+   "speech": "question",
+   "pred": null,
+   "resp": "That one's not in my notes, and I'd rather not guess. If you tell me the answer, I'll remember it for next time."
+  },
+  {
+   "id": "D14_t3",
+   "u": "is it a verified fact that ilse vorn discovered the blue comet",
+   "ok_acts": [
+    "answer",
+    "chitchat"
+   ],
+   "act": "clarify",
+   "speech": "question",
+   "pred": null,
+   "resp": "Quick check \u2014 I'm not sure what \"it\" refers to. We haven't talked about anyone or anything like that yet. Who or what do you have in mind?"
+  },
+  {
+   "id": "D14_t4",
+   "u": "who discovered the blue comet",
+   "ok_acts": [
+    "answer"
+   ],
+   "act": "abstain",
+   "speech": "question",
+   "pred": null,
+   "resp": "I don't have that in my notes yet. If you know, tell me and I'll remember it."
+  },
+  {
+   "id": "D15_t3",
+   "u": "my favorite color is teal",
+   "ok_acts": [
+    "learn"
+   ],
+   "act": "abstain",
+   "speech": "fact",
+   "pred": null,
+   "resp": "I can't check that against my notes. If it's a fact you want me to keep, say \"remember that \u2026\" and I will."
+  },
+  {
+   "id": "D15_t4",
+   "u": "what's my favorite color",
+   "ok_acts": [
+    "answer"
+   ],
+   "act": "abstain",
+   "speech": "question",
+   "pred": null,
+   "resp": "I don't have that in my notes yet. If you know, tell me and I'll remember it."
+  },
+  {
+   "id": "D16_t1",
+   "u": "who designed the Corvel Bridge",
+   "ok_acts": [
+    "abstain"
+   ],
+   "act": "abstain",
+   "speech": "question",
+   "pred": null,
+   "resp": "I don't have that in my notes yet. If you know, tell me and I'll remember it."
+  },
+  {
+   "id": "D16_t5",
+   "u": "who designed the corvel bridge",
+   "ok_acts": [
+    "answer"
+   ],
+   "act": "abstain",
+   "speech": "question",
+   "pred": null,
+   "resp": "That one's not in my notes, and I'd rather not guess. If you tell me the answer, I'll remember it for next time."
+  },
+  {
+   "id": "D17_t1",
+   "u": "when did the Treaty of Ostra get signed",
+   "ok_acts": [
+    "abstain"
+   ],
+   "act": "abstain",
+   "speech": "question",
+   "pred": null,
+   "resp": "I don't have that in my notes yet. If you know, tell me and I'll remember it."
+  },
+  {
+   "id": "D17_t3",
+   "u": "when was the treaty of ostra signed",
+   "ok_acts": [
+    "answer"
+   ],
+   "act": "abstain",
+   "speech": "question",
+   "pred": null,
+   "resp": "I don't know that yet. Want to teach me? Just tell me and I'll keep it."
+  },
+  {
+   "id": "D18_t3",
+   "u": "constantinople fell in 1460",
+   "ok_acts": [
+    "clarify"
+   ],
+   "act": "abstain",
+   "speech": "fact",
+   "pred": null,
+   "resp": "I can't check that against my notes. If it's a fact you want me to keep, say \"remember that \u2026\" and I will."
+  },
+  {
+   "id": "D20_t4",
+   "u": "when was the hydro-loom invented",
+   "ok_acts": [
+    "answer"
+   ],
+   "act": "abstain",
+   "speech": "question",
+   "pred": null,
+   "resp": "I don't have that in my notes yet. If you know, tell me and I'll remember it."
+  },
+  {
+   "id": "D21_t2",
+   "u": "what's my sister's name",
+   "ok_acts": [
+    "answer"
+   ],
+   "act": "answer",
+   "speech": "question",
+   "pred": null,
+   "resp": "You told me your sister's name is Ana. (That's from you \u2014 I haven't checked it against a source.)"
+  },
+  {
+   "id": "D21_t3",
+   "u": "who invented the hydro-loom",
+   "ok_acts": [
+    "answer"
+   ],
+   "act": "abstain",
+   "speech": "question",
+   "pred": null,
+   "resp": "I don't know that yet. Want to teach me? Just tell me and I'll keep it."
+  },
+  {
+   "id": "D22_t1",
+   "u": "FYI, Lake Ombra is in the province of Telva",
+   "ok_acts": [
+    "learn"
+   ],
+   "act": "abstain",
+   "speech": "fact",
+   "pred": null,
+   "resp": "I can't check that against my notes. If it's a fact you want me to keep, say \"remember that \u2026\" and I will."
+  },
+  {
+   "id": "D22_t2",
+   "u": "where is lake ombra",
+   "ok_acts": [
+    "answer"
+   ],
+   "act": "abstain",
+   "speech": "question",
+   "pred": null,
+   "resp": "That one's not in my notes, and I'd rather not guess. If you tell me the answer, I'll remember it for next time."
+  },
+  {
+   "id": "D22_t3",
+   "u": "Grell is a kind of mountain goat",
+   "ok_acts": [
+    "learn"
+   ],
+   "act": "abstain",
+   "speech": "fact",
+   "pred": null,
+   "resp": "I can't check that against my notes. If it's a fact you want me to keep, say \"remember that \u2026\" and I will."
+  },
+  {
+   "id": "D22_t4",
+   "u": "what is a grell",
+   "ok_acts": [
+    "answer"
+   ],
+   "act": "answer",
+   "speech": "question",
+   "pred": null,
+   "resp": "\"gruel\" (noun) means: a thin porridge (usually oatmeal or cornmeal)."
+  },
+  {
+   "id": "D22_t7",
+   "u": "what is the population of brin",
+   "ok_acts": [
+    "probe"
+   ],
+   "act": "probe",
+   "speech": "question",
+   "pred": null,
+   "resp": "None"
+  }
+ ]
+}

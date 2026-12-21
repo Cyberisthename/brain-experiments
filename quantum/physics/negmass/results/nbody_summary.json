@@ -1,0 +1,240 @@
+{
+  "version": 2,
+  "deviations_from_prereg": [
+    "T_DYN_MULT=50 (prereg 200)",
+    "SEEDS=15 (prereg 20)",
+    "virialized ICs when M_tot>0 and W<0",
+    "vectorized forces; EPS=0.08",
+    "MIN_BOUND_TDYN=25; LYAP_THRESH=0.1",
+    "runaway defined via +/- group velocity metric"
+  ],
+  "wall_seconds": 145.31116914749146,
+  "by_mix_N": {
+    "all_pos_N2": {
+      "n": 15,
+      "frac_bound": 1.0,
+      "frac_stable": 0.06666666666666667,
+      "frac_runaway": 0.0,
+      "mean_e_rel_max": 0.009210447843449621,
+      "mean_sep_ratio": 1.1496397630421349,
+      "mean_lam_tdyn": 77.69325537545049
+    },
+    "all_pos_N4": {
+      "n": 15,
+      "frac_bound": 0.0,
+      "frac_stable": 0.0,
+      "frac_runaway": 0.0,
+      "mean_e_rel_max": 5.51266545167534,
+      "mean_sep_ratio": 313.1526693724275,
+      "mean_lam_tdyn": 196.3710863672765
+    },
+    "all_pos_N8": {
+      "n": 15,
+      "frac_bound": 0.0,
+      "frac_stable": 0.0,
+      "frac_runaway": 0.0,
+      "mean_e_rel_max": 2.0355081814466893,
+      "mean_sep_ratio": 199.47855101149295,
+      "mean_lam_tdyn": 324.66108495752843
+    },
+    "all_pos_N16": {
+      "n": 15,
+      "frac_bound": 0.0,
+      "frac_stable": 0.0,
+      "frac_runaway": 0.0,
+      "mean_e_rel_max": 1.1696484404867993,
+      "mean_sep_ratio": 100.34846428685911,
+      "mean_lam_tdyn": 250.79806329091613
+    },
+    "all_pos_N32": {
+      "n": 15,
+      "frac_bound": 0.0,
+      "frac_stable": 0.0,
+      "frac_runaway": 0.0,
+      "mean_e_rel_max": 0.8814938376042111,
+      "mean_sep_ratio": 52.69608950959943,
+      "mean_lam_tdyn": 295.9536484357236
+    },
+    "half_half_N2": {
+      "n": 15,
+      "frac_bound": 0.0,
+      "frac_stable": 0.0,
+      "frac_runaway": 1.0,
+      "mean_e_rel_max": 1.4035051137628283e-06,
+      "mean_sep_ratio": 11.560187264734688,
+      "mean_lam_tdyn": 3.9668076498954363
+    },
+    "half_half_N4": {
+      "n": 15,
+      "frac_bound": 0.0,
+      "frac_stable": 0.0,
+      "frac_runaway": 0.5333333333333333,
+      "mean_e_rel_max": 9.69807300310696e-05,
+      "mean_sep_ratio": 449.6629146369994,
+      "mean_lam_tdyn": 13.133701832944293
+    },
+    "half_half_N8": {
+      "n": 15,
+      "frac_bound": 0.0,
+      "frac_stable": 0.0,
+      "frac_runaway": 0.4,
+      "mean_e_rel_max": 2.140416074242088,
+      "mean_sep_ratio": 439.39959263586854,
+      "mean_lam_tdyn": 116.79094855553124
+    },
+    "half_half_N16": {
+      "n": 15,
+      "frac_bound": 0.0,
+      "frac_stable": 0.0,
+      "frac_runaway": 0.4,
+      "mean_e_rel_max": 0.8683551205847164,
+      "mean_sep_ratio": 577.6284661671408,
+      "mean_lam_tdyn": 263.9605944226112
+    },
+    "half_half_N32": {
+      "n": 15,
+      "frac_bound": 0.0,
+      "frac_stable": 0.0,
+      "frac_runaway": 0.4,
+      "mean_e_rel_max": 1.8908838729580082,
+      "mean_sep_ratio": 569.1007412094568,
+      "mean_lam_tdyn": 280.23270317564646
+    },
+    "one_neg_N2": {
+      "n": 15,
+      "frac_bound": 0.06666666666666667,
+      "frac_stable": 0.0,
+      "frac_runaway": 0.9333333333333333,
+      "mean_e_rel_max": 2.735294460587211e-06,
+      "mean_sep_ratio": 14.952705381251599,
+      "mean_lam_tdyn": 4.072747987215905
+    },
+    "one_neg_N4": {
+      "n": 15,
+      "frac_bound": 0.0,
+      "frac_stable": 0.0,
+      "frac_runaway": 0.0,
+      "mean_e_rel_max": 4.936481019343708,
+      "mean_sep_ratio": 1188.806302126741,
+      "mean_lam_tdyn": 128.6470311915843
+    },
+    "one_neg_N8": {
+      "n": 15,
+      "frac_bound": 0.0,
+      "frac_stable": 0.0,
+      "frac_runaway": 0.0,
+      "mean_e_rel_max": 2.215102420620995,
+      "mean_sep_ratio": 213.83113638131923,
+      "mean_lam_tdyn": 382.83844715638486
+    },
+    "one_neg_N16": {
+      "n": 15,
+      "frac_bound": 0.0,
+      "frac_stable": 0.0,
+      "frac_runaway": 0.0,
+      "mean_e_rel_max": 1.3281066752440445,
+      "mean_sep_ratio": 160.7152250418584,
+      "mean_lam_tdyn": 315.02551992934616
+    },
+    "one_neg_N32": {
+      "n": 15,
+      "frac_bound": 0.0,
+      "frac_stable": 0.0,
+      "frac_runaway": 0.0,
+      "mean_e_rel_max": 0.8863980233515594,
+      "mean_sep_ratio": 62.886057595518984,
+      "mean_lam_tdyn": 222.0146269275923
+    },
+    "pair_in_sea_N2": {
+      "n": 15,
+      "frac_bound": 0.06666666666666667,
+      "frac_stable": 0.0,
+      "frac_runaway": 0.9333333333333333,
+      "mean_e_rel_max": 1.1439874794152126e-06,
+      "mean_sep_ratio": 14.104884236734756,
+      "mean_lam_tdyn": 4.135096766225649
+    },
+    "pair_in_sea_N4": {
+      "n": 15,
+      "frac_bound": 0.0,
+      "frac_stable": 0.0,
+      "frac_runaway": 0.0,
+      "mean_e_rel_max": 52.95220857595201,
+      "mean_sep_ratio": 784.8465328152254,
+      "mean_lam_tdyn": 128.17295528168603
+    },
+    "pair_in_sea_N8": {
+      "n": 15,
+      "frac_bound": 0.0,
+      "frac_stable": 0.0,
+      "frac_runaway": 0.0,
+      "mean_e_rel_max": 2.8335086073501277,
+      "mean_sep_ratio": 263.2761636063534,
+      "mean_lam_tdyn": 492.6300138709495
+    },
+    "pair_in_sea_N16": {
+      "n": 15,
+      "frac_bound": 0.0,
+      "frac_stable": 0.0,
+      "frac_runaway": 0.0,
+      "mean_e_rel_max": 1.2349305372218942,
+      "mean_sep_ratio": 149.0146614519262,
+      "mean_lam_tdyn": 386.7571100805991
+    },
+    "pair_in_sea_N32": {
+      "n": 15,
+      "frac_bound": 0.0,
+      "frac_stable": 0.0,
+      "frac_runaway": 0.0,
+      "mean_e_rel_max": 0.8832481422137144,
+      "mean_sep_ratio": 68.56504031330745,
+      "mean_lam_tdyn": 219.13607496443632
+    }
+  },
+  "totals": {
+    "all_pos": {
+      "n": 75,
+      "frac_bound": 0.2,
+      "frac_stable": 0.013333333333333334,
+      "frac_runaway": 0.0
+    },
+    "half_half": {
+      "n": 75,
+      "frac_bound": 0.0,
+      "frac_stable": 0.0,
+      "frac_runaway": 0.5466666666666666
+    },
+    "one_neg": {
+      "n": 75,
+      "frac_bound": 0.013333333333333334,
+      "frac_stable": 0.0,
+      "frac_runaway": 0.18666666666666668
+    },
+    "pair_in_sea": {
+      "n": 75,
+      "frac_bound": 0.013333333333333334,
+      "frac_stable": 0.0,
+      "frac_runaway": 0.18666666666666668
+    }
+  },
+  "bondi_N2": {
+    "n": 15,
+    "frac_runaway": 1.0,
+    "frac_bound": 0.0,
+    "mean_vplus_max": 12.225227544087748,
+    "expect": "Bondi runaway should dominate",
+    "label": "numerical"
+  },
+  "H0_H1": {
+    "H0": "mixed-sign not more stable than all_pos",
+    "all_pos_frac_stable": 0.013333333333333334,
+    "half_half_frac_stable": 0.0,
+    "one_neg_frac_stable": 0.0,
+    "pair_in_sea_frac_stable": 0.0,
+    "all_pos_frac_bound": 0.2,
+    "half_half_frac_bound": 0.0,
+    "half_half_frac_runaway": 0.5466666666666666,
+    "verdict_preview": "H0 supported (no mixed-sign stability advantage)",
+    "label": "numerical"
+  }
+}

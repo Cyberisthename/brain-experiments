@@ -1,0 +1,4 @@
+{'net': 'F', 'manip': 'ER_froMatchREAL', 'seed': 0, 'fro': 7.768628029834331, 'rho_after': 0.1505482101812698, 'MemoryCapacity': 5.042719945952264, 'NARMA10_NRMSE': 0.6072654518799472, 'sec': 79.99667000770569}
+{'net': 'F', 'manip': 'DEG_froMatchREAL', 'seed': 0, 'fro': 7.768628029834332, 'rho_after': 0.17238614324902207, 'MemoryCapacity': 5.200716066536829, 'NARMA10_NRMSE': 0.5847774869943851, 'sec': 98.8819146156311}
+{'net': 'F', 'manip': 'REAL_froMatchDEG', 'seed': 0, 'fro': 42.812007121536006, 'rho_after': 5.235339701074224, 'MemoryCapacity': 2.900228229880292, 'NARMA10_NRMSE': 1.8799331896594922, 'sec': 101.8195915222168}
+{'net': 'F', 'manip': 'ER_froMatchREAL', 'seed': 1, 'fro': 7.768628029834331, 'rho_after': 0.14740262140445037, 'MemoryCapacity': 4.836799233442426, 'NARMA10_NRMSE': 0.6121378603749765, 'sec': 123.9746024608612}

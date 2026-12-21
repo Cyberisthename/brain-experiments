@@ -1,0 +1,10 @@
+{
+  "path": "results/hardware_eval_run1.json",
+  "H1_pass": false,
+  "H2_pass": false,
+  "H3_pass": false,
+  "n_train_singles": 42,
+  "n_held_singles": 70,
+  "n_train_pairs": 16,
+  "n_held_pairs": 16
+}

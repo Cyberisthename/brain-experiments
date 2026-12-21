@@ -1,0 +1,105 @@
+{
+ "t": "2026-11-12T14:55:13.713881+00:00",
+ "submit_flag": true,
+ "usage_remaining_s": 332,
+ "jobs_today_before": [],
+ "candidates": {
+  "ibm_fez": {
+   "median_cz": 0.0024480687741191415,
+   "pending": 4,
+   "operational": true,
+   "last_cal": "2026-11-12 14:09:05+00:00"
+  },
+  "ibm_kingston": {
+   "median_cz": 0.0018713490282967898,
+   "pending": 58,
+   "operational": true,
+   "last_cal": "2026-11-12 11:47:46+00:00"
+  }
+ },
+ "backend": "ibm_fez",
+ "transpile": {
+  "Ms0": {
+   "cz": 430,
+   "twoq_depth": 60,
+   "duration_us": 7.876000000000007,
+   "F_cz_product": 0.30384797373596595,
+   "seed": 6,
+   "layout": [
+    144,
+    143,
+    136,
+    123,
+    124,
+    125,
+    117,
+    105,
+    106,
+    107,
+    97,
+    87,
+    145,
+    146,
+    147,
+    137,
+    127,
+    128,
+    129,
+    118,
+    109,
+    110,
+    111,
+    112
+   ],
+   "median_edge_err": 0.002180646314514534
+  },
+  "Ms1": {
+   "cz": 389,
+   "twoq_depth": 46,
+   "duration_us": 6.708000000000005,
+   "F_cz_product": 0.4257531147089899,
+   "seed": 1,
+   "layout": [
+    108,
+    107,
+    106,
+    105,
+    117,
+    125,
+    124,
+    123,
+    136,
+    143,
+    144,
+    145,
+    109,
+    110,
+    111,
+    98,
+    91,
+    92,
+    93,
+    94,
+    95,
+    99,
+    115,
+    114
+   ],
+   "median_edge_err": 0.002178138539739194
+  }
+ },
+ "est_exec_s": 25.787600000000005,
+ "est_billed_s": 30.945120000000003,
+ "options": {
+  "default_shots": 50000,
+  "max_execution_time": 60,
+  "dd": "XY4",
+  "twirling": {
+   "gates": true,
+   "num_randomizations": 50,
+   "shots_per_randomization": 1000
+  }
+ },
+ "job_id": "dbqt6onv5hds73dgm880",
+ "submitted_at": "2026-11-12T14:55:30.248264+00:00"
+}

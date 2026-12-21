@@ -1,0 +1,62 @@
+{
+  "n_questions": 31,
+  "counts": {
+    "compose": 16,
+    "multihop": 4,
+    "conflict": 1,
+    "uncertain": 1,
+    "missing": 2,
+    "distractor": 2,
+    "direct": 5
+  },
+  "n_facts": 150,
+  "n_cards": 485,
+  "edge_types": {
+    "same_card": 106,
+    "supported": 10,
+    "contradicts": 10,
+    "unrelated_similar": 9
+  },
+  "assoc_questions_sha256": "ccb147022ae928a3c33946185611e9d378069bf22e77be01afd102d8172b4ea0",
+  "chat30_sha256": "0603dfd7b15868cb61c25d7d55e588ef0876076696dc82923df4a112f263bd21",
+  "derived_numeric_audit": [
+    {
+      "qid": "q000",
+      "gold": "0.6",
+      "equals_some_fact_value": false
+    },
+    {
+      "qid": "q003",
+      "gold": "0.534",
+      "equals_some_fact_value": false
+    },
+    {
+      "qid": "q004",
+      "gold": "3",
+      "equals_some_fact_value": false
+    },
+    {
+      "qid": "q005",
+      "gold": "1",
+      "equals_some_fact_value": true
+    },
+    {
+      "qid": "q007",
+      "gold": "0.23",
+      "equals_some_fact_value": false
+    },
+    {
+      "qid": "q009",
+      "gold": "0.09",
+      "equals_some_fact_value": true
+    },
+    {
+      "qid": "q010",
+      "gold": "0.2019",
+      "equals_some_fact_value": false
+    }
+  ],
+  "gold_policy": "Comparisons/differences/counts/conjunctions licensed by existing source spans; ABSTAIN for conflict/missing/uncertain/unlicensed distractor joins. No invented scientific claims. Association primary questions and historical 30Q excluded.",
+  "n4_baseline_disclosure": "n4_boundary arm uses E-boundary association readout only; full frozen E_auto/n3lib not run.",
+  "amendment_1": "q004 gold 3->2; CAD 0.433 is not >0.5"
+}

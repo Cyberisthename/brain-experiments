@@ -1,5 +1,7 @@
 # brain-experiments
 
+> **December 2026 findings:** see [`FINDINGS_DEC2026.md`](FINDINGS_DEC2026.md) for the later fly compass/chemistry runs (including NOORMAN-1, FAIL), NEURON-7..12, and the quantum work (QK-CANCER-1 and DNA tunneling, both simulator only, no QPU spend recommended).
+
 Preregistered reservoir-computing experiments on real connectomes: FlyWire central complex (CX), grafts from mouse MICrONS and human H01 cortex, plus C. elegans, zebrafish (Fish1), and zebra finch Area X probes.
 
 **Status:** active research scratchpad. Headline numbers below come only from committed `RESULTS*.md` files. See also `ANALYSIS_cross_species.md` for an evidence-only cross-species write-up.

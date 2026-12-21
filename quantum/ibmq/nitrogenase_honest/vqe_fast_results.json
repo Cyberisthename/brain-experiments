@@ -1,0 +1,56 @@
+{
+  "analyzed_et": "2026-11-05T07:49:29.182753-05:00",
+  "H2": {
+    "name": "H2",
+    "num_spatial_orbitals": 2,
+    "num_particles": [
+      1,
+      1
+    ],
+    "E_exact_Ha": -1.1373060357533982,
+    "wall_setup_s": 0.51,
+    "n_qubits": 2,
+    "n_params": 3,
+    "E_VQE_Ha": -1.1373060353020117,
+    "delta_Ha": 4.5138648374631885e-10,
+    "delta_kJ_mol": 1.1851152130759601e-06,
+    "vqe_wall_s": 0.61,
+    "wall_total_s": 1.13
+  },
+  "N2_active_tiny": {
+    "name": "N2_active",
+    "num_spatial_orbitals": 4,
+    "num_particles": [
+      2,
+      2
+    ],
+    "E_exact_Ha": -107.53659386436335,
+    "wall_setup_s": 0.63,
+    "n_qubits_mapped": 6,
+    "note": "exact NumPy only; skipped VQE (UCCSD too slow for this box on N2 active)",
+    "wall_total_s": 0.73
+  },
+  "scale_reality_check": {
+    "FeMoco_literature": "(54e,54o)-class active spaces \u2192 O(100) qubits; not open-plan feasible",
+    "this_test": "H2 VQE + tiny N2 exact"
+  },
+  "pyscf_n2_from_prior_run": {
+    "binding_CASCI_6e6o_approx_De_kJ_mol": 552.98,
+    "binding_CCSD_approx_De_kJ_mol": 1646.54,
+    "binding_HF_approx_De_kJ_mol": 2309.24,
+    "experiment_De_kJ_mol": 941.0,
+    "note": "STO-3G grid De from prior run in run.log; basis-limited"
+  },
+  "interpretation": {
+    "claim_plausible_as_chemistry": false,
+    "claim_plausible_as_creative_coding_demo": true,
+    "h2_vqe_matches_exact": true,
+    "qpu_plan": {
+      "submit_now": false,
+      "optional_H2_noise_demo_seconds": "8-20 s fixed-ansatz on ibm_fez",
+      "full_VQE_loop_not_recommended_seconds": "60-150 s",
+      "requires_user_approval": true,
+      "reason": "Aer already validates the pipeline; QPU would only add noise, not test FeMoco/FBSC claims"
+    }
+  }
+}

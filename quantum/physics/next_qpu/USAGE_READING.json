@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "submitted": false,
+  "method": "QiskitRuntimeService.usage() read-only",
+  "queried_at_et": "2026-11-06T09:55:35.071467-05:00",
+  "queried_at_utc": "2026-11-06T14:55:35.071502+00:00",
+  "usage_remaining_seconds": 345,
+  "usage_consumed_seconds": 255,
+  "usage_limit_seconds": 600,
+  "usage_period": {
+    "start_time": "2026-10-09T14:55:35.028Z",
+    "end_time": "2026-11-06T14:55:35.028Z"
+  },
+  "required_remaining_s": 130,
+  "job_cap_s": 40,
+  "reserve_s": 90,
+  "meets_130s_gate": true,
+  "conservative_job_estimate_s": 25.2,
+  "would_leave_after_40s_cap": 305,
+  "raw_keys": [
+    "instance_id",
+    "plan_id",
+    "usage_consumed_ru",
+    "usage_consumed_seconds",
+    "usage_limit_reached",
+    "usage_limit_ru",
+    "usage_limit_seconds",
+    "usage_period",
+    "usage_remaining_seconds"
+  ],
+  "usage_limit_reached": false
+}
