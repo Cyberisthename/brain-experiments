@@ -1,0 +1,112 @@
+{
+  "project": "AUTOCARTOGRAPHY",
+  "dry_run": true,
+  "submitted": false,
+  "backend": "ibm_fez",
+  "usage": {
+    "usage_consumed_seconds": 126,
+    "usage_remaining_seconds": 474,
+    "usage_limit_seconds": 600,
+    "queried_at_utc": "2026-11-03T16:21:16.308690+00:00",
+    "queried_at_et": "2026-11-03T11:21:16.308721-05:00"
+  },
+  "gates": {
+    "project_cap_s": 120,
+    "reserve_s": 90,
+    "headroom_s": 384
+  },
+  "factors": {
+    "usage_api_per_circ_at_1024": 0.7,
+    "metrics_per_circ_at_1024": 0.35,
+    "old_heuristic": 0.22,
+    "source": "QDR A_ramsey reconciliation"
+  },
+  "circuit_counts": {
+    "screening": 148,
+    "adaptive_cap": 48,
+    "pairs_L_train": 32,
+    "validation_held": 102,
+    "train_eligible_pairs": 19
+  },
+  "passes": {
+    "screening": {
+      "dry_run": true,
+      "submitted": false,
+      "pass": "screening",
+      "n_circuits": 148,
+      "shots": 512,
+      "heuristic_old_s": 16.28,
+      "estimate_metrics_s": 25.9,
+      "estimate_usage_s": 51.8,
+      "planning_s": 51.8,
+      "mean_transpiled_depth": 8.88,
+      "sum_circuit_durations_s": 0.008541,
+      "n_meta": 148
+    },
+    "adaptive_cap": {
+      "n_circuits": 48,
+      "shots": 512,
+      "heuristic_old_s": 5.28,
+      "estimate_metrics_s": 8.4,
+      "estimate_usage_s": 16.8,
+      "planning_s": 16.8,
+      "dry_run": true,
+      "submitted": false,
+      "pass": "adaptive_cap",
+      "note": "cap only; not transpiled"
+    },
+    "pairs_L_train": {
+      "dry_run": true,
+      "submitted": false,
+      "pass": "pairs_demo",
+      "n_circuits": 32,
+      "shots": 512,
+      "heuristic_old_s": 3.52,
+      "estimate_metrics_s": 5.6,
+      "estimate_usage_s": 11.2,
+      "planning_s": 11.2,
+      "mean_transpiled_depth": 9.0,
+      "sum_circuit_durations_s": 0.001847,
+      "n_meta": 32
+    },
+    "validation_held": {
+      "dry_run": true,
+      "submitted": false,
+      "pass": "validation",
+      "n_circuits": 102,
+      "shots": 512,
+      "heuristic_old_s": 11.22,
+      "estimate_metrics_s": 17.85,
+      "estimate_usage_s": 35.7,
+      "planning_s": 35.7,
+      "mean_transpiled_depth": 8.99,
+      "sum_circuit_durations_s": 0.005886,
+      "n_meta": 102
+    }
+  },
+  "totals": {
+    "planning_usage_s": 115.5,
+    "optimistic_metrics_s": 57.75,
+    "within_cap_and_reserve": true
+  },
+  "aer_baseline_note": {
+    "qec_map_aer_test_nll_bits": 6.3739,
+    "qec_map_independent_test_nll_bits": 4.8025,
+    "warning": "Patch Aer scored worse than independent in qec_map; treat as suspect baseline until verified on synthetic null here.",
+    "implementation_rule": "Remap to 8q logical indices; never transpile autocarto circuits to full 156q for Aer."
+  },
+  "tau_train": [
+    2.0,
+    8.0,
+    20.0,
+    48.0
+  ],
+  "A_ramsey_reconciliation": {
+    "heuristic_s": 8.8,
+    "metrics_qpu_charge_s": 14,
+    "usage_api_delta_s": 28,
+    "circuits_execution_s": 11.84,
+    "n_circuits": 40,
+    "shots": 1024
+  }
+}

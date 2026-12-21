@@ -1,0 +1,19 @@
+15:22:04 trials train 24 test 14 test1x 7 speed_ref 1.0018995195299374 da_const 0.7216160719668185
+15:22:04 data train {'gain_slope': 1.0214001239592845, 'corr_w': 0.25026121971863585, 'gain': 3.517597595909006, 'rms_w': 4.57659879959313, 'delay_s': 0.015266666666666666, 'drift_dark': 3.655787385515765, 'n_flies': 12}
+15:22:04 data test {'gain_slope': 0.989475505073344, 'corr_w': 0.2353134146760902, 'gain': 3.586289685712391, 'rms_w': 4.612658975864562, 'delay_s': 0.01962857142857143, 'drift_dark': 3.693147157061006, 'n_flies': 7}
+15:22:06 fitted kernel d/ton/toff (0.0, 0.0, 0.0)
+15:22:06 SANITY {'S1_oracle_near_data': True, 'S2_shuffled_fails': True, 'S3_stationary_fails': True, 'S4_negated_negative': True, 'valid': True} oracle te/tr 1.0 1.0 shuf [-0.006863498698801996, 0.009520289285382292, 0.010081253736836817, 0.02870890164179889, 0.011543174776696514, 0.038639301179035246, -0.03571123900863281, 0.022070781907798702]
+15:22:38 calibrated 17
+15:25:49 train evals done
+15:25:49 chosen CHEMFLY {'pol': 1, 'c': 0.25, 'syn_ok': True, 'gain_slope': 0.9727694942114957, 'corr_w': 0.9812307831495909}
+15:25:49 chosen OLD_LABELS {'pol': 1, 'c': 1.0, 'syn_ok': True, 'gain_slope': 0.9640444304114584, 'corr_w': 0.9954968221499033}
+15:25:49 chosen EM_LABELS {'pol': 1, 'c': 0.25, 'syn_ok': True, 'gain_slope': 1.0094317384709426, 'corr_w': 0.9921127182344353}
+15:25:49 chosen SCRAMBLED_RECEPTORS {'pol': 1, 'c': 0.25, 'syn_ok': False, 'gain_slope': 1.0327102323615744, 'corr_w': 0.9420016265696848}
+15:25:49 chosen SIGN_FLIP {'pol': -1, 'c': 2.0, 'syn_ok': False, 'gain_slope': 0.030517785172598764, 'corr_w': 0.008981003515065552}
+15:25:49 chosen D7PEN_PLUS {'pol': 1, 'c': 0.25, 'syn_ok': False, 'gain_slope': 0.9673058261207848, 'corr_w': 0.9724564871443325}
+15:25:49 chosen RANDOM_WIRING {'pol': -1, 'c': 0.5, 'syn_ok': False, 'gain_slope': 0.04901403544838981, 'corr_w': 0.09546784149869599}
+15:25:49 chosen PARAM_NUISANCE {'pol': 1, 'c': 0.5, 'syn_ok': True, 'gain_slope': 0.9607438822272034, 'corr_w': 0.9951559952962046}
+15:26:31 P1 gate True window True beats {'OLD_LABELS': False, 'SCRAMBLED_RECEPTORS': False, 'PARAM_NUISANCE': False} SUCCESS False
+15:26:39 P2 {'CHEMFLY': 0.976, 'NO_VISUAL': 0.975, 'KO_OA': 0.984, 'EM_LABELS': 0.974, 'OLD_LABELS': 0.975} data 0.958 success False
+15:26:39 wall_s 275.1850543022156
+EXIT 0

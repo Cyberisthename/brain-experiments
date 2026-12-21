@@ -1,0 +1,11 @@
+{
+  "timestamp_et": "2026-11-05T13:32:26.169220-05:00",
+  "files": {
+    "/workspace/physics/einsteinq/code/collect_qpu.py": "763b385765006d4ec99f48da1f1ff079df442737903333530d456fd31865647a",
+    "/workspace/physics/einsteinq/code/analyze_einsteinq.py": "ad0619c75992a9d6ce14c04e9fc9c2b4f38a7d161e1570e8ae5af67247a61de3",
+    "/workspace/physics/einsteinq/code/circuits_einsteinq.py": "b69319689397b635e553a020d19bc121187c9b752ca63a13b1bb86a9dd99aef9",
+    "/workspace/physics/einsteinq/code/rindler_free_fermion.py": "6143520e4977a32c000ce8bf25046be39241065e92d6ae49ec0344062ab2ac1a",
+    "/workspace/physics/einsteinq/code/run_local.py": "75b69016e4ecd1f56f694907a60f3e9a01d8d9d6e01896ee3094913fd5179dc7",
+    "/workspace/physics/einsteinq/PREREG.md": "f353133623acdd4dbb581fae432631abf3b33ed8cda44af823584b13651af942"
+  }
+}

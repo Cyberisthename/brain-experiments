@@ -1,0 +1,7 @@
+sha256 d1b3a1cb1bfb39956f1089eee9f2bf8c7386a93c54be9ee085c4c4f12d3c7a70
+frozen_at 2026-11-18 07:57:44 EST (America/New_York)
+code_run_noorman1.py d86df611c30828e4b2f3dcfc1b604efdafec68386d66f57b20b8987e6d215d7a
+code_chemfly_model.py e55a3902d7bef32b439a4c4d6be86a2eac20c0d210dc06876f7723eacb29c02f
+code_build_network.py 4b1c3773c4c0cee6a82d5151cb5a96124f2e5e71ccd461dd2fd8c1f7076c91e8
+code_data/chemfly_net_v783.npz cb5056bbed5fe32664773b405c5f6c5e5756c25f88322d207d155cb641406cd2
+amendment path-only file resolution (crash fix); see AMENDMENT.md; prereg sha unchanged

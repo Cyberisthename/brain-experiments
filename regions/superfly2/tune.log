@@ -1,0 +1,11 @@
+jobs 9
+SUPERFLY2 92 {'r_cx': 0.5, 'dmax': 3, 'k_cx': 32} 0.8 753 s
+SUPERFLY2 90 {'r_cx': 0.7, 'dmax': 3, 'k_cx': 32} 0.9 847 s
+SUPERFLY2 92 {'r_cx': 0.7, 'dmax': 3, 'k_cx': 32} 0.8 264 s
+SUPERFLY2 90 {'r_cx': 0.85, 'dmax': 3, 'k_cx': 32} 0.383 305 s
+SUPERFLY2 90 {'r_cx': 0.5, 'dmax': 3, 'k_cx': 32} 0.583 1170 s
+SUPERFLY2 91 {'r_cx': 0.5, 'dmax': 3, 'k_cx': 32} 0.417 1202 s
+SUPERFLY2 91 {'r_cx': 0.7, 'dmax': 3, 'k_cx': 32} 0.567 1223 s
+SUPERFLY2 91 {'r_cx': 0.85, 'dmax': 3, 'k_cx': 32} 0.383 297 s
+SUPERFLY2 92 {'r_cx': 0.85, 'dmax': 3, 'k_cx': 32} 0.7 265 s
+LOCKED {'r_cx': 0.7000000000000001, 'dmax': 3, 'k_cx': 32, 'tune_means': {'0.5': 0.5999999999999998, '0.7000000000000001': 0.7555555555555554, '0.85': 0.4888888888888887}, 'sha256': '007e9d7c45395a1343a82e53680726a334a22b2a3242e306ee949ad0c76314b7'}

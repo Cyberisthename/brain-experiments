@@ -1,0 +1,84 @@
+{
+  "fits": {
+    "0": {
+      "V0": 0.9457662454217737,
+      "T2_star_us": 81.74836307419677,
+      "omega_rad_per_us": 0.007934380289644325,
+      "phi": 0.01947294187950729,
+      "success": true
+    },
+    "1": {
+      "V0": 0.9851442819355842,
+      "T2_star_us": 47.55834133930597,
+      "omega_rad_per_us": -0.04952515536559802,
+      "phi": 0.03822336543893082,
+      "success": true
+    }
+  },
+  "eta_rad_per_us": -0.057459535655242346,
+  "eta_Hz": -9144.969127296827,
+  "eta_note": "\u03b7 := \u03c9(n=1)-\u03c9(n=0) from train Ramsey on q45 with neighbor q46.",
+  "calibration_2q_45_46": {
+    "cz": {
+      "gate": "cz",
+      "qubits": [
+        45,
+        46
+      ],
+      "parameters": {
+        "gate_error": 0.0030864292380922698,
+        "gate_length": 68
+      }
+    },
+    "rzz": {
+      "gate": "rzz",
+      "qubits": [
+        45,
+        46
+      ],
+      "parameters": {
+        "gate_error": 0.003136630208070257,
+        "gate_length": 68
+      }
+    }
+  },
+  "calibration_comparison_note": "Backend cal lists CZ/RZZ gate_error/length for (45,46), not an idle ZZ rate. Measured idle conditional shift \u03b7=-9144.97 Hz. No direct cal idle-ZZ number to match.",
+  "held_scores": {
+    "fitted": {
+      "held_nll_sum": 4448.671422257903,
+      "held_nll_ci95": [
+        4369.069586704947,
+        4526.527832896844
+      ],
+      "held_tvd_mean": 0.010273519569952518,
+      "n_obs": 8
+    },
+    "shared_omega0_eta": {
+      "held_nll_sum": 4461.238338199435,
+      "held_nll_ci95": [
+        4374.049571188079,
+        4543.988693404106
+      ],
+      "held_tvd_mean": 0.018676090505321985,
+      "n_obs": 8
+    },
+    "no_conditional": {
+      "held_nll_sum": 4851.089289901629,
+      "held_nll_ci95": [
+        4769.104743269011,
+        4933.972044097816
+      ],
+      "held_tvd_mean": 0.09768434686892609,
+      "n_obs": 8
+    },
+    "ideal_no_zz": {
+      "held_nll_sum": 5824.1028610793355,
+      "held_nll_ci95": [
+        5675.088737776141,
+        5979.602522125609
+      ],
+      "held_tvd_mean": 0.161192733510775,
+      "n_obs": 8
+    }
+  }
+}

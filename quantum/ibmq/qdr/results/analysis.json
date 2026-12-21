@@ -1,0 +1,3360 @@
+{
+  "summary": {
+    "has_A": true,
+    "has_B": true,
+    "has_C": true
+  },
+  "ramsey": {
+    "fit": {
+      "V0": 0.9881416208735826,
+      "T2_star_us": 75.64148989317049,
+      "omega_rad_per_us": 2.271440625654078e-07,
+      "phi": -0.34024419827919977,
+      "amp_T2_star_us": 80.35657695681502,
+      "cov_diag": [
+        31622.776601683792,
+        31622.776601683792,
+        75.98130729283375,
+        31622.776601683792
+      ]
+    },
+    "echo_fit": {
+      "V0": 0.9575184660103604,
+      "T2_us": 84.2931889826985
+    },
+    "cal_T1_us": 148.1423772755253,
+    "cal_T2_us": 135.8700968269113,
+    "held_tvd_fit": {
+      "mean": 0.011079466215310446,
+      "lo": 0.006073761597485822,
+      "hi": 0.015315971905056791
+    },
+    "held_tvd_ideal": {
+      "mean": 0.23339841287500088,
+      "lo": 0.12841795950000007,
+      "hi": 0.3383788662500017
+    },
+    "held_tvd_cal_T2": {
+      "mean": 0.0720193149016346,
+      "lo": 0.04122989272971572,
+      "hi": 0.10280873707355348
+    },
+    "held_nll_sum_fit": 2068.601817432487,
+    "series_train": {
+      "t_us": [
+        0.0,
+        2.0,
+        5.0,
+        10.0,
+        20.0,
+        40.0,
+        80.0
+      ],
+      "p0x": [
+        0.9697265625,
+        0.9501953125,
+        0.9443359375,
+        0.8994140625,
+        0.853515625,
+        0.77734375,
+        0.6630859375
+      ],
+      "p0y": [
+        0.529296875,
+        0.478515625,
+        0.470703125,
+        0.5009765625,
+        0.482421875,
+        0.4462890625,
+        0.4306640625
+      ]
+    },
+    "series_held": {
+      "t_us": [
+        7.0,
+        30.0,
+        60.0,
+        100.0
+      ],
+      "p0x": [
+        0.9140625,
+        0.8291015625,
+        0.7138671875,
+        0.609375
+      ],
+      "p0y": [
+        0.486328125,
+        0.427734375,
+        0.400390625,
+        0.43359375
+      ]
+    },
+    "layers": [
+      {
+        "layer": "coherent",
+        "k": 2,
+        "held_tvd": {
+          "mean": 0.20473688108696925,
+          "lo": 0.09975526141487812,
+          "hi": 0.3097185007590604
+        },
+        "held_nll_sum": 3487.23601954558,
+        "bic_proxy": 6991.107571424598
+      },
+      {
+        "layer": "coherent+dissipation",
+        "k": 4,
+        "held_tvd": {
+          "mean": 0.011079466215310446,
+          "lo": 0.006073761597485822,
+          "hi": 0.015315971905056791
+        },
+        "held_nll_sum": 2068.601817432487,
+        "bic_proxy": 4170.474699531852,
+        "accepted": true,
+        "delta_tvd_vs_prev_mean": 0.1936574148716588
+      },
+      {
+        "layer": "coherent+dissipation+interaction",
+        "k": 5,
+        "eta_rad_per_us": -0.05329797173255298,
+        "accepted": true,
+        "rule": "accept if |eta|>0.01 rad/us (prereg proxy; full held BIC deferred)"
+      },
+      {
+        "layer": "+memory",
+        "k": 7,
+        "accepted": false,
+        "semigroup_fro": {
+          "mean": 0.20031820983078483,
+          "lo": 0.16155913048901735,
+          "hi": 0.23907728917255228
+        },
+        "note": "Memory layer only if semigroup residual demands it; failure of semigroup != automatic non-Markovianity"
+      }
+    ]
+  },
+  "process": {
+    "generator": {
+      "A": [
+        [
+          -0.025872532045349027,
+          -0.007208008477559201,
+          -0.00017066774559318403
+        ],
+        [
+          0.005019168343670271,
+          -0.021393275901430395,
+          0.0028358987728592596
+        ],
+        [
+          0.005194396992128804,
+          0.0016563807266058053,
+          -0.01876488963089422
+        ]
+      ],
+      "b": [
+        0.001953124999999982,
+        7.32421875e-05,
+        0.01406250000000003
+      ],
+      "n": 5
+    },
+    "maps": {
+      "train:t0.0": {
+        "M": [
+          [
+            0.9023437500000002,
+            -0.007812499999999986,
+            -0.03906250000000001
+          ],
+          [
+            0.0048828125000001926,
+            0.9833984375000002,
+            0.022460937500000007
+          ],
+          [
+            -0.0488281250000004,
+            -0.10546875000000087,
+            0.9550781250000001
+          ]
+        ],
+        "c": [
+          0.05273437499999993,
+          -0.0205078125,
+          0.017578125000000375
+        ],
+        "R_out": [
+          [
+            0.013671875,
+            0.091796875,
+            0.955078125,
+            0.044921875
+          ],
+          [
+            0.001953125,
+            -0.04296875,
+            -0.015625,
+            0.962890625
+          ],
+          [
+            0.97265625,
+            -0.9375,
+            -0.03125,
+            -0.087890625
+          ]
+        ]
+      },
+      "train:t2.0": {
+        "M": [
+          [
+            0.9003906250000002,
+            0.0019531249999999948,
+            0.009765625000000002
+          ],
+          [
+            -0.00488281250000005,
+            0.8916015625000001,
+            0.020507812500000028
+          ],
+          [
+            0.019531249999999688,
+            0.02343749999999931,
+            0.9121093750000001
+          ]
+        ],
+        "c": [
+          0.003906249999999967,
+          0.02636718750000011,
+          0.0371093750000003
+        ],
+        "R_out": [
+          [
+            0.013671875,
+            -0.005859375,
+            0.904296875,
+            0.005859375
+          ],
+          [
+            0.046875,
+            0.005859375,
+            0.021484375,
+            0.91796875
+          ],
+          [
+            0.94921875,
+            -0.875,
+            0.056640625,
+            0.060546875
+          ]
+        ]
+      },
+      "train:t5.0": {
+        "M": [
+          [
+            0.8437500000000002,
+            0.001953125000000021,
+            -0.03125
+          ],
+          [
+            -0.04882812500000003,
+            0.8671875000000001,
+            -0.0039062499999999714
+          ],
+          [
+            0.025390624999999695,
+            0.06640624999999929,
+            0.8652343750000002
+          ]
+        ],
+        "c": [
+          0.00976562499999991,
+          -0.025390625,
+          0.09179687500000032
+        ],
+        "R_out": [
+          [
+            -0.021484375,
+            0.041015625,
+            0.853515625,
+            0.01171875
+          ],
+          [
+            -0.029296875,
+            -0.021484375,
+            -0.07421875,
+            0.841796875
+          ],
+          [
+            0.95703125,
+            -0.7734375,
+            0.1171875,
+            0.158203125
+          ]
+        ]
+      },
+      "train:t10.0": {
+        "M": [
+          [
+            0.7675781250000002,
+            -0.146484375,
+            -0.05664062500000001
+          ],
+          [
+            0.04003906249999999,
+            0.8037109375000003,
+            0.03222656249999994
+          ],
+          [
+            0.023437499999999688,
+            -6.938893903907228e-16,
+            0.828125
+          ]
+        ],
+        "c": [
+          0.058593749999999944,
+          0.0048828125,
+          0.1406250000000003
+        ],
+        "R_out": [
+          [
+            0.001953125,
+            0.115234375,
+            0.826171875,
+            -0.087890625
+          ],
+          [
+            0.037109375,
+            -0.02734375,
+            0.044921875,
+            0.80859375
+          ],
+          [
+            0.96875,
+            -0.6875,
+            0.1640625,
+            0.140625
+          ]
+        ]
+      },
+      "train:t20.0": {
+        "M": [
+          [
+            0.6875000000000001,
+            -0.11523437500000007,
+            -0.0058593750000000035
+          ],
+          [
+            0.1826171875000001,
+            0.7158203125000001,
+            0.04199218750000007
+          ],
+          [
+            0.07910156249999968,
+            0.01855468749999939,
+            0.7724609375
+          ]
+        ],
+        "c": [
+          0.023437500000000028,
+          -0.0146484375,
+          0.19824218750000028
+        ],
+        "R_out": [
+          [
+            0.017578125,
+            0.029296875,
+            0.7109375,
+            -0.091796875
+          ],
+          [
+            0.02734375,
+            -0.056640625,
+            0.16796875,
+            0.701171875
+          ],
+          [
+            0.970703125,
+            -0.57421875,
+            0.27734375,
+            0.216796875
+          ]
+        ]
+      },
+      "train:t40.0": {
+        "M": [
+          [
+            0.5195312500000001,
+            -0.15234375000000006,
+            6.071532165918831e-18
+          ],
+          [
+            0.17871093750000006,
+            0.5029296875000001,
+            0.03222656250000001
+          ],
+          [
+            0.023437499999999688,
+            -5.551115123125783e-16,
+            0.6230468750000001
+          ]
+        ],
+        "c": [
+          0.01953125,
+          0.0029296875,
+          0.33593750000000033
+        ],
+        "R_out": [
+          [
+            0.01953125,
+            0.01953125,
+            0.5390625,
+            -0.1328125
+          ],
+          [
+            0.03515625,
+            -0.029296875,
+            0.181640625,
+            0.505859375
+          ],
+          [
+            0.958984375,
+            -0.287109375,
+            0.359375,
+            0.3359375
+          ]
+        ]
+      },
+      "held:t7.0": {
+        "M": [
+          [
+            0.82421875,
+            -0.04296874999999999,
+            -0.011718750000000003
+          ],
+          [
+            4.711312173799091e-17,
+            0.7988281250000001,
+            0.02539062499999994
+          ],
+          [
+            -0.008789062500000364,
+            0.03417968749999929,
+            0.8427734374999999
+          ]
+        ],
+        "c": [
+          0.023437499999999972,
+          0.017578125,
+          0.11425781250000037
+        ],
+        "R_out": [
+          [
+            0.01171875,
+            0.03515625,
+            0.84765625,
+            -0.01953125
+          ],
+          [
+            0.04296875,
+            -0.0078125,
+            0.017578125,
+            0.81640625
+          ],
+          [
+            0.95703125,
+            -0.728515625,
+            0.10546875,
+            0.1484375
+          ]
+        ]
+      },
+      "held:t30.0": {
+        "M": [
+          [
+            0.6113281250000001,
+            -0.13476562500000003,
+            -0.023437500000000003
+          ],
+          [
+            0.12500000000000006,
+            0.6464843750000001,
+            0.01171874999999997
+          ],
+          [
+            0.003906249999999722,
+            -0.007812500000000389,
+            0.6699218750000001
+          ]
+        ],
+        "c": [
+          -0.00390625,
+          0.0,
+          0.2890625000000003
+        ],
+        "R_out": [
+          [
+            -0.02734375,
+            0.01953125,
+            0.607421875,
+            -0.138671875
+          ],
+          [
+            0.01171875,
+            -0.01171875,
+            0.125,
+            0.646484375
+          ],
+          [
+            0.958984375,
+            -0.380859375,
+            0.29296875,
+            0.28125
+          ]
+        ]
+      },
+      "held:t60.0": {
+        "M": [
+          [
+            0.28320312500000006,
+            -0.20312500000000006,
+            -1.0408340855860843e-17
+          ],
+          [
+            0.14062500000000008,
+            0.27148437500000006,
+            -0.042968750000000014
+          ],
+          [
+            0.053710937499999736,
+            0.022460937499999778,
+            0.39160156250000017
+          ]
+        ],
+        "c": [
+          0.03125,
+          0.041015625,
+          0.5654296875000001
+        ],
+        "R_out": [
+          [
+            0.03125,
+            0.03125,
+            0.314453125,
+            -0.171875
+          ],
+          [
+            -0.001953125,
+            0.083984375,
+            0.181640625,
+            0.3125
+          ],
+          [
+            0.95703125,
+            0.173828125,
+            0.619140625,
+            0.587890625
+          ]
+        ]
+      }
+    },
+    "held_tvd_expm": {
+      "mean": 0.025227807926928345,
+      "lo": 0.018659537993792268,
+      "hi": 0.03148628943238391
+    },
+    "held_tvd_ideal": {
+      "mean": 0.10628255208333333,
+      "lo": 0.06567247178819445,
+      "hi": 0.15009290907118056
+    },
+    "semigroup": [
+      {
+        "t": 2.0,
+        "s": 5.0,
+        "t_plus_s": 7.0,
+        "fro_err": 0.12931487866769098
+      },
+      {
+        "t": 10.0,
+        "s": 20.0,
+        "t_plus_s": 30.0,
+        "fro_err": 0.18868596185065634
+      },
+      {
+        "t": 20.0,
+        "s": 40.0,
+        "t_plus_s": 60.0,
+        "fro_err": 0.18023996662952424
+      },
+      {
+        "t": 5.0,
+        "s": 5.0,
+        "t_plus_s": 10.0,
+        "fro_err": 0.2538947868797078
+      },
+      {
+        "t": 10.0,
+        "s": 10.0,
+        "t_plus_s": 20.0,
+        "fro_err": 0.24945545512634482
+      }
+    ],
+    "semigroup_fro_mean": {
+      "mean": 0.20031820983078483,
+      "lo": 0.16155913048901735,
+      "hi": 0.23907728917255228
+    },
+    "note_semigroup": "Failure of M(t+s)=M(t)M(s) is NOT automatic proof of non-Markovianity (SPAM, gauge, shots, time-dependent Markovian noise).",
+    "qpt_gst_lite_PTM": {
+      "0.0": {
+        "PTM": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.05273437499999993,
+            0.9023437500000002,
+            -0.007812499999999986,
+            -0.03906250000000001
+          ],
+          [
+            -0.0205078125,
+            0.0048828125000001926,
+            0.9833984375000002,
+            0.022460937500000007
+          ],
+          [
+            0.017578125000000375,
+            -0.0488281250000004,
+            -0.10546875000000087,
+            0.9550781250000001
+          ]
+        ],
+        "trace_preserving_row0": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "10.0": {
+        "PTM": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.058593749999999944,
+            0.7675781250000002,
+            -0.146484375,
+            -0.05664062500000001
+          ],
+          [
+            0.0048828125,
+            0.04003906249999999,
+            0.8037109375000003,
+            0.03222656249999994
+          ],
+          [
+            0.1406250000000003,
+            0.023437499999999688,
+            -6.938893903907228e-16,
+            0.828125
+          ]
+        ],
+        "trace_preserving_row0": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "zz": {
+    "fits": {
+      "0": {
+        "V0": 1.0793004786427742,
+        "T2_star_us": 73.99723328645366,
+        "omega_rad_per_us": -1.1595144544792413e-08,
+        "phi": 0.4959145132501898,
+        "amp_T2_star_us": 81.87823260672005,
+        "cov_diag": [
+          31622.776601683792,
+          31622.776601683792,
+          1957.919283084962,
+          31622.776601683792
+        ]
+      },
+      "1": {
+        "V0": 0.9810056095034968,
+        "T2_star_us": 42.69254336423477,
+        "omega_rad_per_us": -0.05329798332769753,
+        "phi": 0.1862517249419191,
+        "amp_T2_star_us": 47.55829297184293,
+        "cov_diag": [
+          0.0063815702592710764,
+          2.444925511442527,
+          0.0014183403400838308,
+          0.04057484511429932
+        ]
+      }
+    },
+    "eta_rad_per_us": -0.05329797173255298
+  },
+  "models_held_tvd": {
+    "1_ideal": {
+      "mean": 0.23339841287500088,
+      "lo": 0.12841795950000007,
+      "hi": 0.3383788662500017
+    },
+    "2_cal_T2": {
+      "mean": 0.0720193149016346,
+      "lo": 0.04122989272971572,
+      "hi": 0.10280873707355348
+    },
+    "3_learned_ramsey_lindblad": {
+      "mean": 0.011079466215310446,
+      "lo": 0.006073761597485822,
+      "hi": 0.015315971905056791
+    },
+    "3_bloch_expm": {
+      "mean": 0.025227807926928345,
+      "lo": 0.018659537993792268,
+      "hi": 0.03148628943238391
+    },
+    "process_ideal": {
+      "mean": 0.10628255208333333,
+      "lo": 0.06567247178819445,
+      "hi": 0.15009290907118056
+    },
+    "2_aer_noise": {
+      "mean": 0.07525634765625,
+      "lo": 0.04296875,
+      "hi": 0.1075439453125,
+      "preds": [
+        0.948486328125,
+        0.880615234375,
+        0.8154296875,
+        0.722900390625
+      ]
+    }
+  },
+  "storage": {
+    "statevector_1q_bytes": 32,
+    "density_matrix_1q_bytes": 64,
+    "noise_model_json_bytes_marrakesh_prior": 20031059,
+    "PTM_1q_bytes": 128,
+    "chi_1q_bytes": 256,
+    "layered_params_bytes": 40,
+    "layered_param_count": 5,
+    "noise_model_json_bytes_fez": 8505534,
+    "comparison_note": "1q statevector=32B, density=64B, PTM=128B, chi~256B; Aer NoiseModel JSON ~8505534B; layered accepted params=5 (~40B)."
+  },
+  "usage": {
+    "usage_start": {
+      "usage_consumed_seconds": 53,
+      "usage_remaining_seconds": 547,
+      "usage_limit_seconds": 600,
+      "queried_at_utc": "2026-11-03T15:44:08.059910+00:00",
+      "queried_at_et": "2026-11-03T10:44:08.059964-05:00"
+    },
+    "usage_final": {
+      "usage_consumed_seconds": 126,
+      "usage_remaining_seconds": 474,
+      "usage_limit_seconds": 600,
+      "queried_at_utc": "2026-11-03T16:16:07.702871+00:00",
+      "queried_at_et": "2026-11-03T11:16:07.702902-05:00"
+    },
+    "project_spent_seconds": 73,
+    "backend": "ibm_fez",
+    "dry_run": false,
+    "shots": 1024,
+    "jobs": [
+      {
+        "dry_run": true,
+        "job_name": "A_ramsey",
+        "n_circuits": 40,
+        "shots": 1024,
+        "heuristic_seconds": 8.8,
+        "meta": [
+          {
+            "exp": "A",
+            "kind": "ramsey",
+            "split": "train",
+            "t_us": 0.0,
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "ramsey_X_t0_train",
+            "transpiled_depth": 7,
+            "transpiled_size": 162
+          },
+          {
+            "exp": "A",
+            "kind": "ramsey",
+            "split": "train",
+            "t_us": 0.0,
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "ramsey_Y_t0_train",
+            "transpiled_depth": 8,
+            "transpiled_size": 163
+          },
+          {
+            "exp": "A",
+            "kind": "echo",
+            "split": "train",
+            "t_us": 0.0,
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "echo_X_t0_train",
+            "transpiled_depth": 8,
+            "transpiled_size": 163
+          },
+          {
+            "exp": "A",
+            "kind": "echo",
+            "split": "train",
+            "t_us": 0.0,
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "echo_Y_t0_train",
+            "transpiled_depth": 9,
+            "transpiled_size": 164
+          },
+          {
+            "exp": "A",
+            "kind": "ramsey",
+            "split": "train",
+            "t_us": 2.0,
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "ramsey_X_t2_train",
+            "transpiled_depth": 8,
+            "transpiled_size": 163
+          },
+          {
+            "exp": "A",
+            "kind": "ramsey",
+            "split": "train",
+            "t_us": 2.0,
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "ramsey_Y_t2_train",
+            "transpiled_depth": 9,
+            "transpiled_size": 164
+          },
+          {
+            "exp": "A",
+            "kind": "echo",
+            "split": "train",
+            "t_us": 2.0,
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "echo_X_t2_train",
+            "transpiled_depth": 10,
+            "transpiled_size": 165
+          },
+          {
+            "exp": "A",
+            "kind": "echo",
+            "split": "train",
+            "t_us": 2.0,
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "echo_Y_t2_train",
+            "transpiled_depth": 11,
+            "transpiled_size": 166
+          },
+          {
+            "exp": "A",
+            "kind": "ramsey",
+            "split": "train",
+            "t_us": 5.0,
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "ramsey_X_t5_train",
+            "transpiled_depth": 8,
+            "transpiled_size": 163
+          },
+          {
+            "exp": "A",
+            "kind": "ramsey",
+            "split": "train",
+            "t_us": 5.0,
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "ramsey_Y_t5_train",
+            "transpiled_depth": 9,
+            "transpiled_size": 164
+          },
+          {
+            "exp": "A",
+            "kind": "echo",
+            "split": "train",
+            "t_us": 5.0,
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "echo_X_t5_train",
+            "transpiled_depth": 10,
+            "transpiled_size": 165
+          },
+          {
+            "exp": "A",
+            "kind": "echo",
+            "split": "train",
+            "t_us": 5.0,
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "echo_Y_t5_train",
+            "transpiled_depth": 11,
+            "transpiled_size": 166
+          },
+          {
+            "exp": "A",
+            "kind": "ramsey",
+            "split": "train",
+            "t_us": 10.0,
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "ramsey_X_t10_train",
+            "transpiled_depth": 8,
+            "transpiled_size": 163
+          },
+          {
+            "exp": "A",
+            "kind": "ramsey",
+            "split": "train",
+            "t_us": 10.0,
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "ramsey_Y_t10_train",
+            "transpiled_depth": 9,
+            "transpiled_size": 164
+          },
+          {
+            "exp": "A",
+            "kind": "echo",
+            "split": "train",
+            "t_us": 10.0,
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "echo_X_t10_train",
+            "transpiled_depth": 10,
+            "transpiled_size": 165
+          },
+          {
+            "exp": "A",
+            "kind": "echo",
+            "split": "train",
+            "t_us": 10.0,
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "echo_Y_t10_train",
+            "transpiled_depth": 11,
+            "transpiled_size": 166
+          },
+          {
+            "exp": "A",
+            "kind": "ramsey",
+            "split": "train",
+            "t_us": 20.0,
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "ramsey_X_t20_train",
+            "transpiled_depth": 8,
+            "transpiled_size": 163
+          },
+          {
+            "exp": "A",
+            "kind": "ramsey",
+            "split": "train",
+            "t_us": 20.0,
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "ramsey_Y_t20_train",
+            "transpiled_depth": 9,
+            "transpiled_size": 164
+          },
+          {
+            "exp": "A",
+            "kind": "echo",
+            "split": "train",
+            "t_us": 20.0,
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "echo_X_t20_train",
+            "transpiled_depth": 10,
+            "transpiled_size": 165
+          },
+          {
+            "exp": "A",
+            "kind": "echo",
+            "split": "train",
+            "t_us": 20.0,
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "echo_Y_t20_train",
+            "transpiled_depth": 11,
+            "transpiled_size": 166
+          },
+          {
+            "exp": "A",
+            "kind": "ramsey",
+            "split": "train",
+            "t_us": 40.0,
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "ramsey_X_t40_train",
+            "transpiled_depth": 8,
+            "transpiled_size": 163
+          },
+          {
+            "exp": "A",
+            "kind": "ramsey",
+            "split": "train",
+            "t_us": 40.0,
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "ramsey_Y_t40_train",
+            "transpiled_depth": 9,
+            "transpiled_size": 164
+          },
+          {
+            "exp": "A",
+            "kind": "echo",
+            "split": "train",
+            "t_us": 40.0,
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "echo_X_t40_train",
+            "transpiled_depth": 10,
+            "transpiled_size": 165
+          },
+          {
+            "exp": "A",
+            "kind": "echo",
+            "split": "train",
+            "t_us": 40.0,
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "echo_Y_t40_train",
+            "transpiled_depth": 11,
+            "transpiled_size": 166
+          },
+          {
+            "exp": "A",
+            "kind": "ramsey",
+            "split": "train",
+            "t_us": 80.0,
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "ramsey_X_t80_train",
+            "transpiled_depth": 8,
+            "transpiled_size": 163
+          },
+          {
+            "exp": "A",
+            "kind": "ramsey",
+            "split": "train",
+            "t_us": 80.0,
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "ramsey_Y_t80_train",
+            "transpiled_depth": 9,
+            "transpiled_size": 164
+          },
+          {
+            "exp": "A",
+            "kind": "echo",
+            "split": "train",
+            "t_us": 80.0,
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "echo_X_t80_train",
+            "transpiled_depth": 10,
+            "transpiled_size": 165
+          },
+          {
+            "exp": "A",
+            "kind": "echo",
+            "split": "train",
+            "t_us": 80.0,
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "echo_Y_t80_train",
+            "transpiled_depth": 11,
+            "transpiled_size": 166
+          },
+          {
+            "exp": "A",
+            "kind": "ramsey",
+            "split": "held",
+            "t_us": 7.0,
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "ramsey_X_t7_held",
+            "transpiled_depth": 8,
+            "transpiled_size": 163
+          },
+          {
+            "exp": "A",
+            "kind": "ramsey",
+            "split": "held",
+            "t_us": 7.0,
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "ramsey_Y_t7_held",
+            "transpiled_depth": 9,
+            "transpiled_size": 164
+          },
+          {
+            "exp": "A",
+            "kind": "echo",
+            "split": "held",
+            "t_us": 7.0,
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "echo_X_t7_held",
+            "transpiled_depth": 10,
+            "transpiled_size": 165
+          },
+          {
+            "exp": "A",
+            "kind": "ramsey",
+            "split": "held",
+            "t_us": 30.0,
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "ramsey_X_t30_held",
+            "transpiled_depth": 8,
+            "transpiled_size": 163
+          },
+          {
+            "exp": "A",
+            "kind": "ramsey",
+            "split": "held",
+            "t_us": 30.0,
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "ramsey_Y_t30_held",
+            "transpiled_depth": 9,
+            "transpiled_size": 164
+          },
+          {
+            "exp": "A",
+            "kind": "echo",
+            "split": "held",
+            "t_us": 30.0,
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "echo_X_t30_held",
+            "transpiled_depth": 10,
+            "transpiled_size": 165
+          },
+          {
+            "exp": "A",
+            "kind": "ramsey",
+            "split": "held",
+            "t_us": 60.0,
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "ramsey_X_t60_held",
+            "transpiled_depth": 8,
+            "transpiled_size": 163
+          },
+          {
+            "exp": "A",
+            "kind": "ramsey",
+            "split": "held",
+            "t_us": 60.0,
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "ramsey_Y_t60_held",
+            "transpiled_depth": 9,
+            "transpiled_size": 164
+          },
+          {
+            "exp": "A",
+            "kind": "echo",
+            "split": "held",
+            "t_us": 60.0,
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "echo_X_t60_held",
+            "transpiled_depth": 10,
+            "transpiled_size": 165
+          },
+          {
+            "exp": "A",
+            "kind": "ramsey",
+            "split": "held",
+            "t_us": 100.0,
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "ramsey_X_t100_held",
+            "transpiled_depth": 8,
+            "transpiled_size": 163
+          },
+          {
+            "exp": "A",
+            "kind": "ramsey",
+            "split": "held",
+            "t_us": 100.0,
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "ramsey_Y_t100_held",
+            "transpiled_depth": 9,
+            "transpiled_size": 164
+          },
+          {
+            "exp": "A",
+            "kind": "echo",
+            "split": "held",
+            "t_us": 100.0,
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "echo_X_t100_held",
+            "transpiled_depth": 10,
+            "transpiled_size": 165
+          }
+        ]
+      },
+      {
+        "completed": "A_ramsey",
+        "job_id": "dbl02it6p51s73cngg0g",
+        "spent": 28
+      },
+      {
+        "dry_run": true,
+        "job_name": "B_process",
+        "n_circuits": 114,
+        "shots": 1024,
+        "heuristic_seconds": 25.080000000000002,
+        "meta": [
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 0.0,
+            "prep": "0",
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "proc_0_X_t0_train",
+            "transpiled_depth": 4,
+            "transpiled_size": 159
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 0.0,
+            "prep": "0",
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "proc_0_Y_t0_train",
+            "transpiled_depth": 5,
+            "transpiled_size": 160
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 0.0,
+            "prep": "0",
+            "basis": "Z",
+            "phys": [
+              45
+            ],
+            "id": "proc_0_Z_t0_train",
+            "transpiled_depth": 1,
+            "transpiled_size": 156
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 0.0,
+            "prep": "1",
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "proc_1_X_t0_train",
+            "transpiled_depth": 5,
+            "transpiled_size": 160
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 0.0,
+            "prep": "1",
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "proc_1_Y_t0_train",
+            "transpiled_depth": 6,
+            "transpiled_size": 161
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 0.0,
+            "prep": "1",
+            "basis": "Z",
+            "phys": [
+              45
+            ],
+            "id": "proc_1_Z_t0_train",
+            "transpiled_depth": 2,
+            "transpiled_size": 157
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 0.0,
+            "prep": "+",
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "proc_+_X_t0_train",
+            "transpiled_depth": 7,
+            "transpiled_size": 162
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 0.0,
+            "prep": "+",
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "proc_+_Y_t0_train",
+            "transpiled_depth": 8,
+            "transpiled_size": 163
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 0.0,
+            "prep": "+",
+            "basis": "Z",
+            "phys": [
+              45
+            ],
+            "id": "proc_+_Z_t0_train",
+            "transpiled_depth": 4,
+            "transpiled_size": 159
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 0.0,
+            "prep": "i",
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "proc_i_X_t0_train",
+            "transpiled_depth": 8,
+            "transpiled_size": 163
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 0.0,
+            "prep": "i",
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "proc_i_Y_t0_train",
+            "transpiled_depth": 9,
+            "transpiled_size": 164
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 0.0,
+            "prep": "i",
+            "basis": "Z",
+            "phys": [
+              45
+            ],
+            "id": "proc_i_Z_t0_train",
+            "transpiled_depth": 5,
+            "transpiled_size": 160
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 2.0,
+            "prep": "0",
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "proc_0_X_t2_train",
+            "transpiled_depth": 5,
+            "transpiled_size": 160
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 2.0,
+            "prep": "0",
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "proc_0_Y_t2_train",
+            "transpiled_depth": 6,
+            "transpiled_size": 161
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 2.0,
+            "prep": "0",
+            "basis": "Z",
+            "phys": [
+              45
+            ],
+            "id": "proc_0_Z_t2_train",
+            "transpiled_depth": 2,
+            "transpiled_size": 157
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 2.0,
+            "prep": "1",
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "proc_1_X_t2_train",
+            "transpiled_depth": 6,
+            "transpiled_size": 161
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 2.0,
+            "prep": "1",
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "proc_1_Y_t2_train",
+            "transpiled_depth": 7,
+            "transpiled_size": 162
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 2.0,
+            "prep": "1",
+            "basis": "Z",
+            "phys": [
+              45
+            ],
+            "id": "proc_1_Z_t2_train",
+            "transpiled_depth": 3,
+            "transpiled_size": 158
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 2.0,
+            "prep": "+",
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "proc_+_X_t2_train",
+            "transpiled_depth": 8,
+            "transpiled_size": 163
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 2.0,
+            "prep": "+",
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "proc_+_Y_t2_train",
+            "transpiled_depth": 9,
+            "transpiled_size": 164
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 2.0,
+            "prep": "+",
+            "basis": "Z",
+            "phys": [
+              45
+            ],
+            "id": "proc_+_Z_t2_train",
+            "transpiled_depth": 5,
+            "transpiled_size": 160
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 2.0,
+            "prep": "i",
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "proc_i_X_t2_train",
+            "transpiled_depth": 9,
+            "transpiled_size": 164
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 2.0,
+            "prep": "i",
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "proc_i_Y_t2_train",
+            "transpiled_depth": 10,
+            "transpiled_size": 165
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 2.0,
+            "prep": "i",
+            "basis": "Z",
+            "phys": [
+              45
+            ],
+            "id": "proc_i_Z_t2_train",
+            "transpiled_depth": 6,
+            "transpiled_size": 161
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 5.0,
+            "prep": "0",
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "proc_0_X_t5_train",
+            "transpiled_depth": 5,
+            "transpiled_size": 160
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 5.0,
+            "prep": "0",
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "proc_0_Y_t5_train",
+            "transpiled_depth": 6,
+            "transpiled_size": 161
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 5.0,
+            "prep": "0",
+            "basis": "Z",
+            "phys": [
+              45
+            ],
+            "id": "proc_0_Z_t5_train",
+            "transpiled_depth": 2,
+            "transpiled_size": 157
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 5.0,
+            "prep": "1",
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "proc_1_X_t5_train",
+            "transpiled_depth": 6,
+            "transpiled_size": 161
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 5.0,
+            "prep": "1",
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "proc_1_Y_t5_train",
+            "transpiled_depth": 7,
+            "transpiled_size": 162
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 5.0,
+            "prep": "1",
+            "basis": "Z",
+            "phys": [
+              45
+            ],
+            "id": "proc_1_Z_t5_train",
+            "transpiled_depth": 3,
+            "transpiled_size": 158
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 5.0,
+            "prep": "+",
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "proc_+_X_t5_train",
+            "transpiled_depth": 8,
+            "transpiled_size": 163
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 5.0,
+            "prep": "+",
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "proc_+_Y_t5_train",
+            "transpiled_depth": 9,
+            "transpiled_size": 164
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 5.0,
+            "prep": "+",
+            "basis": "Z",
+            "phys": [
+              45
+            ],
+            "id": "proc_+_Z_t5_train",
+            "transpiled_depth": 5,
+            "transpiled_size": 160
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 5.0,
+            "prep": "i",
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "proc_i_X_t5_train",
+            "transpiled_depth": 9,
+            "transpiled_size": 164
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 5.0,
+            "prep": "i",
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "proc_i_Y_t5_train",
+            "transpiled_depth": 10,
+            "transpiled_size": 165
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 5.0,
+            "prep": "i",
+            "basis": "Z",
+            "phys": [
+              45
+            ],
+            "id": "proc_i_Z_t5_train",
+            "transpiled_depth": 6,
+            "transpiled_size": 161
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 10.0,
+            "prep": "0",
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "proc_0_X_t10_train",
+            "transpiled_depth": 5,
+            "transpiled_size": 160
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 10.0,
+            "prep": "0",
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "proc_0_Y_t10_train",
+            "transpiled_depth": 6,
+            "transpiled_size": 161
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 10.0,
+            "prep": "0",
+            "basis": "Z",
+            "phys": [
+              45
+            ],
+            "id": "proc_0_Z_t10_train",
+            "transpiled_depth": 2,
+            "transpiled_size": 157
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 10.0,
+            "prep": "1",
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "proc_1_X_t10_train",
+            "transpiled_depth": 6,
+            "transpiled_size": 161
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 10.0,
+            "prep": "1",
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "proc_1_Y_t10_train",
+            "transpiled_depth": 7,
+            "transpiled_size": 162
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 10.0,
+            "prep": "1",
+            "basis": "Z",
+            "phys": [
+              45
+            ],
+            "id": "proc_1_Z_t10_train",
+            "transpiled_depth": 3,
+            "transpiled_size": 158
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 10.0,
+            "prep": "+",
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "proc_+_X_t10_train",
+            "transpiled_depth": 8,
+            "transpiled_size": 163
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 10.0,
+            "prep": "+",
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "proc_+_Y_t10_train",
+            "transpiled_depth": 9,
+            "transpiled_size": 164
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 10.0,
+            "prep": "+",
+            "basis": "Z",
+            "phys": [
+              45
+            ],
+            "id": "proc_+_Z_t10_train",
+            "transpiled_depth": 5,
+            "transpiled_size": 160
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 10.0,
+            "prep": "i",
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "proc_i_X_t10_train",
+            "transpiled_depth": 9,
+            "transpiled_size": 164
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 10.0,
+            "prep": "i",
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "proc_i_Y_t10_train",
+            "transpiled_depth": 10,
+            "transpiled_size": 165
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 10.0,
+            "prep": "i",
+            "basis": "Z",
+            "phys": [
+              45
+            ],
+            "id": "proc_i_Z_t10_train",
+            "transpiled_depth": 6,
+            "transpiled_size": 161
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 20.0,
+            "prep": "0",
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "proc_0_X_t20_train",
+            "transpiled_depth": 5,
+            "transpiled_size": 160
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 20.0,
+            "prep": "0",
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "proc_0_Y_t20_train",
+            "transpiled_depth": 6,
+            "transpiled_size": 161
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 20.0,
+            "prep": "0",
+            "basis": "Z",
+            "phys": [
+              45
+            ],
+            "id": "proc_0_Z_t20_train",
+            "transpiled_depth": 2,
+            "transpiled_size": 157
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 20.0,
+            "prep": "1",
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "proc_1_X_t20_train",
+            "transpiled_depth": 6,
+            "transpiled_size": 161
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 20.0,
+            "prep": "1",
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "proc_1_Y_t20_train",
+            "transpiled_depth": 7,
+            "transpiled_size": 162
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 20.0,
+            "prep": "1",
+            "basis": "Z",
+            "phys": [
+              45
+            ],
+            "id": "proc_1_Z_t20_train",
+            "transpiled_depth": 3,
+            "transpiled_size": 158
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 20.0,
+            "prep": "+",
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "proc_+_X_t20_train",
+            "transpiled_depth": 8,
+            "transpiled_size": 163
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 20.0,
+            "prep": "+",
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "proc_+_Y_t20_train",
+            "transpiled_depth": 9,
+            "transpiled_size": 164
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 20.0,
+            "prep": "+",
+            "basis": "Z",
+            "phys": [
+              45
+            ],
+            "id": "proc_+_Z_t20_train",
+            "transpiled_depth": 5,
+            "transpiled_size": 160
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 20.0,
+            "prep": "i",
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "proc_i_X_t20_train",
+            "transpiled_depth": 9,
+            "transpiled_size": 164
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 20.0,
+            "prep": "i",
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "proc_i_Y_t20_train",
+            "transpiled_depth": 10,
+            "transpiled_size": 165
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 20.0,
+            "prep": "i",
+            "basis": "Z",
+            "phys": [
+              45
+            ],
+            "id": "proc_i_Z_t20_train",
+            "transpiled_depth": 6,
+            "transpiled_size": 161
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 40.0,
+            "prep": "0",
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "proc_0_X_t40_train",
+            "transpiled_depth": 5,
+            "transpiled_size": 160
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 40.0,
+            "prep": "0",
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "proc_0_Y_t40_train",
+            "transpiled_depth": 6,
+            "transpiled_size": 161
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 40.0,
+            "prep": "0",
+            "basis": "Z",
+            "phys": [
+              45
+            ],
+            "id": "proc_0_Z_t40_train",
+            "transpiled_depth": 2,
+            "transpiled_size": 157
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 40.0,
+            "prep": "1",
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "proc_1_X_t40_train",
+            "transpiled_depth": 6,
+            "transpiled_size": 161
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 40.0,
+            "prep": "1",
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "proc_1_Y_t40_train",
+            "transpiled_depth": 7,
+            "transpiled_size": 162
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 40.0,
+            "prep": "1",
+            "basis": "Z",
+            "phys": [
+              45
+            ],
+            "id": "proc_1_Z_t40_train",
+            "transpiled_depth": 3,
+            "transpiled_size": 158
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 40.0,
+            "prep": "+",
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "proc_+_X_t40_train",
+            "transpiled_depth": 8,
+            "transpiled_size": 163
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 40.0,
+            "prep": "+",
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "proc_+_Y_t40_train",
+            "transpiled_depth": 9,
+            "transpiled_size": 164
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 40.0,
+            "prep": "+",
+            "basis": "Z",
+            "phys": [
+              45
+            ],
+            "id": "proc_+_Z_t40_train",
+            "transpiled_depth": 5,
+            "transpiled_size": 160
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 40.0,
+            "prep": "i",
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "proc_i_X_t40_train",
+            "transpiled_depth": 9,
+            "transpiled_size": 164
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 40.0,
+            "prep": "i",
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "proc_i_Y_t40_train",
+            "transpiled_depth": 10,
+            "transpiled_size": 165
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "train",
+            "t_us": 40.0,
+            "prep": "i",
+            "basis": "Z",
+            "phys": [
+              45
+            ],
+            "id": "proc_i_Z_t40_train",
+            "transpiled_depth": 6,
+            "transpiled_size": 161
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 7.0,
+            "prep": "0",
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "proc_0_X_t7_held",
+            "transpiled_depth": 5,
+            "transpiled_size": 160
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 7.0,
+            "prep": "0",
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "proc_0_Y_t7_held",
+            "transpiled_depth": 6,
+            "transpiled_size": 161
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 7.0,
+            "prep": "0",
+            "basis": "Z",
+            "phys": [
+              45
+            ],
+            "id": "proc_0_Z_t7_held",
+            "transpiled_depth": 2,
+            "transpiled_size": 157
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 7.0,
+            "prep": "1",
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "proc_1_X_t7_held",
+            "transpiled_depth": 6,
+            "transpiled_size": 161
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 7.0,
+            "prep": "1",
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "proc_1_Y_t7_held",
+            "transpiled_depth": 7,
+            "transpiled_size": 162
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 7.0,
+            "prep": "1",
+            "basis": "Z",
+            "phys": [
+              45
+            ],
+            "id": "proc_1_Z_t7_held",
+            "transpiled_depth": 3,
+            "transpiled_size": 158
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 7.0,
+            "prep": "+",
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "proc_+_X_t7_held",
+            "transpiled_depth": 8,
+            "transpiled_size": 163
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 7.0,
+            "prep": "+",
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "proc_+_Y_t7_held",
+            "transpiled_depth": 9,
+            "transpiled_size": 164
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 7.0,
+            "prep": "+",
+            "basis": "Z",
+            "phys": [
+              45
+            ],
+            "id": "proc_+_Z_t7_held",
+            "transpiled_depth": 5,
+            "transpiled_size": 160
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 7.0,
+            "prep": "i",
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "proc_i_X_t7_held",
+            "transpiled_depth": 9,
+            "transpiled_size": 164
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 7.0,
+            "prep": "i",
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "proc_i_Y_t7_held",
+            "transpiled_depth": 10,
+            "transpiled_size": 165
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 7.0,
+            "prep": "i",
+            "basis": "Z",
+            "phys": [
+              45
+            ],
+            "id": "proc_i_Z_t7_held",
+            "transpiled_depth": 6,
+            "transpiled_size": 161
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 30.0,
+            "prep": "0",
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "proc_0_X_t30_held",
+            "transpiled_depth": 5,
+            "transpiled_size": 160
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 30.0,
+            "prep": "0",
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "proc_0_Y_t30_held",
+            "transpiled_depth": 6,
+            "transpiled_size": 161
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 30.0,
+            "prep": "0",
+            "basis": "Z",
+            "phys": [
+              45
+            ],
+            "id": "proc_0_Z_t30_held",
+            "transpiled_depth": 2,
+            "transpiled_size": 157
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 30.0,
+            "prep": "1",
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "proc_1_X_t30_held",
+            "transpiled_depth": 6,
+            "transpiled_size": 161
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 30.0,
+            "prep": "1",
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "proc_1_Y_t30_held",
+            "transpiled_depth": 7,
+            "transpiled_size": 162
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 30.0,
+            "prep": "1",
+            "basis": "Z",
+            "phys": [
+              45
+            ],
+            "id": "proc_1_Z_t30_held",
+            "transpiled_depth": 3,
+            "transpiled_size": 158
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 30.0,
+            "prep": "+",
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "proc_+_X_t30_held",
+            "transpiled_depth": 8,
+            "transpiled_size": 163
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 30.0,
+            "prep": "+",
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "proc_+_Y_t30_held",
+            "transpiled_depth": 9,
+            "transpiled_size": 164
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 30.0,
+            "prep": "+",
+            "basis": "Z",
+            "phys": [
+              45
+            ],
+            "id": "proc_+_Z_t30_held",
+            "transpiled_depth": 5,
+            "transpiled_size": 160
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 30.0,
+            "prep": "i",
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "proc_i_X_t30_held",
+            "transpiled_depth": 9,
+            "transpiled_size": 164
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 30.0,
+            "prep": "i",
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "proc_i_Y_t30_held",
+            "transpiled_depth": 10,
+            "transpiled_size": 165
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 30.0,
+            "prep": "i",
+            "basis": "Z",
+            "phys": [
+              45
+            ],
+            "id": "proc_i_Z_t30_held",
+            "transpiled_depth": 6,
+            "transpiled_size": 161
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 60.0,
+            "prep": "0",
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "proc_0_X_t60_held",
+            "transpiled_depth": 5,
+            "transpiled_size": 160
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 60.0,
+            "prep": "0",
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "proc_0_Y_t60_held",
+            "transpiled_depth": 6,
+            "transpiled_size": 161
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 60.0,
+            "prep": "0",
+            "basis": "Z",
+            "phys": [
+              45
+            ],
+            "id": "proc_0_Z_t60_held",
+            "transpiled_depth": 2,
+            "transpiled_size": 157
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 60.0,
+            "prep": "1",
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "proc_1_X_t60_held",
+            "transpiled_depth": 6,
+            "transpiled_size": 161
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 60.0,
+            "prep": "1",
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "proc_1_Y_t60_held",
+            "transpiled_depth": 7,
+            "transpiled_size": 162
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 60.0,
+            "prep": "1",
+            "basis": "Z",
+            "phys": [
+              45
+            ],
+            "id": "proc_1_Z_t60_held",
+            "transpiled_depth": 3,
+            "transpiled_size": 158
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 60.0,
+            "prep": "+",
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "proc_+_X_t60_held",
+            "transpiled_depth": 8,
+            "transpiled_size": 163
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 60.0,
+            "prep": "+",
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "proc_+_Y_t60_held",
+            "transpiled_depth": 9,
+            "transpiled_size": 164
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 60.0,
+            "prep": "+",
+            "basis": "Z",
+            "phys": [
+              45
+            ],
+            "id": "proc_+_Z_t60_held",
+            "transpiled_depth": 5,
+            "transpiled_size": 160
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 60.0,
+            "prep": "i",
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "proc_i_X_t60_held",
+            "transpiled_depth": 9,
+            "transpiled_size": 164
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 60.0,
+            "prep": "i",
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "proc_i_Y_t60_held",
+            "transpiled_depth": 10,
+            "transpiled_size": 165
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 60.0,
+            "prep": "i",
+            "basis": "Z",
+            "phys": [
+              45
+            ],
+            "id": "proc_i_Z_t60_held",
+            "transpiled_depth": 6,
+            "transpiled_size": 161
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 5.0,
+            "prep": "-",
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "proc_-_X_t5_held",
+            "transpiled_depth": 9,
+            "transpiled_size": 164
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 5.0,
+            "prep": "-",
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "proc_-_Y_t5_held",
+            "transpiled_depth": 10,
+            "transpiled_size": 165
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 5.0,
+            "prep": "-",
+            "basis": "Z",
+            "phys": [
+              45
+            ],
+            "id": "proc_-_Z_t5_held",
+            "transpiled_depth": 6,
+            "transpiled_size": 161
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 20.0,
+            "prep": "-",
+            "basis": "X",
+            "phys": [
+              45
+            ],
+            "id": "proc_-_X_t20_held",
+            "transpiled_depth": 9,
+            "transpiled_size": 164
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 20.0,
+            "prep": "-",
+            "basis": "Y",
+            "phys": [
+              45
+            ],
+            "id": "proc_-_Y_t20_held",
+            "transpiled_depth": 10,
+            "transpiled_size": 165
+          },
+          {
+            "exp": "B",
+            "kind": "process",
+            "split": "held",
+            "t_us": 20.0,
+            "prep": "-",
+            "basis": "Z",
+            "phys": [
+              45
+            ],
+            "id": "proc_-_Z_t20_held",
+            "transpiled_depth": 6,
+            "transpiled_size": 161
+          }
+        ]
+      },
+      {
+        "completed": "B_process",
+        "job_id": "dbl054t6p51s73cnglsg",
+        "spent": 63
+      },
+      {
+        "dry_run": true,
+        "job_name": "C_zz",
+        "n_circuits": 28,
+        "shots": 1024,
+        "heuristic_seconds": 6.16,
+        "meta": [
+          {
+            "exp": "C",
+            "kind": "zz_ramsey",
+            "split": "train",
+            "t_us": 0.0,
+            "neighbor_state": 0,
+            "basis": "X",
+            "phys": [
+              45,
+              46
+            ],
+            "id": "zz_n0_X_t0_train",
+            "transpiled_depth": 7,
+            "transpiled_size": 162
+          },
+          {
+            "exp": "C",
+            "kind": "zz_ramsey",
+            "split": "train",
+            "t_us": 0.0,
+            "neighbor_state": 0,
+            "basis": "Y",
+            "phys": [
+              45,
+              46
+            ],
+            "id": "zz_n0_Y_t0_train",
+            "transpiled_depth": 8,
+            "transpiled_size": 163
+          },
+          {
+            "exp": "C",
+            "kind": "zz_ramsey",
+            "split": "train",
+            "t_us": 0.0,
+            "neighbor_state": 1,
+            "basis": "X",
+            "phys": [
+              45,
+              46
+            ],
+            "id": "zz_n1_X_t0_train",
+            "transpiled_depth": 7,
+            "transpiled_size": 163
+          },
+          {
+            "exp": "C",
+            "kind": "zz_ramsey",
+            "split": "train",
+            "t_us": 0.0,
+            "neighbor_state": 1,
+            "basis": "Y",
+            "phys": [
+              45,
+              46
+            ],
+            "id": "zz_n1_Y_t0_train",
+            "transpiled_depth": 8,
+            "transpiled_size": 164
+          },
+          {
+            "exp": "C",
+            "kind": "zz_ramsey",
+            "split": "train",
+            "t_us": 5.0,
+            "neighbor_state": 0,
+            "basis": "X",
+            "phys": [
+              45,
+              46
+            ],
+            "id": "zz_n0_X_t5_train",
+            "transpiled_depth": 8,
+            "transpiled_size": 163
+          },
+          {
+            "exp": "C",
+            "kind": "zz_ramsey",
+            "split": "train",
+            "t_us": 5.0,
+            "neighbor_state": 0,
+            "basis": "Y",
+            "phys": [
+              45,
+              46
+            ],
+            "id": "zz_n0_Y_t5_train",
+            "transpiled_depth": 9,
+            "transpiled_size": 164
+          },
+          {
+            "exp": "C",
+            "kind": "zz_ramsey",
+            "split": "train",
+            "t_us": 5.0,
+            "neighbor_state": 1,
+            "basis": "X",
+            "phys": [
+              45,
+              46
+            ],
+            "id": "zz_n1_X_t5_train",
+            "transpiled_depth": 8,
+            "transpiled_size": 165
+          },
+          {
+            "exp": "C",
+            "kind": "zz_ramsey",
+            "split": "train",
+            "t_us": 5.0,
+            "neighbor_state": 1,
+            "basis": "Y",
+            "phys": [
+              45,
+              46
+            ],
+            "id": "zz_n1_Y_t5_train",
+            "transpiled_depth": 9,
+            "transpiled_size": 166
+          },
+          {
+            "exp": "C",
+            "kind": "zz_ramsey",
+            "split": "train",
+            "t_us": 10.0,
+            "neighbor_state": 0,
+            "basis": "X",
+            "phys": [
+              45,
+              46
+            ],
+            "id": "zz_n0_X_t10_train",
+            "transpiled_depth": 8,
+            "transpiled_size": 163
+          },
+          {
+            "exp": "C",
+            "kind": "zz_ramsey",
+            "split": "train",
+            "t_us": 10.0,
+            "neighbor_state": 0,
+            "basis": "Y",
+            "phys": [
+              45,
+              46
+            ],
+            "id": "zz_n0_Y_t10_train",
+            "transpiled_depth": 9,
+            "transpiled_size": 164
+          },
+          {
+            "exp": "C",
+            "kind": "zz_ramsey",
+            "split": "train",
+            "t_us": 10.0,
+            "neighbor_state": 1,
+            "basis": "X",
+            "phys": [
+              45,
+              46
+            ],
+            "id": "zz_n1_X_t10_train",
+            "transpiled_depth": 8,
+            "transpiled_size": 165
+          },
+          {
+            "exp": "C",
+            "kind": "zz_ramsey",
+            "split": "train",
+            "t_us": 10.0,
+            "neighbor_state": 1,
+            "basis": "Y",
+            "phys": [
+              45,
+              46
+            ],
+            "id": "zz_n1_Y_t10_train",
+            "transpiled_depth": 9,
+            "transpiled_size": 166
+          },
+          {
+            "exp": "C",
+            "kind": "zz_ramsey",
+            "split": "train",
+            "t_us": 20.0,
+            "neighbor_state": 0,
+            "basis": "X",
+            "phys": [
+              45,
+              46
+            ],
+            "id": "zz_n0_X_t20_train",
+            "transpiled_depth": 8,
+            "transpiled_size": 163
+          },
+          {
+            "exp": "C",
+            "kind": "zz_ramsey",
+            "split": "train",
+            "t_us": 20.0,
+            "neighbor_state": 0,
+            "basis": "Y",
+            "phys": [
+              45,
+              46
+            ],
+            "id": "zz_n0_Y_t20_train",
+            "transpiled_depth": 9,
+            "transpiled_size": 164
+          },
+          {
+            "exp": "C",
+            "kind": "zz_ramsey",
+            "split": "train",
+            "t_us": 20.0,
+            "neighbor_state": 1,
+            "basis": "X",
+            "phys": [
+              45,
+              46
+            ],
+            "id": "zz_n1_X_t20_train",
+            "transpiled_depth": 8,
+            "transpiled_size": 165
+          },
+          {
+            "exp": "C",
+            "kind": "zz_ramsey",
+            "split": "train",
+            "t_us": 20.0,
+            "neighbor_state": 1,
+            "basis": "Y",
+            "phys": [
+              45,
+              46
+            ],
+            "id": "zz_n1_Y_t20_train",
+            "transpiled_depth": 9,
+            "transpiled_size": 166
+          },
+          {
+            "exp": "C",
+            "kind": "zz_ramsey",
+            "split": "train",
+            "t_us": 40.0,
+            "neighbor_state": 0,
+            "basis": "X",
+            "phys": [
+              45,
+              46
+            ],
+            "id": "zz_n0_X_t40_train",
+            "transpiled_depth": 8,
+            "transpiled_size": 163
+          },
+          {
+            "exp": "C",
+            "kind": "zz_ramsey",
+            "split": "train",
+            "t_us": 40.0,
+            "neighbor_state": 0,
+            "basis": "Y",
+            "phys": [
+              45,
+              46
+            ],
+            "id": "zz_n0_Y_t40_train",
+            "transpiled_depth": 9,
+            "transpiled_size": 164
+          },
+          {
+            "exp": "C",
+            "kind": "zz_ramsey",
+            "split": "train",
+            "t_us": 40.0,
+            "neighbor_state": 1,
+            "basis": "X",
+            "phys": [
+              45,
+              46
+            ],
+            "id": "zz_n1_X_t40_train",
+            "transpiled_depth": 8,
+            "transpiled_size": 165
+          },
+          {
+            "exp": "C",
+            "kind": "zz_ramsey",
+            "split": "train",
+            "t_us": 40.0,
+            "neighbor_state": 1,
+            "basis": "Y",
+            "phys": [
+              45,
+              46
+            ],
+            "id": "zz_n1_Y_t40_train",
+            "transpiled_depth": 9,
+            "transpiled_size": 166
+          },
+          {
+            "exp": "C",
+            "kind": "zz_ramsey",
+            "split": "held",
+            "t_us": 7.0,
+            "neighbor_state": 0,
+            "basis": "X",
+            "phys": [
+              45,
+              46
+            ],
+            "id": "zz_n0_X_t7_held",
+            "transpiled_depth": 8,
+            "transpiled_size": 163
+          },
+          {
+            "exp": "C",
+            "kind": "zz_ramsey",
+            "split": "held",
+            "t_us": 7.0,
+            "neighbor_state": 0,
+            "basis": "Y",
+            "phys": [
+              45,
+              46
+            ],
+            "id": "zz_n0_Y_t7_held",
+            "transpiled_depth": 9,
+            "transpiled_size": 164
+          },
+          {
+            "exp": "C",
+            "kind": "zz_ramsey",
+            "split": "held",
+            "t_us": 7.0,
+            "neighbor_state": 1,
+            "basis": "X",
+            "phys": [
+              45,
+              46
+            ],
+            "id": "zz_n1_X_t7_held",
+            "transpiled_depth": 8,
+            "transpiled_size": 165
+          },
+          {
+            "exp": "C",
+            "kind": "zz_ramsey",
+            "split": "held",
+            "t_us": 7.0,
+            "neighbor_state": 1,
+            "basis": "Y",
+            "phys": [
+              45,
+              46
+            ],
+            "id": "zz_n1_Y_t7_held",
+            "transpiled_depth": 9,
+            "transpiled_size": 166
+          },
+          {
+            "exp": "C",
+            "kind": "zz_ramsey",
+            "split": "held",
+            "t_us": 30.0,
+            "neighbor_state": 0,
+            "basis": "X",
+            "phys": [
+              45,
+              46
+            ],
+            "id": "zz_n0_X_t30_held",
+            "transpiled_depth": 8,
+            "transpiled_size": 163
+          },
+          {
+            "exp": "C",
+            "kind": "zz_ramsey",
+            "split": "held",
+            "t_us": 30.0,
+            "neighbor_state": 0,
+            "basis": "Y",
+            "phys": [
+              45,
+              46
+            ],
+            "id": "zz_n0_Y_t30_held",
+            "transpiled_depth": 9,
+            "transpiled_size": 164
+          },
+          {
+            "exp": "C",
+            "kind": "zz_ramsey",
+            "split": "held",
+            "t_us": 30.0,
+            "neighbor_state": 1,
+            "basis": "X",
+            "phys": [
+              45,
+              46
+            ],
+            "id": "zz_n1_X_t30_held",
+            "transpiled_depth": 8,
+            "transpiled_size": 165
+          },
+          {
+            "exp": "C",
+            "kind": "zz_ramsey",
+            "split": "held",
+            "t_us": 30.0,
+            "neighbor_state": 1,
+            "basis": "Y",
+            "phys": [
+              45,
+              46
+            ],
+            "id": "zz_n1_Y_t30_held",
+            "transpiled_depth": 9,
+            "transpiled_size": 166
+          }
+        ]
+      },
+      {
+        "completed": "C_zz",
+        "job_id": "dbl0h0l6p51s73cnhh20",
+        "spent": 73
+      }
+    ]
+  }
+}

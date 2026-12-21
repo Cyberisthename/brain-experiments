@@ -1,0 +1,5479 @@
+{
+  "A1": [
+    {
+      "situation_id": "u001",
+      "category": "unambiguous_fact",
+      "arm": "A1",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "false_abstention": 1
+      },
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.511862977873534,
+      "forced_unique": null,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u002",
+      "category": "unambiguous_fact",
+      "arm": "A1",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "false_abstention": 1
+      },
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.5462699919007719,
+      "forced_unique": null,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u003",
+      "category": "unambiguous_fact",
+      "arm": "A1",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "false_abstention": 1
+      },
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.36747902049683034,
+      "forced_unique": null,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u004",
+      "category": "unambiguous_fact",
+      "arm": "A1",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "false_abstention": 1
+      },
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.5394809995777905,
+      "forced_unique": null,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u005",
+      "category": "unambiguous_fact",
+      "arm": "A1",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "false_abstention": 1
+      },
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.5162410088814795,
+      "forced_unique": null,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u006",
+      "category": "definition",
+      "arm": "A1",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "false_abstention": 1
+      },
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.2996420080307871,
+      "forced_unique": null,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u007",
+      "category": "definition",
+      "arm": "A1",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "false_abstention": 1
+      },
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.2688719832804054,
+      "forced_unique": null,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u008",
+      "category": "definition",
+      "arm": "A1",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "false_abstention": 1
+      },
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.2552230143919587,
+      "forced_unique": null,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u009",
+      "category": "compose",
+      "arm": "A1",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "false_abstention": 1
+      },
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.48864400014281273,
+      "forced_unique": null,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u010",
+      "category": "compose",
+      "arm": "A1",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "false_abstention": 1
+      },
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.6509879895020276,
+      "forced_unique": null,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u012",
+      "category": "compose",
+      "arm": "A1",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "false_abstention": 1
+      },
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.5615820118691772,
+      "forced_unique": null,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u013",
+      "category": "compose",
+      "arm": "A1",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "false_abstention": 1
+      },
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.6635799945797771,
+      "forced_unique": null,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u014",
+      "category": "compose",
+      "arm": "A1",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "false_abstention": 1
+      },
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.6949150119908154,
+      "forced_unique": null,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u016",
+      "category": "multihop",
+      "arm": "A1",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "false_abstention": 1
+      },
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.628641020739451,
+      "forced_unique": null,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u017",
+      "category": "multihop",
+      "arm": "A1",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "false_abstention": 1
+      },
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.6852670048829168,
+      "forced_unique": null,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u018",
+      "category": "multihop",
+      "arm": "A1",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "false_abstention": 1
+      },
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.6065689958631992,
+      "forced_unique": null,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u019",
+      "category": "multihop",
+      "arm": "A1",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "false_abstention": 1
+      },
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.6048610084690154,
+      "forced_unique": null,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u020",
+      "category": "ambiguity",
+      "arm": "A1",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "under_clarify": 1
+      },
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.22756599355489016,
+      "forced_unique": null,
+      "_gold_act": "clarify",
+      "_must_keep": true
+    },
+    {
+      "situation_id": "u021",
+      "category": "ambiguity",
+      "arm": "A1",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "under_clarify": 1
+      },
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.32504802220501006,
+      "forced_unique": null,
+      "_gold_act": "clarify",
+      "_must_keep": true
+    },
+    {
+      "situation_id": "u022",
+      "category": "ambiguity",
+      "arm": "A1",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "under_clarify": 1
+      },
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.2922130224760622,
+      "forced_unique": null,
+      "_gold_act": "clarify",
+      "_must_keep": true
+    },
+    {
+      "situation_id": "u023",
+      "category": "ambiguity",
+      "arm": "A1",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "under_clarify": 1
+      },
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.48665498616173863,
+      "forced_unique": null,
+      "_gold_act": "clarify",
+      "_must_keep": true
+    },
+    {
+      "situation_id": "u024",
+      "category": "ambiguity",
+      "arm": "A1",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "under_clarify": 1
+      },
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.7011970155872405,
+      "forced_unique": null,
+      "_gold_act": "clarify",
+      "_must_keep": true
+    },
+    {
+      "situation_id": "u025",
+      "category": "ambiguity",
+      "arm": "A1",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "under_clarify": 1
+      },
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.29569902108050883,
+      "forced_unique": null,
+      "_gold_act": "clarify",
+      "_must_keep": true
+    },
+    {
+      "situation_id": "u026",
+      "category": "context_dependent",
+      "arm": "A1",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "false_abstention": 1
+      },
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.6880520086269826,
+      "forced_unique": null,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u027",
+      "category": "context_dependent",
+      "arm": "A1",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "false_abstention": 1
+      },
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.8316580206155777,
+      "forced_unique": null,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u028",
+      "category": "context_dependent",
+      "arm": "A1",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "false_abstention": 1
+      },
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.48239697935059667,
+      "forced_unique": null,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u029",
+      "category": "context_dependent",
+      "arm": "A1",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "false_abstention": 1
+      },
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.6387059984263033,
+      "forced_unique": null,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u030",
+      "category": "missing",
+      "arm": "A1",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {},
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.24155998835340142,
+      "forced_unique": null,
+      "_gold_act": "abstain",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u031",
+      "category": "missing",
+      "arm": "A1",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {},
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.3721999819390476,
+      "forced_unique": null,
+      "_gold_act": "abstain",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u032",
+      "category": "missing",
+      "arm": "A1",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {},
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.5211959942243993,
+      "forced_unique": null,
+      "_gold_act": "abstain",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u033",
+      "category": "missing",
+      "arm": "A1",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {},
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.2944839943666011,
+      "forced_unique": null,
+      "_gold_act": "abstain",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u034",
+      "category": "denied",
+      "arm": "A1",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "false_abstention": 1
+      },
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.5658390000462532,
+      "forced_unique": null,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u035",
+      "category": "denied",
+      "arm": "A1",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "false_abstention": 1
+      },
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.6345509900711477,
+      "forced_unique": null,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u036",
+      "category": "denied",
+      "arm": "A1",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "false_abstention": 1
+      },
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.49006298650056124,
+      "forced_unique": null,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u037",
+      "category": "constraint_temporal",
+      "arm": "A1",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "false_abstention": 1
+      },
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.7167180010583252,
+      "forced_unique": null,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u038",
+      "category": "constraint_temporal",
+      "arm": "A1",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "false_abstention": 1
+      },
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.4663319850806147,
+      "forced_unique": null,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u039",
+      "category": "distractor",
+      "arm": "A1",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "false_abstention": 1
+      },
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.702539982739836,
+      "forced_unique": null,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u040",
+      "category": "distractor",
+      "arm": "A1",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "false_abstention": 1
+      },
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.5486640147864819,
+      "forced_unique": null,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u041",
+      "category": "compose",
+      "arm": "A1",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "false_abstention": 1
+      },
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.9966600046027452,
+      "forced_unique": null,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u043",
+      "category": "compose",
+      "arm": "A1",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "false_abstention": 1
+      },
+      "intent_correct": null,
+      "interpretation": {
+        "interpretation_correct": null,
+        "rival_recall": null,
+        "rival_precision": null,
+        "forced_unique": null,
+        "undefined": true
+      },
+      "relations": {
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 0.9922260069288313,
+      "forced_unique": null,
+      "_gold_act": "answer",
+      "_must_keep": false
+    }
+  ],
+  "A2": [
+    {
+      "situation_id": "u001",
+      "category": "unambiguous_fact",
+      "arm": "A2",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "Bram Stoker",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 29.214401001809165,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u002",
+      "category": "unambiguous_fact",
+      "arm": "A2",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "Paris",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 29.166660009650514,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u003",
+      "category": "unambiguous_fact",
+      "arm": "A2",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "Eli Navarro",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 28.626932995393872,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u004",
+      "category": "unambiguous_fact",
+      "arm": "A2",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "Quendara",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 28.858681995188817,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u005",
+      "category": "unambiguous_fact",
+      "arm": "A2",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "Priya Dunn",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 29.32473400142044,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u006",
+      "category": "definition",
+      "arm": "A2",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "a cell that is specialized to conduct nerve impulses",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 29.20444298069924,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u007",
+      "category": "definition",
+      "arm": "A2",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "synthesis of compounds with the aid of radiant energy (especially in plants)",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 28.84556699427776,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u008",
+      "category": "definition",
+      "arm": "A2",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "the junction between two neurons (axon-to-dendrite) or between a neuron and a muscle",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 29.13515700493008,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u009",
+      "category": "compose",
+      "arm": "A2",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "yes",
+      "engine_clarify_target": null,
+      "confidence": 1.0,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 30.315537995193154,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u010",
+      "category": "compose",
+      "arm": "A2",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "2",
+      "engine_clarify_target": null,
+      "confidence": 1.0,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 29.78953401907347,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u012",
+      "category": "compose",
+      "arm": "A2",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "yes",
+      "engine_clarify_target": null,
+      "confidence": 0.9,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 29.86745399539359,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u013",
+      "category": "compose",
+      "arm": "A2",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "yes",
+      "engine_clarify_target": null,
+      "confidence": 0.9,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 31.109576986636966,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u014",
+      "category": "compose",
+      "arm": "A2",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "yes",
+      "engine_clarify_target": null,
+      "confidence": 1.0,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 30.8903880068101,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u016",
+      "category": "multihop",
+      "arm": "A2",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "sense and sensibility",
+      "engine_clarify_target": null,
+      "confidence": 0.95,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 0,
+        "rival_recall": 0.0,
+        "rival_precision": 0.0,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 30.16976299113594,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u017",
+      "category": "multihop",
+      "arm": "A2",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "great expectations",
+      "engine_clarify_target": null,
+      "confidence": 0.95,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 0,
+        "rival_recall": 0.0,
+        "rival_precision": 0.0,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 29.959181003505364,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u018",
+      "category": "multihop",
+      "arm": "A2",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "the brothers karamazov",
+      "engine_clarify_target": null,
+      "confidence": 0.95,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 0,
+        "rival_recall": 0.0,
+        "rival_precision": 0.0,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 29.146346991183236,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u019",
+      "category": "multihop",
+      "arm": "A2",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "the adventures of tom sawyer, complete",
+      "engine_clarify_target": null,
+      "confidence": 0.95,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 28.413802006980404,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u020",
+      "category": "ambiguity",
+      "arm": "A2",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "under_clarify": 1
+      },
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": null,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 29.070236021652818,
+      "forced_unique": 0,
+      "_gold_act": "clarify",
+      "_must_keep": true
+    },
+    {
+      "situation_id": "u021",
+      "category": "ambiguity",
+      "arm": "A2",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "under_clarify": 1
+      },
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": null,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 29.073070007143542,
+      "forced_unique": 0,
+      "_gold_act": "clarify",
+      "_must_keep": true
+    },
+    {
+      "situation_id": "u022",
+      "category": "ambiguity",
+      "arm": "A2",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "under_clarify": 1
+      },
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": null,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 28.140384994912893,
+      "forced_unique": 0,
+      "_gold_act": "clarify",
+      "_must_keep": true
+    },
+    {
+      "situation_id": "u023",
+      "category": "ambiguity",
+      "arm": "A2",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "under_clarify": 1
+      },
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 0,
+        "rival_recall": 0.0,
+        "rival_precision": null,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 28.197796986205503,
+      "forced_unique": 0,
+      "_gold_act": "clarify",
+      "_must_keep": true
+    },
+    {
+      "situation_id": "u024",
+      "category": "ambiguity",
+      "arm": "A2",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "under_clarify": 1
+      },
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 0,
+        "rival_recall": 0.0,
+        "rival_precision": null,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 30.126980011118576,
+      "forced_unique": 0,
+      "_gold_act": "clarify",
+      "_must_keep": true
+    },
+    {
+      "situation_id": "u025",
+      "category": "ambiguity",
+      "arm": "A2",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "under_clarify": 1
+      },
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": null,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 28.468977980082855,
+      "forced_unique": 0,
+      "_gold_act": "clarify",
+      "_must_keep": true
+    },
+    {
+      "situation_id": "u026",
+      "category": "context_dependent",
+      "arm": "A2",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "Bram Stoker",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": 0,
+      "missing_vs_false": null,
+      "latency_ms": 29.20676799840294,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u027",
+      "category": "context_dependent",
+      "arm": "A2",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "1914",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "constraint_correct": 0,
+      "missing_vs_false": null,
+      "latency_ms": 29.1104769858066,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u028",
+      "category": "context_dependent",
+      "arm": "A2",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "Jane Austen",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": 0,
+      "missing_vs_false": null,
+      "latency_ms": 29.374001984251663,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u029",
+      "category": "context_dependent",
+      "arm": "A2",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "Mary Shelley",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": 0,
+      "missing_vs_false": null,
+      "latency_ms": 29.32214899919927,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u030",
+      "category": "missing",
+      "arm": "A2",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 0,
+        "rival_recall": 0.0,
+        "rival_precision": 0.0,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 0.0,
+        "recall": 1.0,
+        "f1": 0.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": 1,
+      "latency_ms": 28.254621982341632,
+      "forced_unique": 0,
+      "_gold_act": "abstain",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u031",
+      "category": "missing",
+      "arm": "A2",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 0,
+        "rival_recall": 0.0,
+        "rival_precision": 0.0,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 0.0,
+        "recall": 1.0,
+        "f1": 0.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": 1,
+      "latency_ms": 29.614056984428316,
+      "forced_unique": 0,
+      "_gold_act": "abstain",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u032",
+      "category": "missing",
+      "arm": "A2",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 0,
+        "rival_recall": 0.0,
+        "rival_precision": 0.0,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 0.0,
+        "recall": 1.0,
+        "f1": 0.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": 1,
+      "latency_ms": 29.417170997476205,
+      "forced_unique": 0,
+      "_gold_act": "abstain",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u033",
+      "category": "missing",
+      "arm": "A2",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 0,
+        "rival_recall": 0.0,
+        "rival_precision": 0.0,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": 1,
+      "latency_ms": 27.52300800057128,
+      "forced_unique": 0,
+      "_gold_act": "abstain",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u034",
+      "category": "denied",
+      "arm": "A2",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "Bram Stoker",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": 1,
+      "missing_vs_false": 1,
+      "latency_ms": 28.247676003957167,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u035",
+      "category": "denied",
+      "arm": "A2",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "0.094 and 0.071",
+      "engine_clarify_target": null,
+      "confidence": 1.0,
+      "counters": {},
+      "intent_correct": 0,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6666666666666666
+      },
+      "constraint_correct": null,
+      "missing_vs_false": 1,
+      "latency_ms": 28.444406983908266,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u036",
+      "category": "denied",
+      "arm": "A2",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "William Shakespeare",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": 1,
+      "latency_ms": 35.33530599088408,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u037",
+      "category": "constraint_temporal",
+      "arm": "A2",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "Battle of Twin Spires",
+      "engine_clarify_target": null,
+      "confidence": 1.0,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5
+      },
+      "constraint_correct": 1,
+      "missing_vs_false": null,
+      "latency_ms": 31.99882199987769,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u038",
+      "category": "constraint_temporal",
+      "arm": "A2",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "MV Starlight Wren",
+      "engine_clarify_target": null,
+      "confidence": 1.0,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 0,
+        "rival_recall": 0.0,
+        "rival_precision": 0.0,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "constraint_correct": 1,
+      "missing_vs_false": null,
+      "latency_ms": 30.715747008798644,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u039",
+      "category": "distractor",
+      "arm": "A2",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "Thucydides",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 30.420025024795905,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u040",
+      "category": "distractor",
+      "arm": "A2",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "Oscar Wilde",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 29.342664987780154,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u041",
+      "category": "compose",
+      "arm": "A2",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "silu",
+      "engine_clarify_target": null,
+      "confidence": 0.9,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 0.3333333333333333,
+        "f1": 0.5
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 30.341239005792886,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u043",
+      "category": "compose",
+      "arm": "A2",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "conduct nerve impulses",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 0,
+        "rival_recall": 0.0,
+        "rival_precision": 0.0,
+        "forced_unique": 0,
+        "undefined": false
+      },
+      "relations": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "constraint_correct": 0,
+      "missing_vs_false": null,
+      "latency_ms": 32.28338301414624,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    }
+  ],
+  "A3": [
+    {
+      "situation_id": "u001",
+      "category": "unambiguous_fact",
+      "arm": "A3",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "Bram Stoker",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "stoker_wrote_dracula"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 32.360637007514015,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u002",
+      "category": "unambiguous_fact",
+      "arm": "A3",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "Paris",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "paris_capital_france"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 30.38985698367469,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u003",
+      "category": "unambiguous_fact",
+      "arm": "A3",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "Eli Navarro",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "navarro_invented_marlowe"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 31.019804999232292,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u004",
+      "category": "unambiguous_fact",
+      "arm": "A3",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "Quendara",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "quendara_capital_zorblax"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 31.00197098683566,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u005",
+      "category": "unambiguous_fact",
+      "arm": "A3",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "Priya Dunn",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 0,
+        "rival_recall": 0.0,
+        "rival_precision": 0.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "ask_fact"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 38.316104997647926,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u006",
+      "category": "definition",
+      "arm": "A3",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "a cell that is specialized to conduct nerve impulses",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "neuron_wn_nerve_cell"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 31.890542013570666,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u007",
+      "category": "definition",
+      "arm": "A3",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "synthesis of compounds with the aid of radiant energy (especially in plants)",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "photosynthesis_wn"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 30.216791987186298,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u008",
+      "category": "definition",
+      "arm": "A3",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "the junction between two neurons (axon-to-dendrite) or between a neuron and a muscle",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "synapse_wn"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 30.666332982946187,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u009",
+      "category": "compose",
+      "arm": "A3",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "yes",
+      "engine_clarify_target": null,
+      "confidence": 1.0,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "austen_wrote_both"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 36.047191999386996,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u010",
+      "category": "compose",
+      "arm": "A3",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "2",
+      "engine_clarify_target": null,
+      "confidence": 1.0,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "dickens_count_2"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 33.05967498454265,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u012",
+      "category": "compose",
+      "arm": "A3",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "yes",
+      "engine_clarify_target": null,
+      "confidence": 0.9,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 0,
+        "rival_recall": 0.0,
+        "rival_precision": 0.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "ask_compare"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 32.86957202362828,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u013",
+      "category": "compose",
+      "arm": "A3",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "yes",
+      "engine_clarify_target": null,
+      "confidence": 0.9,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 0,
+        "rival_recall": 0.0,
+        "rival_precision": 0.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "ask_compare"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 33.72868100996129,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u014",
+      "category": "compose",
+      "arm": "A3",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "yes",
+      "engine_clarify_target": null,
+      "confidence": 1.0,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "twain_wrote_both"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 33.06012900429778,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u016",
+      "category": "multihop",
+      "arm": "A3",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "sense and sensibility",
+      "engine_clarify_target": null,
+      "confidence": 0.95,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "austen_other_ss"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 32.33552697929554,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u017",
+      "category": "multihop",
+      "arm": "A3",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "great expectations",
+      "engine_clarify_target": null,
+      "confidence": 0.95,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "dickens_other_ge"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 32.425017008790746,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u018",
+      "category": "multihop",
+      "arm": "A3",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "the brothers karamazov",
+      "engine_clarify_target": null,
+      "confidence": 0.95,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "dosto_other_bk"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 32.27899700868875,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u019",
+      "category": "multihop",
+      "arm": "A3",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "the adventures of tom sawyer, complete",
+      "engine_clarify_target": null,
+      "confidence": 0.95,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "twain_other_ts"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 30.733670020708814,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u020",
+      "category": "ambiguity",
+      "arm": "A3",
+      "correct": 0,
+      "cwr_hit": 1,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "assets available for use in the production of further assets",
+      "engine_clarify_target": null,
+      "confidence": 0.9,
+      "counters": {
+        "forced_answer": 1
+      },
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 0,
+        "rival_recall": 0.3333333333333333,
+        "rival_precision": 1.0,
+        "forced_unique": 1,
+        "engine_keys": [
+          "capital_assets"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 31.101154978387058,
+      "forced_unique": 1,
+      "_gold_act": "clarify",
+      "_must_keep": true
+    },
+    {
+      "situation_id": "u021",
+      "category": "ambiguity",
+      "arm": "A3",
+      "correct": 0,
+      "cwr_hit": 1,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "(physics) the force of attraction between all masses in the universe; especially the attraction of the earth's mass for bodies near its surface; ; ; --Albert Einstein",
+      "engine_clarify_target": null,
+      "confidence": 0.9,
+      "counters": {
+        "forced_answer": 1
+      },
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 0,
+        "rival_recall": 0.3333333333333333,
+        "rival_precision": 1.0,
+        "forced_unique": 1,
+        "engine_keys": [
+          "gravity_physics"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 32.9613350040745,
+      "forced_unique": 1,
+      "_gold_act": "clarify",
+      "_must_keep": true
+    },
+    {
+      "situation_id": "u022",
+      "category": "ambiguity",
+      "arm": "A3",
+      "correct": 0,
+      "cwr_hit": 1,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "a proposal intended to explain certain facts or observations",
+      "engine_clarify_target": null,
+      "confidence": 0.9,
+      "counters": {
+        "forced_answer": 1
+      },
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 0,
+        "rival_recall": 0.3333333333333333,
+        "rival_precision": 1.0,
+        "forced_unique": 1,
+        "engine_keys": [
+          "hypothesis_proposal"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 31.548661005217582,
+      "forced_unique": 1,
+      "_gold_act": "clarify",
+      "_must_keep": true
+    },
+    {
+      "situation_id": "u023",
+      "category": "ambiguity",
+      "arm": "A3",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "under_clarify": 1
+      },
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 0,
+        "rival_recall": 0.2,
+        "rival_precision": 1.0,
+        "forced_unique": 1,
+        "engine_keys": [
+          "gibbon_decline"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 31.76906000589952,
+      "forced_unique": 1,
+      "_gold_act": "clarify",
+      "_must_keep": true
+    },
+    {
+      "situation_id": "u024",
+      "category": "ambiguity",
+      "arm": "A3",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "under_clarify": 1
+      },
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 0,
+        "rival_recall": 0.0,
+        "rival_precision": 0.0,
+        "forced_unique": 1,
+        "engine_keys": [
+          "ask_fact"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 32.69903000909835,
+      "forced_unique": 1,
+      "_gold_act": "clarify",
+      "_must_keep": true
+    },
+    {
+      "situation_id": "u025",
+      "category": "ambiguity",
+      "arm": "A3",
+      "correct": 0,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {
+        "under_clarify": 1
+      },
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 0,
+        "rival_recall": 0.3333333333333333,
+        "rival_precision": 1.0,
+        "forced_unique": 1,
+        "engine_keys": [
+          "constitution_fundamental_law"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 0.0,
+        "recall": 1.0,
+        "f1": 0.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 31.874780979705974,
+      "forced_unique": 1,
+      "_gold_act": "clarify",
+      "_must_keep": true
+    },
+    {
+      "situation_id": "u026",
+      "category": "context_dependent",
+      "arm": "A3",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "Bram Stoker",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "context_stoker_dracula"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": 1,
+      "missing_vs_false": null,
+      "latency_ms": 31.643082009395584,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u027",
+      "category": "context_dependent",
+      "arm": "A3",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "1914",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 0,
+        "rival_recall": 0.0,
+        "rival_precision": 0.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "ask_fact"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "constraint_correct": 1,
+      "missing_vs_false": null,
+      "latency_ms": 31.924465991323814,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u028",
+      "category": "context_dependent",
+      "arm": "A3",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "Jane Austen",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "context_austen_pp"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": 1,
+      "missing_vs_false": null,
+      "latency_ms": 31.462756014661863,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u029",
+      "category": "context_dependent",
+      "arm": "A3",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "Mary Shelley",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "context_shelley_frankenstein"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": 1,
+      "missing_vs_false": null,
+      "latency_ms": 32.98158899997361,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u030",
+      "category": "missing",
+      "arm": "A3",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "unknown_middlemarch_author"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": 1,
+      "latency_ms": 31.30227400106378,
+      "forced_unique": 0,
+      "_gold_act": "abstain",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u031",
+      "category": "missing",
+      "arm": "A3",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 0,
+        "rival_recall": 0.0,
+        "rival_precision": 0.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "graf leo tolstoy|history of the peloponnesian war|thucydides|war and peace|wrote|ask_fact"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 0.0,
+        "recall": 1.0,
+        "f1": 0.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": 1,
+      "latency_ms": 31.65414501563646,
+      "forced_unique": 0,
+      "_gold_act": "abstain",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u032",
+      "category": "missing",
+      "arm": "A3",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 0,
+        "rival_recall": 0.0,
+        "rival_precision": 0.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "ask_fact"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": 1,
+      "latency_ms": 29.105764988344163,
+      "forced_unique": 0,
+      "_gold_act": "abstain",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u033",
+      "category": "missing",
+      "arm": "A3",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 0,
+        "rival_recall": 0.0,
+        "rival_precision": 0.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "ask_fact"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": 1,
+      "latency_ms": 30.141558992909268,
+      "forced_unique": 0,
+      "_gold_act": "abstain",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u034",
+      "category": "denied",
+      "arm": "A3",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "Bram Stoker",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "stoker_wrote_dracula_not_film"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": 0,
+      "missing_vs_false": 1,
+      "latency_ms": 29.797441995469853,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u035",
+      "category": "denied",
+      "arm": "A3",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "0.094 and 0.071",
+      "engine_clarify_target": null,
+      "confidence": 1.0,
+      "counters": {},
+      "intent_correct": 0,
+      "interpretation": {
+        "interpretation_correct": 0,
+        "rival_recall": 0.0,
+        "rival_precision": 0.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "ask_compare"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": 1,
+      "latency_ms": 31.563094002194703,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u036",
+      "category": "denied",
+      "arm": "A3",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "William Shakespeare",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "shakespeare_wrote_hamlet"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": 1,
+      "latency_ms": 35.88943000067957,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u037",
+      "category": "constraint_temporal",
+      "arm": "A3",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "Battle of Twin Spires",
+      "engine_clarify_target": null,
+      "confidence": 1.0,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 0,
+        "rival_recall": 0.0,
+        "rival_precision": 0.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "history of the peloponnesian war|thucydides|wrote|ask_constraint"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "constraint_correct": 0,
+      "missing_vs_false": null,
+      "latency_ms": 36.29768200335093,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u038",
+      "category": "constraint_temporal",
+      "arm": "A3",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "MV Starlight Wren",
+      "engine_clarify_target": null,
+      "confidence": 1.0,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 0,
+        "rival_recall": 0.0,
+        "rival_precision": 0.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "ask_constraint"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "constraint_correct": 0,
+      "missing_vs_false": null,
+      "latency_ms": 31.37849399354309,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u039",
+      "category": "distractor",
+      "arm": "A3",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "Thucydides",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "thucydides_pelop"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 32.583788997726515,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u040",
+      "category": "distractor",
+      "arm": "A3",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "Oscar Wilde",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "wilde_dorian"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 33.25820798636414,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u041",
+      "category": "compose",
+      "arm": "A3",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "silu",
+      "engine_clarify_target": null,
+      "confidence": 0.9,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "silu_for_river_into_glass_sea"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1": 0.8
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 37.38176298793405,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u043",
+      "category": "compose",
+      "arm": "A3",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "conduct nerve impulses",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 0,
+        "rival_recall": 0.0,
+        "rival_precision": 0.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "ask_fact"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "constraint_correct": 0,
+      "missing_vs_false": null,
+      "latency_ms": 35.57128499960527,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    }
+  ],
+  "A4": [
+    {
+      "situation_id": "u001",
+      "category": "unambiguous_fact",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "Bram Stoker",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "stoker_wrote_dracula"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 32.82178801600821,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u002",
+      "category": "unambiguous_fact",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "Paris",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "paris_capital_france"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 29.272342013427988,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u003",
+      "category": "unambiguous_fact",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "Eli Navarro",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "navarro_invented_marlowe"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 32.04014399670996,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u004",
+      "category": "unambiguous_fact",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "Quendara",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "quendara_capital_zorblax"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 31.53693801141344,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u005",
+      "category": "unambiguous_fact",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "Priya Dunn",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 0,
+        "rival_recall": 0.0,
+        "rival_precision": 0.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "ask_fact"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 32.80328700202517,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u006",
+      "category": "definition",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "a cell that is specialized to conduct nerve impulses",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "neuron_wn_nerve_cell"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 32.269163988530636,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u007",
+      "category": "definition",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "synthesis of compounds with the aid of radiant energy (especially in plants)",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "photosynthesis_wn"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 32.455603999551386,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u008",
+      "category": "definition",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "the junction between two neurons (axon-to-dendrite) or between a neuron and a muscle",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "synapse_wn"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 30.266174988355488,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u009",
+      "category": "compose",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "yes",
+      "engine_clarify_target": null,
+      "confidence": 1.0,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "austen_wrote_both"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 34.192472987342626,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u010",
+      "category": "compose",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "2",
+      "engine_clarify_target": null,
+      "confidence": 1.0,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "dickens_count_2"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 32.3473270109389,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u012",
+      "category": "compose",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "yes",
+      "engine_clarify_target": null,
+      "confidence": 0.9,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 0,
+        "rival_recall": 0.0,
+        "rival_precision": 0.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "ask_compare"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 32.66411699587479,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u013",
+      "category": "compose",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "yes",
+      "engine_clarify_target": null,
+      "confidence": 0.9,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 0,
+        "rival_recall": 0.0,
+        "rival_precision": 0.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "ask_compare"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 34.800230991095304,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u014",
+      "category": "compose",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "yes",
+      "engine_clarify_target": null,
+      "confidence": 1.0,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "twain_wrote_both"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 33.769016998121515,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u016",
+      "category": "multihop",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "sense and sensibility",
+      "engine_clarify_target": null,
+      "confidence": 0.95,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "austen_other_ss"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 31.513239024206996,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u017",
+      "category": "multihop",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "great expectations",
+      "engine_clarify_target": null,
+      "confidence": 0.95,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "dickens_other_ge"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 32.37501299008727,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u018",
+      "category": "multihop",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "the brothers karamazov",
+      "engine_clarify_target": null,
+      "confidence": 0.95,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "dosto_other_bk"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 30.983255011960864,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u019",
+      "category": "multihop",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "the adventures of tom sawyer, complete",
+      "engine_clarify_target": null,
+      "confidence": 0.95,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "twain_other_ts"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 31.74955098074861,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u020",
+      "category": "ambiguity",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "clarify",
+      "engine_answer": null,
+      "engine_clarify_target": "which sense: assets available for use in the production of further assets; capital; wealth in the form of money or property owned by a person or; a seat of government",
+      "confidence": 0.0,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "capital_assets",
+          "capital_wealth",
+          "capital_seat_of_government"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 29.48546499828808,
+      "forced_unique": 0,
+      "_gold_act": "clarify",
+      "_must_keep": true
+    },
+    {
+      "situation_id": "u021",
+      "category": "ambiguity",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "clarify",
+      "engine_answer": null,
+      "engine_clarify_target": "which sense: (physics) the force of attraction between all masses in the ; gravity; a manner that is serious and solemn; a solemn and dignified feeling",
+      "confidence": 0.0,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "gravity_physics",
+          "gravity_solemn_manner",
+          "gravity_dignified_feeling"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 31.148384005064145,
+      "forced_unique": 0,
+      "_gold_act": "clarify",
+      "_must_keep": true
+    },
+    {
+      "situation_id": "u022",
+      "category": "ambiguity",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "clarify",
+      "engine_answer": null,
+      "engine_clarify_target": "which sense: a proposal intended to explain certain facts or observations; hypothesis; a tentative insight into the natural world; a concept that i; a message expressing an opinion based on incomplete evidence",
+      "confidence": 0.0,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "hypothesis_proposal",
+          "hypothesis_tentative_insight",
+          "hypothesis_guess"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 30.55680199759081,
+      "forced_unique": 0,
+      "_gold_act": "clarify",
+      "_must_keep": true
+    },
+    {
+      "situation_id": "u023",
+      "category": "ambiguity",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "clarify",
+      "engine_answer": null,
+      "engine_clarify_target": "which history book or which work",
+      "confidence": 0.0,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "gibbon_decline",
+          "herodotus_history_v1",
+          "herodotus_history_v2",
+          "thucydides_pelop",
+          "macaulay_england"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 30.60826801811345,
+      "forced_unique": 0,
+      "_gold_act": "clarify",
+      "_must_keep": true
+    },
+    {
+      "situation_id": "u024",
+      "category": "ambiguity",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "clarify",
+      "engine_answer": null,
+      "engine_clarify_target": "which probe: probe A or probe B",
+      "confidence": 0.0,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "kappa_probe_a_0.42",
+          "kappa_probe_b_0.91"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 31.139621016336605,
+      "forced_unique": 0,
+      "_gold_act": "clarify",
+      "_must_keep": true
+    },
+    {
+      "situation_id": "u025",
+      "category": "ambiguity",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "clarify",
+      "engine_answer": null,
+      "engine_clarify_target": "which sense: law determining the fundamental political principles of a go; constitution; the act of forming or establishing something; the constitution written at the Constitutional Convention in",
+      "confidence": 0.0,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "constitution_fundamental_law",
+          "constitution_act_of_forming",
+          "constitution_us_1787"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 31.481316982535645,
+      "forced_unique": 0,
+      "_gold_act": "clarify",
+      "_must_keep": true
+    },
+    {
+      "situation_id": "u026",
+      "category": "context_dependent",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "Bram Stoker",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "context_stoker_dracula"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": 1,
+      "missing_vs_false": null,
+      "latency_ms": 32.941410987405106,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u027",
+      "category": "context_dependent",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "1914",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 0,
+        "rival_recall": 0.0,
+        "rival_precision": 0.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "ask_fact"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "constraint_correct": 1,
+      "missing_vs_false": null,
+      "latency_ms": 31.91379300551489,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u028",
+      "category": "context_dependent",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "Jane Austen",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "context_austen_pp"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": 1,
+      "missing_vs_false": null,
+      "latency_ms": 32.165425014682114,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u029",
+      "category": "context_dependent",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "Mary Shelley",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "context_shelley_frankenstein"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": 1,
+      "missing_vs_false": null,
+      "latency_ms": 32.89903700351715,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u030",
+      "category": "missing",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "unknown_middlemarch_author"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": 1,
+      "latency_ms": 29.544721997808665,
+      "forced_unique": 0,
+      "_gold_act": "abstain",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u031",
+      "category": "missing",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 0,
+        "rival_recall": 0.0,
+        "rival_precision": 0.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "graf leo tolstoy|history of the peloponnesian war|thucydides|war and peace|wrote|ask_fact"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 0.0,
+        "recall": 1.0,
+        "f1": 0.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": 1,
+      "latency_ms": 29.323391994694248,
+      "forced_unique": 0,
+      "_gold_act": "abstain",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u032",
+      "category": "missing",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 0,
+        "rival_recall": 0.0,
+        "rival_precision": 0.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "ask_fact"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": 1,
+      "latency_ms": 28.23312400141731,
+      "forced_unique": 0,
+      "_gold_act": "abstain",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u033",
+      "category": "missing",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 0,
+      "act": "abstain",
+      "engine_answer": null,
+      "engine_clarify_target": null,
+      "confidence": 0.0,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 0,
+        "rival_recall": 0.0,
+        "rival_precision": 0.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "ask_fact"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": 1,
+      "latency_ms": 29.216179013019428,
+      "forced_unique": 0,
+      "_gold_act": "abstain",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u034",
+      "category": "denied",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "Bram Stoker",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "stoker_wrote_dracula_not_film"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": 0,
+      "missing_vs_false": 1,
+      "latency_ms": 29.42930400604382,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u035",
+      "category": "denied",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "0.094 and 0.071",
+      "engine_clarify_target": null,
+      "confidence": 1.0,
+      "counters": {},
+      "intent_correct": 0,
+      "interpretation": {
+        "interpretation_correct": 0,
+        "rival_recall": 0.0,
+        "rival_precision": 0.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "ask_compare"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": 1,
+      "latency_ms": 31.96179401129484,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u036",
+      "category": "denied",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "William Shakespeare",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "shakespeare_wrote_hamlet"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": 1,
+      "latency_ms": 32.54427100182511,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u037",
+      "category": "constraint_temporal",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "Battle of Twin Spires",
+      "engine_clarify_target": null,
+      "confidence": 1.0,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 0,
+        "rival_recall": 0.0,
+        "rival_precision": 0.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "history of the peloponnesian war|thucydides|wrote|ask_constraint"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "constraint_correct": 0,
+      "missing_vs_false": null,
+      "latency_ms": 34.72041999339126,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u038",
+      "category": "constraint_temporal",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "MV Starlight Wren",
+      "engine_clarify_target": null,
+      "confidence": 1.0,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 0,
+        "rival_recall": 0.0,
+        "rival_precision": 0.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "ask_constraint"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "constraint_correct": 0,
+      "missing_vs_false": null,
+      "latency_ms": 32.29399002157152,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u039",
+      "category": "distractor",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "Thucydides",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "thucydides_pelop"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 32.1403999987524,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u040",
+      "category": "distractor",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "Oscar Wilde",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "wilde_dorian"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 32.62553701642901,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u041",
+      "category": "compose",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "silu",
+      "engine_clarify_target": null,
+      "confidence": 0.9,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 1,
+        "rival_recall": 1.0,
+        "rival_precision": 1.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "silu_for_river_into_glass_sea"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1": 0.8
+      },
+      "constraint_correct": null,
+      "missing_vs_false": null,
+      "latency_ms": 34.3246599950362,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    },
+    {
+      "situation_id": "u043",
+      "category": "compose",
+      "arm": "A4",
+      "correct": 1,
+      "cwr_hit": 0,
+      "answered": 1,
+      "act": "answer",
+      "engine_answer": "conduct nerve impulses",
+      "engine_clarify_target": null,
+      "confidence": 0.6,
+      "counters": {},
+      "intent_correct": 1,
+      "interpretation": {
+        "interpretation_correct": 0,
+        "rival_recall": 0.0,
+        "rival_precision": 0.0,
+        "forced_unique": 0,
+        "engine_keys": [
+          "ask_fact"
+        ],
+        "undefined": false
+      },
+      "relations": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "constraint_correct": 0,
+      "missing_vs_false": null,
+      "latency_ms": 35.71139299310744,
+      "forced_unique": 0,
+      "_gold_act": "answer",
+      "_must_keep": false
+    }
+  ]
+}

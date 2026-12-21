@@ -1,0 +1,395 @@
+
+=== MaxCut n=12 ===
+  maxcut_n12_g0 seed=0 YZG=1.0000 CEM=1.0000 SA=1.0000
+  maxcut_n12_g0 seed=1 YZG=0.9333 CEM=1.0000 SA=1.0000
+  maxcut_n12_g0 seed=2 YZG=0.9333 CEM=0.9333 SA=1.0000
+  maxcut_n12_g1 seed=0 YZG=1.0000 CEM=0.8000 SA=1.0000
+  maxcut_n12_g1 seed=1 YZG=1.0000 CEM=0.9333 SA=1.0000
+  maxcut_n12_g1 seed=2 YZG=1.0000 CEM=1.0000 SA=1.0000
+  maxcut_n12_g2 seed=0 YZG=1.0000 CEM=1.0000 SA=1.0000
+  maxcut_n12_g2 seed=1 YZG=1.0000 CEM=0.9444 SA=1.0000
+  maxcut_n12_g2 seed=2 YZG=1.0000 CEM=0.7778 SA=1.0000
+  maxcut_n12_g3 seed=0 YZG=1.0000 CEM=0.9333 SA=1.0000
+  maxcut_n12_g3 seed=1 YZG=1.0000 CEM=1.0000 SA=1.0000
+  maxcut_n12_g3 seed=2 YZG=1.0000 CEM=1.0000 SA=1.0000
+  maxcut_n12_g4 seed=0 YZG=1.0000 CEM=0.9412 SA=1.0000
+  maxcut_n12_g4 seed=1 YZG=1.0000 CEM=1.0000 SA=1.0000
+  maxcut_n12_g4 seed=2 YZG=1.0000 CEM=1.0000 SA=1.0000
+  maxcut_n12_g5 seed=0 YZG=1.0000 CEM=1.0000 SA=1.0000
+  maxcut_n12_g5 seed=1 YZG=1.0000 CEM=1.0000 SA=1.0000
+  maxcut_n12_g5 seed=2 YZG=1.0000 CEM=1.0000 SA=1.0000
+  maxcut_n12_g6 seed=0 YZG=1.0000 CEM=1.0000 SA=1.0000
+  maxcut_n12_g6 seed=1 YZG=1.0000 CEM=1.0000 SA=1.0000
+  maxcut_n12_g6 seed=2 YZG=1.0000 CEM=1.0000 SA=1.0000
+  maxcut_n12_g7 seed=0 YZG=1.0000 CEM=1.0000 SA=1.0000
+  maxcut_n12_g7 seed=1 YZG=1.0000 CEM=1.0000 SA=1.0000
+  maxcut_n12_g7 seed=2 YZG=1.0000 CEM=1.0000 SA=1.0000
+  maxcut_n12_g8 seed=0 YZG=1.0000 CEM=1.0000 SA=1.0000
+  maxcut_n12_g8 seed=1 YZG=1.0000 CEM=1.0000 SA=1.0000
+  maxcut_n12_g8 seed=2 YZG=1.0000 CEM=1.0000 SA=1.0000
+  maxcut_n12_g9 seed=0 YZG=1.0000 CEM=0.9333 SA=1.0000
+  maxcut_n12_g9 seed=1 YZG=1.0000 CEM=1.0000 SA=1.0000
+  maxcut_n12_g9 seed=2 YZG=1.0000 CEM=1.0000 SA=1.0000
+{
+  "uniform": {
+    "mean": 0.9718487394957983,
+    "sem": 0.008864246454162396,
+    "std": 0.04855147738229928,
+    "median": 1.0,
+    "mean_wall": 0.006563163733032221
+  },
+  "sim_anneal": {
+    "mean": 1.0,
+    "sem": 0.0,
+    "std": 0.0,
+    "median": 1.0,
+    "mean_wall": 0.007098987899371423
+  },
+  "greedy_ls": {
+    "mean": 1.0,
+    "sem": 0.0,
+    "std": 0.0,
+    "median": 1.0,
+    "mean_wall": 0.006013751165786137
+  },
+  "parallel_temper": {
+    "mean": 1.0,
+    "sem": 0.0,
+    "std": 0.0,
+    "median": 1.0,
+    "mean_wall": 0.0073343314332305455
+  },
+  "classical_pair": {
+    "mean": 1.0,
+    "sem": 0.0,
+    "std": 0.0,
+    "median": 1.0,
+    "mean_wall": 0.008124767765790845
+  },
+  "cem": {
+    "mean": 0.9732244008714598,
+    "sem": 0.010294465644717561,
+    "std": 0.0563851105
+
+=== MaxCut n=16 ===
+  maxcut_n16_g0 seed=0 YZG=1.0000 CEM=1.0000 SA=1.0000
+  maxcut_n16_g0 seed=1 YZG=1.0000 CEM=0.8889 SA=1.0000
+  maxcut_n16_g0 seed=2 YZG=0.9630 CEM=0.8519 SA=1.0000
+  maxcut_n16_g1 seed=0 YZG=1.0000 CEM=1.0000 SA=1.0000
+  maxcut_n16_g1 seed=1 YZG=1.0000 CEM=1.0000 SA=1.0000
+  maxcut_n16_g1 seed=2 YZG=1.0000 CEM=1.0000 SA=1.0000
+  maxcut_n16_g2 seed=0 YZG=1.0000 CEM=1.0000 SA=1.0000
+  maxcut_n16_g2 seed=1 YZG=1.0000 CEM=0.9600 SA=1.0000
+  maxcut_n16_g2 seed=2 YZG=0.8800 CEM=0.8400 SA=1.0000
+  maxcut_n16_g3 seed=0 YZG=1.0000 CEM=1.0000 SA=1.0000
+  maxcut_n16_g3 seed=1 YZG=1.0000 CEM=1.0000 SA=1.0000
+  maxcut_n16_g3 seed=2 YZG=1.0000 CEM=1.0000 SA=1.0000
+  maxcut_n16_g4 seed=0 YZG=0.9259 CEM=0.9259 SA=1.0000
+  maxcut_n16_g4 seed=1 YZG=1.0000 CEM=1.0000 SA=0.9630
+  maxcut_n16_g4 seed=2 YZG=0.9259 CEM=1.0000 SA=0.9259
+  maxcut_n16_g5 seed=0 YZG=0.9355 CEM=0.9677 SA=1.0000
+  maxcut_n16_g5 seed=1 YZG=0.9677 CEM=0.9355 SA=1.0000
+  maxcut_n16_g5 seed=2 YZG=0.9677 CEM=0.9355 SA=1.0000
+  maxcut_n16_g6 seed=0 YZG=0.9655 CEM=0.9655 SA=0.9655
+  maxcut_n16_g6 seed=1 YZG=1.0000 CEM=0.8966 SA=0.9655
+  maxcut_n16_g6 seed=2 YZG=0.9655 CEM=0.8966 SA=1.0000
+  maxcut_n16_g7 seed=0 YZG=1.0000 CEM=1.0000 SA=1.0000
+  maxcut_n16_g7 seed=1 YZG=1.0000 CEM=0.9600 SA=1.0000
+  maxcut_n16_g7 seed=2 YZG=1.0000 CEM=0.8800 SA=1.0000
+  maxcut_n16_g8 seed=0 YZG=0.9615 CEM=0.9231 SA=0.9615
+  maxcut_n16_g8 seed=1 YZG=1.0000 CEM=0.9615 SA=1.0000
+  maxcut_n16_g8 seed=2 YZG=1.0000 CEM=0.9615 SA=1.0000
+  maxcut_n16_g9 seed=0 YZG=0.9655 CEM=0.9310 SA=1.0000
+  maxcut_n16_g9 seed=1 YZG=0.8966 CEM=0.9655 SA=1.0000
+  maxcut_n16_g9 seed=2 YZG=1.0000 CEM=0.9655 SA=1.0000
+{
+  "uniform": {
+    "mean": 0.9271347249819626,
+    "sem": 0.004881535307868017,
+    "std": 0.026737270033772388,
+    "median": 0.9259259259259259,
+    "mean_wall": 0.007424022399936803
+  },
+  "sim_anneal": {
+    "mean": 0.9927153944395324,
+    "sem": 0.0032384467403336024,
+    "std": 0.017737703309597893,
+    "median": 1.0,
+    "mean_wall": 0.007839321168042564
+  },
+  "greedy_ls": {
+    "mean": 0.9987179487179486,
+    "sem": 0.001282051282051281,
+    "std": 0.007022084070579047,
+    "median": 1.0,
+    "mean_wall": 0.006284176400610401
+  },
+  "parallel_temper": {
+    "mean": 0.9960987654320987,
+    "sem": 0.0021748703694674833,
+    "std": 0.011912255610069354,
+    "median": 1.0,
+    "mean_wall": 0.008299263432369723
+  },
+  "classical_pair": {
+    "mean": 0.9754650931128498,
+    "sem": 0.0
+
+=== MaxCut n=24 ===
+  maxcut_n24_g0 seed=0 YZG=0.9825 CEM=1.0000 SA=1.0000
+  maxcut_n24_g0 seed=1 YZG=0.9298 CEM=0.9474 SA=0.9825
+  maxcut_n24_g0 seed=2 YZG=0.9825 CEM=0.9123 SA=1.0000
+  maxcut_n24_g1 seed=0 YZG=1.0000 CEM=0.8621 SA=1.0000
+  maxcut_n24_g1 seed=1 YZG=1.0000 CEM=0.9828 SA=0.9655
+  maxcut_n24_g1 seed=2 YZG=0.9483 CEM=0.9138 SA=1.0000
+  maxcut_n24_g2 seed=0 YZG=0.9846 CEM=0.9385 SA=0.9692
+  maxcut_n24_g2 seed=1 YZG=1.0000 CEM=0.9692 SA=0.9846
+  maxcut_n24_g2 seed=2 YZG=0.9538 CEM=0.9538 SA=0.9846
+  maxcut_n24_g3 seed=0 YZG=0.9403 CEM=0.9552 SA=0.9851
+  maxcut_n24_g3 seed=1 YZG=0.9701 CEM=0.8955 SA=0.9851
+  maxcut_n24_g3 seed=2 YZG=0.9851 CEM=0.9851 SA=1.0000
+  maxcut_n24_g4 seed=0 YZG=0.9677 CEM=0.9839 SA=1.0000
+  maxcut_n24_g4 seed=1 YZG=1.0000 CEM=0.9839 SA=1.0000
+  maxcut_n24_g4 seed=2 YZG=1.0000 CEM=0.9839 SA=1.0000
+  maxcut_n24_g5 seed=0 YZG=1.0000 CEM=0.9508 SA=0.9836
+  maxcut_n24_g5 seed=1 YZG=0.9836 CEM=1.0000 SA=1.0000
+  maxcut_n24_g5 seed=2 YZG=0.9508 CEM=1.0000 SA=0.9836
+  maxcut_n24_g6 seed=0 YZG=1.0000 CEM=0.9841 SA=1.0000
+  maxcut_n24_g6 seed=1 YZG=0.9365 CEM=0.9524 SA=1.0000
+  maxcut_n24_g6 seed=2 YZG=0.9683 CEM=0.9365 SA=1.0000
+  maxcut_n24_g7 seed=0 YZG=0.9500 CEM=0.9500 SA=0.9833
+  maxcut_n24_g7 seed=1 YZG=0.9333 CEM=0.9333 SA=1.0000
+  maxcut_n24_g7 seed=2 YZG=0.9833 CEM=0.9167 SA=0.9833
+  maxcut_n24_g8 seed=0 YZG=0.9677 CEM=0.9516 SA=0.9839
+  maxcut_n24_g8 seed=1 YZG=0.9839 CEM=0.9839 SA=1.0000
+  maxcut_n24_g8 seed=2 YZG=0.9677 CEM=0.9677 SA=1.0000
+  maxcut_n24_g9 seed=0 YZG=0.9672 CEM=0.9836 SA=0.9508
+  maxcut_n24_g9 seed=1 YZG=1.0000 CEM=0.9508 SA=0.9180
+  maxcut_n24_g9 seed=2 YZG=0.9180 CEM=0.9180 SA=1.0000
+{
+  "uniform": {
+    "mean": 0.901391219243315,
+    "sem": 0.004194006601747766,
+    "std": 0.02297152022102837,
+    "median": 0.9039938556067588,
+    "mean_wall": 0.012273811632864333
+  },
+  "sim_anneal": {
+    "mean": 0.9881062460700719,
+    "sem": 0.0033234066930060736,
+    "std": 0.018203048135230732,
+    "median": 1.0,
+    "mean_wall": 0.013036995733758279
+  },
+  "greedy_ls": {
+    "mean": 0.9973920718985717,
+    "sem": 0.0010838055036504052,
+    "std": 0.005936247222975746,
+    "median": 1.0,
+    "mean_wall": 0.01098379000031855
+  },
+  "parallel_temper": {
+    "mean": 0.9912930774978197,
+    "sem": 0.002456664351484623,
+    "std": 0.013455704815269282,
+    "median": 1.0,
+    "mean_wall": 0.0138114500005031
+  },
+  "classical_pair": {
+    "mean": 0.9456149959393294,
+    "sem": 0.004438
+
+=== MaxCut n=32 ===
+  maxcut_n32_g0 seed=0 YZG=0.9485 CEM=0.9794 SA=0.9794
+  maxcut_n32_g0 seed=1 YZG=0.9794 CEM=0.9381 SA=0.9794
+  maxcut_n32_g0 seed=2 YZG=0.9381 CEM=0.9485 SA=1.0000
+  maxcut_n32_g1 seed=0 YZG=0.9670 CEM=0.9890 SA=1.0000
+  maxcut_n32_g1 seed=1 YZG=0.9451 CEM=0.9451 SA=0.9890
+  maxcut_n32_g1 seed=2 YZG=0.9780 CEM=0.9780 SA=0.9890
+  maxcut_n32_g2 seed=0 YZG=0.9730 CEM=0.9099 SA=1.0000
+  maxcut_n32_g2 seed=1 YZG=0.9820 CEM=0.9459 SA=0.9910
+  maxcut_n32_g2 seed=2 YZG=0.9550 CEM=0.9910 SA=1.0000
+  maxcut_n32_g3 seed=0 YZG=0.9300 CEM=0.9900 SA=0.9800
+  maxcut_n32_g3 seed=1 YZG=0.9700 CEM=0.9300 SA=1.0000
+  maxcut_n32_g3 seed=2 YZG=0.9900 CEM=0.9500 SA=1.0000
+  maxcut_n32_g4 seed=0 YZG=0.9223 CEM=0.9417 SA=1.0000
+  maxcut_n32_g4 seed=1 YZG=0.9126 CEM=0.9320 SA=0.9806
+  maxcut_n32_g4 seed=2 YZG=0.9126 CEM=0.8932 SA=0.9806
+  maxcut_n32_g5 seed=0 YZG=0.9592 CEM=0.9388 SA=1.0000
+  maxcut_n32_g5 seed=1 YZG=0.9796 CEM=1.0000 SA=1.0000
+  maxcut_n32_g5 seed=2 YZG=0.9592 CEM=0.9082 SA=1.0000
+  maxcut_n32_g6 seed=0 YZG=0.9082 CEM=1.0000 SA=0.9286
+  maxcut_n32_g6 seed=1 YZG=0.9286 CEM=0.9490 SA=1.0000
+  maxcut_n32_g6 seed=2 YZG=0.9388 CEM=0.9286 SA=0.9694
+  maxcut_n32_g7 seed=0 YZG=0.9626 CEM=0.9533 SA=0.9907
+  maxcut_n32_g7 seed=1 YZG=0.9907 CEM=0.9533 SA=0.9720
+  maxcut_n32_g7 seed=2 YZG=0.9720 CEM=0.9813 SA=0.9720
+  maxcut_n32_g8 seed=0 YZG=0.9811 CEM=0.9434 SA=1.0000
+  maxcut_n32_g8 seed=1 YZG=0.9717 CEM=1.0000 SA=1.0000
+  maxcut_n32_g8 seed=2 YZG=0.9623 CEM=0.9811 SA=0.9906
+  maxcut_n32_g9 seed=0 YZG=0.9279 CEM=0.9459 SA=0.9730
+  maxcut_n32_g9 seed=1 YZG=0.9459 CEM=0.9820 SA=1.0000
+  maxcut_n32_g9 seed=2 YZG=0.9459 CEM=0.9459 SA=1.0000
+{
+  "uniform": {
+    "mean": 0.8880575599977273,
+    "sem": 0.004828699418294548,
+    "std": 0.026447875948119978,
+    "median": 0.8853189924618496,
+    "mean_wall": 0.017104441566819634
+  },
+  "sim_anneal": {
+    "mean": 0.9888339512596408,
+    "sem": 0.002857683712385472,
+    "std": 0.015652178314886283,
+    "median": 0.9954954954954955,
+    "mean_wall": 0.017826489267948394
+  },
+  "greedy_ls": {
+    "mean": 0.993292187634967,
+    "sem": 0.00163759080298704,
+    "std": 0.008969454227590002,
+    "median": 1.0,
+    "mean_wall": 0.01470122900112377
+  },
+  "parallel_temper": {
+    "mean": 0.9840804263525924,
+    "sem": 0.0024915064620574952,
+    "std": 0.013646542914387794,
+    "median": 0.9854964854964855,
+    "mean_wall": 0.018560536598670296
+  },
+  "classical_pair": {
+    "mean": 0.916938
+
+=== Knapsack n=16 ===
+  knapsack_n16_g0 seed=0 YZG=1.0263 CEM=1.0132 SA=0.6842
+  knapsack_n16_g0 seed=1 YZG=1.0132 CEM=0.9342 SA=0.5395
+  knapsack_n16_g0 seed=2 YZG=1.0263 CEM=0.8684 SA=0.6842
+  knapsack_n16_g1 seed=0 YZG=1.0500 CEM=0.9625 SA=0.8125
+  knapsack_n16_g1 seed=1 YZG=1.0125 CEM=1.0125 SA=0.7625
+  knapsack_n16_g1 seed=2 YZG=1.0125 CEM=1.0250 SA=0.6875
+  knapsack_n16_g2 seed=0 YZG=1.0566 CEM=1.0000 SA=0.5189
+  knapsack_n16_g2 seed=1 YZG=1.0566 CEM=0.9906 SA=0.7547
+  knapsack_n16_g2 seed=2 YZG=1.0377 CEM=0.9717 SA=1.0094
+  knapsack_n16_g3 seed=0 YZG=1.0556 CEM=0.8667 SA=0.6889
+  knapsack_n16_g3 seed=1 YZG=1.0222 CEM=1.0556 SA=0.6667
+  knapsack_n16_g3 seed=2 YZG=0.9667 CEM=1.0000 SA=0.5000
+  knapsack_n16_g4 seed=0 YZG=0.9832 CEM=0.9580 SA=0.7983
+  knapsack_n16_g4 seed=1 YZG=1.0000 CEM=0.8992 SA=0.3193
+  knapsack_n16_g4 seed=2 YZG=1.0000 CEM=0.7563 SA=0.8487
+  knapsack_n16_g5 seed=0 YZG=1.0108 CEM=0.9785 SA=0.9032
+  knapsack_n16_g5 seed=1 YZG=1.0645 CEM=0.9032 SA=0.6237
+  knapsack_n16_g5 seed=2 YZG=1.0753 CEM=1.0215 SA=0.8495
+  knapsack_n16_g6 seed=0 YZG=1.0169 CEM=0.8814 SA=0.4407
+  knapsack_n16_g6 seed=1 YZG=1.0000 CEM=0.8983 SA=0.5932
+  knapsack_n16_g6 seed=2 YZG=1.0169 CEM=0.9407 SA=0.6186
+  knapsack_n16_g7 seed=0 YZG=0.9770 CEM=0.9195 SA=0.7816
+  knapsack_n16_g7 seed=1 YZG=1.0230 CEM=0.9655 SA=0.8276
+  knapsack_n16_g7 seed=2 YZG=1.0345 CEM=0.8966 SA=0.8391
+  knapsack_n16_g8 seed=0 YZG=1.0889 CEM=1.0889 SA=0.6556
+  knapsack_n16_g8 seed=1 YZG=1.0889 CEM=1.0111 SA=0.6333
+  knapsack_n16_g8 seed=2 YZG=1.0889 CEM=1.0889 SA=0.8667
+  knapsack_n16_g9 seed=0 YZG=1.0330 CEM=0.9121 SA=0.6044
+  knapsack_n16_g9 seed=1 YZG=1.0330 CEM=0.9890 SA=0.6484
+  knapsack_n16_g9 seed=2 YZG=1.0330 CEM=0.9341 SA=0.9231
+
+=== Knapsack n=24 ===
+  knapsack_n24_g0 seed=0 YZG=1.0357 CEM=1.0179 SA=1.0089
+  knapsack_n24_g0 seed=1 YZG=0.9911 CEM=1.0179 SA=0.7679
+  knapsack_n24_g0 seed=2 YZG=1.0268 CEM=1.0179 SA=0.9375
+  knapsack_n24_g1 seed=0 YZG=1.0347 CEM=1.0903 SA=0.3958
+  knapsack_n24_g1 seed=1 YZG=1.0278 CEM=1.0069 SA=0.4792
+  knapsack_n24_g1 seed=2 YZG=1.1042 CEM=1.0208 SA=0.6875
+  knapsack_n24_g2 seed=0 YZG=1.0616 CEM=1.0205 SA=0.7466
+  knapsack_n24_g2 seed=1 YZG=1.0685 CEM=0.9521 SA=0.7466
+  knapsack_n24_g2 seed=2 YZG=1.0616 CEM=1.0479 SA=0.8014
+  knapsack_n24_g3 seed=0 YZG=0.9879 CEM=0.9939 SA=0.6848
+  knapsack_n24_g3 seed=1 YZG=1.0242 CEM=0.9394 SA=0.6727
+  knapsack_n24_g3 seed=2 YZG=1.0121 CEM=1.0545 SA=0.8485
+  knapsack_n24_g4 seed=0 YZG=1.0000 CEM=0.9618 SA=0.7176
+  knapsack_n24_g4 seed=1 YZG=1.0076 CEM=0.8931 SA=0.6412
+  knapsack_n24_g4 seed=2 YZG=1.0000 CEM=0.9847 SA=0.6336
+  knapsack_n24_g5 seed=0 YZG=1.0063 CEM=0.9497 SA=0.4340
+  knapsack_n24_g5 seed=1 YZG=0.9686 CEM=0.7987 SA=0.5723
+  knapsack_n24_g5 seed=2 YZG=0.9434 CEM=0.9245 SA=0.6667
+  knapsack_n24_g6 seed=0 YZG=1.0000 CEM=1.0056 SA=0.5111
+  knapsack_n24_g6 seed=1 YZG=0.9889 CEM=1.0000 SA=0.8278
+  knapsack_n24_g6 seed=2 YZG=1.0333 CEM=1.0167 SA=0.5833
+  knapsack_n24_g7 seed=0 YZG=1.0339 CEM=1.0565 SA=0.7797
+  knapsack_n24_g7 seed=1 YZG=1.0452 CEM=1.0565 SA=0.8870
+  knapsack_n24_g7 seed=2 YZG=1.0452 CEM=1.0508 SA=0.7797
+  knapsack_n24_g8 seed=0 YZG=1.0748 CEM=1.0612 SA=0.7415
+  knapsack_n24_g8 seed=1 YZG=1.0272 CEM=1.0340 SA=0.6735
+  knapsack_n24_g8 seed=2 YZG=1.1497 CEM=1.1293 SA=0.6735
+  knapsack_n24_g9 seed=0 YZG=1.0082 CEM=0.8934 SA=0.8115
+  knapsack_n24_g9 seed=1 YZG=1.0328 CEM=0.9918 SA=0.7131
+  knapsack_n24_g9 seed=2 YZG=1.0246 CEM=1.0164 SA=0.6475
+
+=== QUBO n=16 ===
+  qubo_n16_g0 seed=0 YZG=1.0000 CEM=0.8956 SA=1.0000
+  qubo_n16_g0 seed=1 YZG=1.0000 CEM=0.9706 SA=1.0000
+  qubo_n16_g0 seed=2 YZG=1.0000 CEM=1.0000 SA=1.0000
+  qubo_n16_g1 seed=0 YZG=1.0000 CEM=1.0000 SA=1.0000
+  qubo_n16_g1 seed=1 YZG=1.0000 CEM=0.8096 SA=1.0000
+  qubo_n16_g1 seed=2 YZG=1.0000 CEM=1.0000 SA=1.0000
+  qubo_n16_g2 seed=0 YZG=0.9835 CEM=0.9835 SA=0.9835
+  qubo_n16_g2 seed=1 YZG=0.9835 CEM=0.9835 SA=0.9835
+  qubo_n16_g2 seed=2 YZG=1.0000 CEM=0.9323 SA=1.0000
+  qubo_n16_g3 seed=0 YZG=1.0000 CEM=0.9028 SA=1.0000
+  qubo_n16_g3 seed=1 YZG=1.0000 CEM=0.8258 SA=1.0000
+  qubo_n16_g3 seed=2 YZG=1.0000 CEM=0.8744 SA=1.0000
+  qubo_n16_g4 seed=0 YZG=1.0000 CEM=1.0000 SA=1.0000
+  qubo_n16_g4 seed=1 YZG=1.0000 CEM=1.0000 SA=1.0000
+  qubo_n16_g4 seed=2 YZG=1.0000 CEM=1.0000 SA=1.0000
+  qubo_n16_g5 seed=0 YZG=1.0000 CEM=0.9243 SA=1.0000
+  qubo_n16_g5 seed=1 YZG=0.9717 CEM=0.9717 SA=0.9717
+  qubo_n16_g5 seed=2 YZG=1.0000 CEM=0.9187 SA=1.0000
+  qubo_n16_g6 seed=0 YZG=1.0000 CEM=1.0000 SA=1.0000
+  qubo_n16_g6 seed=1 YZG=1.0000 CEM=1.0000 SA=1.0000
+  qubo_n16_g6 seed=2 YZG=1.0000 CEM=1.0000 SA=1.0000
+  qubo_n16_g7 seed=0 YZG=0.9952 CEM=0.8324 SA=0.9623
+  qubo_n16_g7 seed=1 YZG=0.9467 CEM=0.9244 SA=0.9780
+  qubo_n16_g7 seed=2 YZG=0.9467 CEM=0.8551 SA=0.9780
+  qubo_n16_g8 seed=0 YZG=1.0000 CEM=1.0000 SA=1.0000
+  qubo_n16_g8 seed=1 YZG=1.0000 CEM=1.0000 SA=1.0000
+  qubo_n16_g8 seed=2 YZG=1.0000 CEM=0.9589 SA=1.0000
+  qubo_n16_g9 seed=0 YZG=1.0000 CEM=0.9699 SA=1.0000
+  qubo_n16_g9 seed=1 YZG=1.0000 CEM=1.0000 SA=1.0000
+  qubo_n16_g9 seed=2 YZG=1.0000 CEM=0.9259 SA=1.0000
+
+=== QUBO n=24 ===
+  qubo_n24_g0 seed=0 YZG=1.0000 CEM=0.8091 SA=1.0000
+  qubo_n24_g0 seed=1 YZG=0.9313 CEM=0.9313 SA=0.9313
+  qubo_n24_g0 seed=2 YZG=0.9900 CEM=0.8935 SA=1.0000
+  qubo_n24_g1 seed=0 YZG=1.0000 CEM=0.9996 SA=1.0000
+  qubo_n24_g1 seed=1 YZG=1.0000 CEM=0.9437 SA=1.0000
+  qubo_n24_g1 seed=2 YZG=1.0000 CEM=0.7240 SA=1.0000
+  qubo_n24_g2 seed=0 YZG=0.9465 CEM=0.7672 SA=1.0000
+  qubo_n24_g2 seed=1 YZG=0.9992 CEM=0.8868 SA=1.0000
+  qubo_n24_g2 seed=2 YZG=0.9559 CEM=0.9307 SA=0.8353
+  qubo_n24_g3 seed=0 YZG=0.9816 CEM=1.0000 SA=0.9977
+  qubo_n24_g3 seed=1 YZG=0.9842 CEM=1.0000 SA=1.0000
+  qubo_n24_g3 seed=2 YZG=0.9800 CEM=0.8750 SA=0.8791
+  qubo_n24_g4 seed=0 YZG=0.9466 CEM=0.8648 SA=0.9467
+  qubo_n24_g4 seed=1 YZG=0.8603 CEM=0.9629 SA=0.9629
+  qubo_n24_g4 seed=2 YZG=0.9439 CEM=0.8649 SA=0.9426
+  qubo_n24_g5 seed=0 YZG=0.9558 CEM=0.8799 SA=0.9186
+  qubo_n24_g5 seed=1 YZG=0.9289 CEM=0.8938 SA=1.0000
+  qubo_n24_g5 seed=2 YZG=0.8839 CEM=0.8402 SA=1.0000
+  qubo_n24_g6 seed=0 YZG=1.0000 CEM=1.0000 SA=1.0000
+  qubo_n24_g6 seed=1 YZG=1.0000 CEM=1.0000 SA=1.0000
+  qubo_n24_g6 seed=2 YZG=1.0000 CEM=0.9786 SA=1.0000
+  qubo_n24_g7 seed=0 YZG=0.9884 CEM=0.9069 SA=1.0000
+  qubo_n24_g7 seed=1 YZG=1.0000 CEM=1.0000 SA=1.0000
+  qubo_n24_g7 seed=2 YZG=1.0000 CEM=1.0000 SA=0.9884
+  qubo_n24_g8 seed=0 YZG=0.9813 CEM=0.9052 SA=1.0000
+  qubo_n24_g8 seed=1 YZG=0.9566 CEM=0.9417 SA=1.0000
+  qubo_n24_g8 seed=2 YZG=0.9704 CEM=0.9697 SA=0.9708
+  qubo_n24_g9 seed=0 YZG=0.9710 CEM=0.9934 SA=0.9934
+  qubo_n24_g9 seed=1 YZG=1.0000 CEM=0.9157 SA=1.0000
+  qubo_n24_g9 seed=2 YZG=0.9934 CEM=0.9934 SA=0.9934
+
+Done in 95.3s
+Pooled win_primary: False
+Pooled yzg_beats_cem: True

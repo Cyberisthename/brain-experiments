@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "messages": [
+    "PASS rindler \u03ba=0.5: S_exact=0.1552 S_meas=0.1431 |dS|=0.0121",
+    "PASS rindler \u03ba=1.0: S_exact=0.1552 S_meas=0.1434 |dS|=0.0117",
+    "PASS rindler \u03ba=2.0: S_exact=0.1552 S_meas=0.1573 |dS|=0.0022",
+    "PASS flat \u03ba=None: S_exact=0.4133 S_meas=0.3936 |dS|=0.0197"
+  ],
+  "abs_tol": 0.05,
+  "rel_tol": 0.05,
+  "ideal_shots": 8192,
+  "timestamp_et": "2026-11-05T13:28:28.499859-05:00"
+}

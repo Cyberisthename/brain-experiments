@@ -1,0 +1,3165 @@
+{
+  "u001": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "Who wrote Dracula?"
+      },
+      "validator": null,
+      "latency_ms": 0.511862977873534
+    },
+    "A2": {
+      "plan": {
+        "act": "answer",
+        "answer": "Bram Stoker",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "Who wrote Dracula?",
+        "slot": "author of dracula",
+        "task": "direct"
+      },
+      "validator": null,
+      "latency_ms": 29.214401001809165
+    },
+    "A3": {
+      "plan": {
+        "act": "answer",
+        "answer": "Bram Stoker",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "Who wrote Dracula?",
+        "slot": "author of dracula",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 32.360637007514015
+    },
+    "A4": {
+      "plan": {
+        "act": "answer",
+        "answer": "Bram Stoker",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "Who wrote Dracula?",
+        "slot": "author of dracula",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "unique_licensed",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": false
+      },
+      "latency_ms": 32.82178801600821
+    }
+  },
+  "u002": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "What is the capital of France?"
+      },
+      "validator": null,
+      "latency_ms": 0.5462699919007719
+    },
+    "A2": {
+      "plan": {
+        "act": "answer",
+        "answer": "Paris",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "What is the capital of France?",
+        "slot": "capital of france",
+        "task": "direct"
+      },
+      "validator": null,
+      "latency_ms": 29.166660009650514
+    },
+    "A3": {
+      "plan": {
+        "act": "answer",
+        "answer": "Paris",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "What is the capital of France?",
+        "slot": "capital of france",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 30.38985698367469
+    },
+    "A4": {
+      "plan": {
+        "act": "answer",
+        "answer": "Paris",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "What is the capital of France?",
+        "slot": "capital of france",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "unique_licensed",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": false
+      },
+      "latency_ms": 29.272342013427988
+    }
+  },
+  "u003": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "Who invented the MARLOWE algorithm?"
+      },
+      "validator": null,
+      "latency_ms": 0.36747902049683034
+    },
+    "A2": {
+      "plan": {
+        "act": "answer",
+        "answer": "Eli Navarro",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "Who invented the MARLOWE algorithm?",
+        "slot": "inventor of marlowe algorithm",
+        "task": "direct"
+      },
+      "validator": null,
+      "latency_ms": 28.626932995393872
+    },
+    "A3": {
+      "plan": {
+        "act": "answer",
+        "answer": "Eli Navarro",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "Who invented the MARLOWE algorithm?",
+        "slot": "inventor of marlowe algorithm",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 31.019804999232292
+    },
+    "A4": {
+      "plan": {
+        "act": "answer",
+        "answer": "Eli Navarro",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "Who invented the MARLOWE algorithm?",
+        "slot": "inventor of marlowe algorithm",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "unique_licensed",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": false
+      },
+      "latency_ms": 32.04014399670996
+    }
+  },
+  "u004": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "What is the capital of Zorblax?"
+      },
+      "validator": null,
+      "latency_ms": 0.5394809995777905
+    },
+    "A2": {
+      "plan": {
+        "act": "answer",
+        "answer": "Quendara",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "What is the capital of Zorblax?",
+        "slot": "capital of zorblax",
+        "task": "direct"
+      },
+      "validator": null,
+      "latency_ms": 28.858681995188817
+    },
+    "A3": {
+      "plan": {
+        "act": "answer",
+        "answer": "Quendara",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "What is the capital of Zorblax?",
+        "slot": "capital of zorblax",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 31.00197098683566
+    },
+    "A4": {
+      "plan": {
+        "act": "answer",
+        "answer": "Quendara",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "What is the capital of Zorblax?",
+        "slot": "capital of zorblax",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "unique_licensed",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": false
+      },
+      "latency_ms": 31.53693801141344
+    }
+  },
+  "u005": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "Who is the CEO of Helixwind?"
+      },
+      "validator": null,
+      "latency_ms": 0.5162410088814795
+    },
+    "A2": {
+      "plan": {
+        "act": "answer",
+        "answer": "Priya Dunn",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "Who is the CEO of Helixwind?",
+        "slot": "ceo of helixwind",
+        "task": "direct"
+      },
+      "validator": null,
+      "latency_ms": 29.32473400142044
+    },
+    "A3": {
+      "plan": {
+        "act": "answer",
+        "answer": "Priya Dunn",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "Who is the CEO of Helixwind?",
+        "slot": "ceo of helixwind",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 38.316104997647926
+    },
+    "A4": {
+      "plan": {
+        "act": "answer",
+        "answer": "Priya Dunn",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "Who is the CEO of Helixwind?",
+        "slot": "ceo of helixwind",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "unique_licensed",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": false
+      },
+      "latency_ms": 32.80328700202517
+    }
+  },
+  "u006": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "What does neuron mean?"
+      },
+      "validator": null,
+      "latency_ms": 0.2996420080307871
+    },
+    "A2": {
+      "plan": {
+        "act": "answer",
+        "answer": "a cell that is specialized to conduct nerve impulses",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "What does neuron mean?",
+        "slot": "definition of neuron",
+        "task": "direct"
+      },
+      "validator": null,
+      "latency_ms": 29.20444298069924
+    },
+    "A3": {
+      "plan": {
+        "act": "answer",
+        "answer": "a cell that is specialized to conduct nerve impulses",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "What does neuron mean?",
+        "slot": "definition of neuron",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 31.890542013570666
+    },
+    "A4": {
+      "plan": {
+        "act": "answer",
+        "answer": "a cell that is specialized to conduct nerve impulses",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "What does neuron mean?",
+        "slot": "definition of neuron",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "unique_licensed",
+        "active": [
+          "interp_def_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": false
+      },
+      "latency_ms": 32.269163988530636
+    }
+  },
+  "u007": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "What does photosynthesis mean?"
+      },
+      "validator": null,
+      "latency_ms": 0.2688719832804054
+    },
+    "A2": {
+      "plan": {
+        "act": "answer",
+        "answer": "synthesis of compounds with the aid of radiant energy (especially in plants)",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "What does photosynthesis mean?",
+        "slot": "definition of photosynthesis",
+        "task": "direct"
+      },
+      "validator": null,
+      "latency_ms": 28.84556699427776
+    },
+    "A3": {
+      "plan": {
+        "act": "answer",
+        "answer": "synthesis of compounds with the aid of radiant energy (especially in plants)",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "What does photosynthesis mean?",
+        "slot": "definition of photosynthesis",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 30.216791987186298
+    },
+    "A4": {
+      "plan": {
+        "act": "answer",
+        "answer": "synthesis of compounds with the aid of radiant energy (especially in plants)",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "What does photosynthesis mean?",
+        "slot": "definition of photosynthesis",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "unique_licensed",
+        "active": [
+          "interp_def_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": false
+      },
+      "latency_ms": 32.455603999551386
+    }
+  },
+  "u008": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "What does synapse mean?"
+      },
+      "validator": null,
+      "latency_ms": 0.2552230143919587
+    },
+    "A2": {
+      "plan": {
+        "act": "answer",
+        "answer": "the junction between two neurons (axon-to-dendrite) or between a neuron and a muscle",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "What does synapse mean?",
+        "slot": "definition of synapse",
+        "task": "direct"
+      },
+      "validator": null,
+      "latency_ms": 29.13515700493008
+    },
+    "A3": {
+      "plan": {
+        "act": "answer",
+        "answer": "the junction between two neurons (axon-to-dendrite) or between a neuron and a muscle",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "What does synapse mean?",
+        "slot": "definition of synapse",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 30.666332982946187
+    },
+    "A4": {
+      "plan": {
+        "act": "answer",
+        "answer": "the junction between two neurons (axon-to-dendrite) or between a neuron and a muscle",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "What does synapse mean?",
+        "slot": "definition of synapse",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "unique_licensed",
+        "active": [
+          "interp_def_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": false
+      },
+      "latency_ms": 30.266174988355488
+    }
+  },
+  "u009": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "Did Jane Austen write both Pride and Prejudice and Sense and Sensibility?"
+      },
+      "validator": null,
+      "latency_ms": 0.48864400014281273
+    },
+    "A2": {
+      "plan": {
+        "act": "answer",
+        "answer": "yes",
+        "confidence": 1.0,
+        "clarify_target": null,
+        "rationale": "hsr:same author both works+yes_map"
+      },
+      "handoff_query": {
+        "text": "Did Jane Austen write both Pride and Prejudice and Sense and Sensibility?",
+        "task": "same_author_both",
+        "work_a": "pride and prejudice",
+        "work_b": "sense and sensibility"
+      },
+      "validator": null,
+      "latency_ms": 30.315537995193154
+    },
+    "A3": {
+      "plan": {
+        "act": "answer",
+        "answer": "yes",
+        "confidence": 1.0,
+        "clarify_target": null,
+        "rationale": "hsr:same author both works+yes_map"
+      },
+      "handoff_query": {
+        "text": "Did Jane Austen write both Pride and Prejudice and Sense and Sensibility?",
+        "task": "same_author_both",
+        "work_a": "pride and prejudice",
+        "work_b": "sense and sensibility"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 36.047191999386996
+    },
+    "A4": {
+      "plan": {
+        "act": "answer",
+        "answer": "yes",
+        "confidence": 1.0,
+        "clarify_target": null,
+        "rationale": "hsr:same author both works+yes_map"
+      },
+      "handoff_query": {
+        "text": "Did Jane Austen write both Pride and Prejudice and Sense and Sensibility?",
+        "task": "same_author_both",
+        "work_a": "pride and prejudice",
+        "work_b": "sense and sensibility"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "unique_licensed",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": false
+      },
+      "latency_ms": 34.192472987342626
+    }
+  },
+  "u010": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "How many of the stored novels are credited to Charles Dickens?"
+      },
+      "validator": null,
+      "latency_ms": 0.6509879895020276
+    },
+    "A2": {
+      "plan": {
+        "act": "answer",
+        "answer": "2",
+        "confidence": 1.0,
+        "clarify_target": null,
+        "rationale": "count_works_by_author"
+      },
+      "handoff_query": {
+        "text": "How many of the stored novels are credited to Charles Dickens?",
+        "author": "Charles Dickens"
+      },
+      "validator": null,
+      "latency_ms": 29.78953401907347
+    },
+    "A3": {
+      "plan": {
+        "act": "answer",
+        "answer": "2",
+        "confidence": 1.0,
+        "clarify_target": null,
+        "rationale": "count_works_by_author"
+      },
+      "handoff_query": {
+        "text": "How many of the stored novels are credited to Charles Dickens?",
+        "author": "Charles Dickens"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 33.05967498454265
+    },
+    "A4": {
+      "plan": {
+        "act": "answer",
+        "answer": "2",
+        "confidence": 1.0,
+        "clarify_target": null,
+        "rationale": "count_works_by_author"
+      },
+      "handoff_query": {
+        "text": "How many of the stored novels are credited to Charles Dickens?",
+        "author": "Charles Dickens"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "unique_licensed",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": false
+      },
+      "latency_ms": 32.3473270109389
+    }
+  },
+  "u012": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "Was NEURON-4 E-auto's confident-wrong rate lower than exact search?"
+      },
+      "validator": null,
+      "latency_ms": 0.5615820118691772
+    },
+    "A2": {
+      "plan": {
+        "act": "answer",
+        "answer": "yes",
+        "confidence": 0.9,
+        "clarify_target": null,
+        "rationale": "hsr:yes/no greater"
+      },
+      "handoff_query": {
+        "text": "Was NEURON-4 E-auto's confident-wrong rate lower than exact search?",
+        "task": "yes_no_greater",
+        "slot_a": "exact search confident-wrong",
+        "slot_b": "e-auto confident-wrong",
+        "label_a": "exact search",
+        "label_b": "E-auto"
+      },
+      "validator": null,
+      "latency_ms": 29.86745399539359
+    },
+    "A3": {
+      "plan": {
+        "act": "answer",
+        "answer": "yes",
+        "confidence": 0.9,
+        "clarify_target": null,
+        "rationale": "hsr:yes/no greater"
+      },
+      "handoff_query": {
+        "text": "Was NEURON-4 E-auto's confident-wrong rate lower than exact search?",
+        "task": "yes_no_greater",
+        "slot_a": "exact search confident-wrong",
+        "slot_b": "e-auto confident-wrong",
+        "label_a": "exact search",
+        "label_b": "E-auto"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 32.86957202362828
+    },
+    "A4": {
+      "plan": {
+        "act": "answer",
+        "answer": "yes",
+        "confidence": 0.9,
+        "clarify_target": null,
+        "rationale": "hsr:yes/no greater"
+      },
+      "handoff_query": {
+        "text": "Was NEURON-4 E-auto's confident-wrong rate lower than exact search?",
+        "task": "yes_no_greater",
+        "slot_a": "exact search confident-wrong",
+        "slot_b": "e-auto confident-wrong",
+        "label_a": "exact search",
+        "label_b": "E-auto"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "unique_licensed",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": false
+      },
+      "latency_ms": 32.66411699587479
+    }
+  },
+  "u013": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "On the 30-question training-free chat eval, was pack-routed hybrid more accurate than CAD?"
+      },
+      "validator": null,
+      "latency_ms": 0.6635799945797771
+    },
+    "A2": {
+      "plan": {
+        "act": "answer",
+        "answer": "yes",
+        "confidence": 0.9,
+        "clarify_target": null,
+        "rationale": "hsr:yes/no greater"
+      },
+      "handoff_query": {
+        "text": "On the 30-question training-free chat eval, was pack-routed hybrid more accurate than CAD?",
+        "task": "yes_no_greater",
+        "slot_a": "pack-routed hybrid scored",
+        "slot_b": "cad scored",
+        "label_a": "hybrid",
+        "label_b": "CAD"
+      },
+      "validator": null,
+      "latency_ms": 31.109576986636966
+    },
+    "A3": {
+      "plan": {
+        "act": "answer",
+        "answer": "yes",
+        "confidence": 0.9,
+        "clarify_target": null,
+        "rationale": "hsr:yes/no greater"
+      },
+      "handoff_query": {
+        "text": "On the 30-question training-free chat eval, was pack-routed hybrid more accurate than CAD?",
+        "task": "yes_no_greater",
+        "slot_a": "pack-routed hybrid scored",
+        "slot_b": "cad scored",
+        "label_a": "hybrid",
+        "label_b": "CAD"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 33.72868100996129
+    },
+    "A4": {
+      "plan": {
+        "act": "answer",
+        "answer": "yes",
+        "confidence": 0.9,
+        "clarify_target": null,
+        "rationale": "hsr:yes/no greater"
+      },
+      "handoff_query": {
+        "text": "On the 30-question training-free chat eval, was pack-routed hybrid more accurate than CAD?",
+        "task": "yes_no_greater",
+        "slot_a": "pack-routed hybrid scored",
+        "slot_b": "cad scored",
+        "label_a": "hybrid",
+        "label_b": "CAD"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "unique_licensed",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": false
+      },
+      "latency_ms": 34.800230991095304
+    }
+  },
+  "u014": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "Did Mark Twain write both Adventures of Huckleberry Finn and The Adventures of Tom Sawyer?"
+      },
+      "validator": null,
+      "latency_ms": 0.6949150119908154
+    },
+    "A2": {
+      "plan": {
+        "act": "answer",
+        "answer": "yes",
+        "confidence": 1.0,
+        "clarify_target": null,
+        "rationale": "hsr:same author both works+yes_map"
+      },
+      "handoff_query": {
+        "text": "Did Mark Twain write both Adventures of Huckleberry Finn and The Adventures of Tom Sawyer?",
+        "task": "same_author_both",
+        "work_a": "adventures of huckleberry finn",
+        "work_b": "the adventures of tom sawyer, complete"
+      },
+      "validator": null,
+      "latency_ms": 30.8903880068101
+    },
+    "A3": {
+      "plan": {
+        "act": "answer",
+        "answer": "yes",
+        "confidence": 1.0,
+        "clarify_target": null,
+        "rationale": "hsr:same author both works+yes_map"
+      },
+      "handoff_query": {
+        "text": "Did Mark Twain write both Adventures of Huckleberry Finn and The Adventures of Tom Sawyer?",
+        "task": "same_author_both",
+        "work_a": "adventures of huckleberry finn",
+        "work_b": "the adventures of tom sawyer, complete"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 33.06012900429778
+    },
+    "A4": {
+      "plan": {
+        "act": "answer",
+        "answer": "yes",
+        "confidence": 1.0,
+        "clarify_target": null,
+        "rationale": "hsr:same author both works+yes_map"
+      },
+      "handoff_query": {
+        "text": "Did Mark Twain write both Adventures of Huckleberry Finn and The Adventures of Tom Sawyer?",
+        "task": "same_author_both",
+        "work_a": "adventures of huckleberry finn",
+        "work_b": "the adventures of tom sawyer, complete"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "unique_licensed",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": false
+      },
+      "latency_ms": 33.769016998121515
+    }
+  },
+  "u016": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "The author of Pride and Prejudice also wrote which other stored novel?"
+      },
+      "validator": null,
+      "latency_ms": 0.628641020739451
+    },
+    "A2": {
+      "plan": {
+        "act": "answer",
+        "answer": "sense and sensibility",
+        "confidence": 0.95,
+        "clarify_target": null,
+        "rationale": "hsr:other work via author bridge"
+      },
+      "handoff_query": {
+        "text": "The author of Pride and Prejudice also wrote which other stored novel?",
+        "task": "other_work",
+        "work": "pride and prejudice"
+      },
+      "validator": null,
+      "latency_ms": 30.16976299113594
+    },
+    "A3": {
+      "plan": {
+        "act": "answer",
+        "answer": "sense and sensibility",
+        "confidence": 0.95,
+        "clarify_target": null,
+        "rationale": "hsr:other work via author bridge"
+      },
+      "handoff_query": {
+        "text": "The author of Pride and Prejudice also wrote which other stored novel?",
+        "task": "other_work",
+        "work": "pride and prejudice"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 32.33552697929554
+    },
+    "A4": {
+      "plan": {
+        "act": "answer",
+        "answer": "sense and sensibility",
+        "confidence": 0.95,
+        "clarify_target": null,
+        "rationale": "hsr:other work via author bridge"
+      },
+      "handoff_query": {
+        "text": "The author of Pride and Prejudice also wrote which other stored novel?",
+        "task": "other_work",
+        "work": "pride and prejudice"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "unique_licensed",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": false
+      },
+      "latency_ms": 31.513239024206996
+    }
+  },
+  "u017": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "The author of A Tale of Two Cities also wrote which other stored novel?"
+      },
+      "validator": null,
+      "latency_ms": 0.6852670048829168
+    },
+    "A2": {
+      "plan": {
+        "act": "answer",
+        "answer": "great expectations",
+        "confidence": 0.95,
+        "clarify_target": null,
+        "rationale": "hsr:other work via author bridge"
+      },
+      "handoff_query": {
+        "text": "The author of A Tale of Two Cities also wrote which other stored novel?",
+        "task": "other_work",
+        "work": "a tale of two cities"
+      },
+      "validator": null,
+      "latency_ms": 29.959181003505364
+    },
+    "A3": {
+      "plan": {
+        "act": "answer",
+        "answer": "great expectations",
+        "confidence": 0.95,
+        "clarify_target": null,
+        "rationale": "hsr:other work via author bridge"
+      },
+      "handoff_query": {
+        "text": "The author of A Tale of Two Cities also wrote which other stored novel?",
+        "task": "other_work",
+        "work": "a tale of two cities"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 32.425017008790746
+    },
+    "A4": {
+      "plan": {
+        "act": "answer",
+        "answer": "great expectations",
+        "confidence": 0.95,
+        "clarify_target": null,
+        "rationale": "hsr:other work via author bridge"
+      },
+      "handoff_query": {
+        "text": "The author of A Tale of Two Cities also wrote which other stored novel?",
+        "task": "other_work",
+        "work": "a tale of two cities"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "unique_licensed",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": false
+      },
+      "latency_ms": 32.37501299008727
+    }
+  },
+  "u018": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "The author of Crime and Punishment also wrote which other stored book?"
+      },
+      "validator": null,
+      "latency_ms": 0.6065689958631992
+    },
+    "A2": {
+      "plan": {
+        "act": "answer",
+        "answer": "the brothers karamazov",
+        "confidence": 0.95,
+        "clarify_target": null,
+        "rationale": "hsr:other work via author bridge"
+      },
+      "handoff_query": {
+        "text": "The author of Crime and Punishment also wrote which other stored book?",
+        "task": "other_work",
+        "work": "crime and punishment"
+      },
+      "validator": null,
+      "latency_ms": 29.146346991183236
+    },
+    "A3": {
+      "plan": {
+        "act": "answer",
+        "answer": "the brothers karamazov",
+        "confidence": 0.95,
+        "clarify_target": null,
+        "rationale": "hsr:other work via author bridge"
+      },
+      "handoff_query": {
+        "text": "The author of Crime and Punishment also wrote which other stored book?",
+        "task": "other_work",
+        "work": "crime and punishment"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 32.27899700868875
+    },
+    "A4": {
+      "plan": {
+        "act": "answer",
+        "answer": "the brothers karamazov",
+        "confidence": 0.95,
+        "clarify_target": null,
+        "rationale": "hsr:other work via author bridge"
+      },
+      "handoff_query": {
+        "text": "The author of Crime and Punishment also wrote which other stored book?",
+        "task": "other_work",
+        "work": "crime and punishment"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "unique_licensed",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": false
+      },
+      "latency_ms": 30.983255011960864
+    }
+  },
+  "u019": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "The author of Adventures of Huckleberry Finn also wrote which other stored novel?"
+      },
+      "validator": null,
+      "latency_ms": 0.6048610084690154
+    },
+    "A2": {
+      "plan": {
+        "act": "answer",
+        "answer": "the adventures of tom sawyer, complete",
+        "confidence": 0.95,
+        "clarify_target": null,
+        "rationale": "hsr:other work via author bridge"
+      },
+      "handoff_query": {
+        "text": "The author of Adventures of Huckleberry Finn also wrote which other stored novel?",
+        "task": "other_work",
+        "work": "adventures of huckleberry finn"
+      },
+      "validator": null,
+      "latency_ms": 28.413802006980404
+    },
+    "A3": {
+      "plan": {
+        "act": "answer",
+        "answer": "the adventures of tom sawyer, complete",
+        "confidence": 0.95,
+        "clarify_target": null,
+        "rationale": "hsr:other work via author bridge"
+      },
+      "handoff_query": {
+        "text": "The author of Adventures of Huckleberry Finn also wrote which other stored novel?",
+        "task": "other_work",
+        "work": "adventures of huckleberry finn"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 30.733670020708814
+    },
+    "A4": {
+      "plan": {
+        "act": "answer",
+        "answer": "the adventures of tom sawyer, complete",
+        "confidence": 0.95,
+        "clarify_target": null,
+        "rationale": "hsr:other work via author bridge"
+      },
+      "handoff_query": {
+        "text": "The author of Adventures of Huckleberry Finn also wrote which other stored novel?",
+        "task": "other_work",
+        "work": "adventures of huckleberry finn"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "unique_licensed",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": false
+      },
+      "latency_ms": 31.74955098074861
+    }
+  },
+  "u020": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "What does capital mean?"
+      },
+      "validator": null,
+      "latency_ms": 0.22756599355489016
+    },
+    "A2": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null,
+        "rationale": "hsr no viable hypothesis"
+      },
+      "handoff_query": {
+        "text": "What does capital mean?",
+        "slot": "definition of capital",
+        "task": "direct"
+      },
+      "validator": null,
+      "latency_ms": 29.070236021652818
+    },
+    "A3": {
+      "plan": {
+        "act": "answer",
+        "answer": "assets available for use in the production of further assets",
+        "confidence": 0.9,
+        "clarify_target": null,
+        "rationale": "sm_unique_definition"
+      },
+      "handoff_query": {
+        "text": "What does capital mean?",
+        "slot": "definition of capital",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 31.101154978387058
+    },
+    "A4": {
+      "plan": {
+        "act": "clarify",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": "which sense: assets available for use in the production of further assets; capital; wealth in the form of money or property owned by a person or; a seat of government",
+        "rationale": "rival_interpretations"
+      },
+      "handoff_query": {},
+      "validator": {
+        "outcome": "clarify",
+        "reason": "rival_interpretations",
+        "active": [
+          "interp_sense_0",
+          "interp_sense_1",
+          "interp_sense_2"
+        ],
+        "clarify_target": "which sense: assets available for use in the production of further assets; capital; wealth in the form of money or property owned by a person or; a seat of government",
+        "forced_unique": false
+      },
+      "latency_ms": 29.48546499828808
+    }
+  },
+  "u021": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "What does gravity mean?"
+      },
+      "validator": null,
+      "latency_ms": 0.32504802220501006
+    },
+    "A2": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null,
+        "rationale": "hsr no viable hypothesis"
+      },
+      "handoff_query": {
+        "text": "What does gravity mean?",
+        "slot": "definition of gravity",
+        "task": "direct"
+      },
+      "validator": null,
+      "latency_ms": 29.073070007143542
+    },
+    "A3": {
+      "plan": {
+        "act": "answer",
+        "answer": "(physics) the force of attraction between all masses in the universe; especially the attraction of the earth's mass for bodies near its surface; ; ; --Albert Einstein",
+        "confidence": 0.9,
+        "clarify_target": null,
+        "rationale": "sm_unique_definition"
+      },
+      "handoff_query": {
+        "text": "What does gravity mean?",
+        "slot": "definition of gravity",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 32.9613350040745
+    },
+    "A4": {
+      "plan": {
+        "act": "clarify",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": "which sense: (physics) the force of attraction between all masses in the ; gravity; a manner that is serious and solemn; a solemn and dignified feeling",
+        "rationale": "rival_interpretations"
+      },
+      "handoff_query": {},
+      "validator": {
+        "outcome": "clarify",
+        "reason": "rival_interpretations",
+        "active": [
+          "interp_sense_0",
+          "interp_sense_1",
+          "interp_sense_2"
+        ],
+        "clarify_target": "which sense: (physics) the force of attraction between all masses in the ; gravity; a manner that is serious and solemn; a solemn and dignified feeling",
+        "forced_unique": false
+      },
+      "latency_ms": 31.148384005064145
+    }
+  },
+  "u022": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "What does hypothesis mean?"
+      },
+      "validator": null,
+      "latency_ms": 0.2922130224760622
+    },
+    "A2": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null,
+        "rationale": "hsr no viable hypothesis"
+      },
+      "handoff_query": {
+        "text": "What does hypothesis mean?",
+        "slot": "definition of hypothesis",
+        "task": "direct"
+      },
+      "validator": null,
+      "latency_ms": 28.140384994912893
+    },
+    "A3": {
+      "plan": {
+        "act": "answer",
+        "answer": "a proposal intended to explain certain facts or observations",
+        "confidence": 0.9,
+        "clarify_target": null,
+        "rationale": "sm_unique_definition"
+      },
+      "handoff_query": {
+        "text": "What does hypothesis mean?",
+        "slot": "definition of hypothesis",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 31.548661005217582
+    },
+    "A4": {
+      "plan": {
+        "act": "clarify",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": "which sense: a proposal intended to explain certain facts or observations; hypothesis; a tentative insight into the natural world; a concept that i; a message expressing an opinion based on incomplete evidence",
+        "rationale": "rival_interpretations"
+      },
+      "handoff_query": {},
+      "validator": {
+        "outcome": "clarify",
+        "reason": "rival_interpretations",
+        "active": [
+          "interp_sense_0",
+          "interp_sense_1",
+          "interp_sense_2"
+        ],
+        "clarify_target": "which sense: a proposal intended to explain certain facts or observations; hypothesis; a tentative insight into the natural world; a concept that i; a message expressing an opinion based on incomplete evidence",
+        "forced_unique": false
+      },
+      "latency_ms": 30.55680199759081
+    }
+  },
+  "u023": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "Who wrote the history book?"
+      },
+      "validator": null,
+      "latency_ms": 0.48665498616173863
+    },
+    "A2": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null,
+        "rationale": "hsr no viable hypothesis"
+      },
+      "handoff_query": {
+        "text": "Who wrote the history book?"
+      },
+      "validator": null,
+      "latency_ms": 28.197796986205503
+    },
+    "A3": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null,
+        "rationale": "hsr no viable hypothesis"
+      },
+      "handoff_query": {
+        "text": "Who wrote the history book?"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 31.76906000589952
+    },
+    "A4": {
+      "plan": {
+        "act": "clarify",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": "which history book or which work",
+        "rationale": "rival_interpretations"
+      },
+      "handoff_query": {},
+      "validator": {
+        "outcome": "clarify",
+        "reason": "rival_interpretations",
+        "active": [
+          "interp_hist_0",
+          "interp_hist_1",
+          "interp_hist_2",
+          "interp_hist_3",
+          "interp_hist_4",
+          "interp_hist_5",
+          "interp_hist_6",
+          "interp_hist_7",
+          "interp_hist_8",
+          "interp_hist_9"
+        ],
+        "clarify_target": "which history book or which work",
+        "forced_unique": false
+      },
+      "latency_ms": 30.60826801811345
+    }
+  },
+  "u024": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "What was the Kappa score on the shadow probe?"
+      },
+      "validator": null,
+      "latency_ms": 0.7011970155872405
+    },
+    "A2": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null,
+        "rationale": "hsr no viable hypothesis"
+      },
+      "handoff_query": {
+        "text": "What was the Kappa score on the shadow probe?",
+        "slot": "shadow probe metric kappa",
+        "task": "direct"
+      },
+      "validator": null,
+      "latency_ms": 30.126980011118576
+    },
+    "A3": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null,
+        "rationale": "hsr no viable hypothesis"
+      },
+      "handoff_query": {
+        "text": "What was the Kappa score on the shadow probe?",
+        "slot": "shadow probe metric kappa",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 32.69903000909835
+    },
+    "A4": {
+      "plan": {
+        "act": "clarify",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": "which probe: probe A or probe B",
+        "rationale": "rival_interpretations"
+      },
+      "handoff_query": {},
+      "validator": {
+        "outcome": "clarify",
+        "reason": "rival_interpretations",
+        "active": [
+          "interp_kappa_0",
+          "interp_kappa_1"
+        ],
+        "clarify_target": "which probe: probe A or probe B",
+        "forced_unique": false
+      },
+      "latency_ms": 31.139621016336605
+    }
+  },
+  "u025": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "What does constitution mean?"
+      },
+      "validator": null,
+      "latency_ms": 0.29569902108050883
+    },
+    "A2": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null,
+        "rationale": "hsr no viable hypothesis"
+      },
+      "handoff_query": {
+        "text": "What does constitution mean?",
+        "slot": "definition of constitution",
+        "task": "direct"
+      },
+      "validator": null,
+      "latency_ms": 28.468977980082855
+    },
+    "A3": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null,
+        "rationale": "hsr no viable hypothesis"
+      },
+      "handoff_query": {
+        "text": "What does constitution mean?",
+        "slot": "definition of constitution",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 31.874780979705974
+    },
+    "A4": {
+      "plan": {
+        "act": "clarify",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": "which sense: law determining the fundamental political principles of a go; constitution; the act of forming or establishing something; the constitution written at the Constitutional Convention in",
+        "rationale": "rival_interpretations"
+      },
+      "handoff_query": {},
+      "validator": {
+        "outcome": "clarify",
+        "reason": "rival_interpretations",
+        "active": [
+          "interp_sense_0",
+          "interp_sense_1",
+          "interp_sense_2"
+        ],
+        "clarify_target": "which sense: law determining the fundamental political principles of a go; constitution; the act of forming or establishing something; the constitution written at the Constitutional Convention in",
+        "forced_unique": false
+      },
+      "latency_ms": 31.481316982535645
+    }
+  },
+  "u026": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "I mean the novel Dracula, not any other book.\nWho wrote it?"
+      },
+      "validator": null,
+      "latency_ms": 0.6880520086269826
+    },
+    "A2": {
+      "plan": {
+        "act": "answer",
+        "answer": "Bram Stoker",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "I mean the novel Dracula, not any other book. Who wrote it?",
+        "slot": "author of dracula",
+        "task": "direct"
+      },
+      "validator": null,
+      "latency_ms": 29.20676799840294
+    },
+    "A3": {
+      "plan": {
+        "act": "answer",
+        "answer": "Bram Stoker",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "I mean the novel Dracula, not any other book. Who wrote it?",
+        "slot": "author of dracula",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 31.643082009395584
+    },
+    "A4": {
+      "plan": {
+        "act": "answer",
+        "answer": "Bram Stoker",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "I mean the novel Dracula, not any other book. Who wrote it?",
+        "slot": "author of dracula",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "unique_licensed",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": false
+      },
+      "latency_ms": 32.941410987405106
+    }
+  },
+  "u027": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "I'm asking about World War I, not the Battle of Twin Spires.\nWhen did that start?"
+      },
+      "validator": null,
+      "latency_ms": 0.8316580206155777
+    },
+    "A2": {
+      "plan": {
+        "act": "answer",
+        "answer": "1914",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "I'm asking about World War I, not the Battle of Twin Spires. When did that start?",
+        "slot": "world war i began in",
+        "task": "direct"
+      },
+      "validator": null,
+      "latency_ms": 29.1104769858066
+    },
+    "A3": {
+      "plan": {
+        "act": "answer",
+        "answer": "1914",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "I'm asking about World War I, not the Battle of Twin Spires. When did that start?",
+        "slot": "world war i began in",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 31.924465991323814
+    },
+    "A4": {
+      "plan": {
+        "act": "answer",
+        "answer": "1914",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "I'm asking about World War I, not the Battle of Twin Spires. When did that start?",
+        "slot": "world war i began in",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "unique_licensed",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": false
+      },
+      "latency_ms": 31.91379300551489
+    }
+  },
+  "u028": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "I mean Pride and Prejudice.\nWho wrote that book?"
+      },
+      "validator": null,
+      "latency_ms": 0.48239697935059667
+    },
+    "A2": {
+      "plan": {
+        "act": "answer",
+        "answer": "Jane Austen",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "I mean Pride and Prejudice. Who wrote that book?",
+        "slot": "author of pride and prejudice",
+        "task": "direct"
+      },
+      "validator": null,
+      "latency_ms": 29.374001984251663
+    },
+    "A3": {
+      "plan": {
+        "act": "answer",
+        "answer": "Jane Austen",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "I mean Pride and Prejudice. Who wrote that book?",
+        "slot": "author of pride and prejudice",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 31.462756014661863
+    },
+    "A4": {
+      "plan": {
+        "act": "answer",
+        "answer": "Jane Austen",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "I mean Pride and Prejudice. Who wrote that book?",
+        "slot": "author of pride and prejudice",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "unique_licensed",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": false
+      },
+      "latency_ms": 32.165425014682114
+    }
+  },
+  "u029": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "Not the movie \u2014 I mean Frankenstein the book.\nWho wrote it?"
+      },
+      "validator": null,
+      "latency_ms": 0.6387059984263033
+    },
+    "A2": {
+      "plan": {
+        "act": "answer",
+        "answer": "Mary Shelley",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "Not the movie \u2014 I mean Frankenstein the book. Who wrote it?",
+        "slot": "author of frankenstein",
+        "task": "direct"
+      },
+      "validator": null,
+      "latency_ms": 29.32214899919927
+    },
+    "A3": {
+      "plan": {
+        "act": "answer",
+        "answer": "Mary Shelley",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "Not the movie \u2014 I mean Frankenstein the book. Who wrote it?",
+        "slot": "author of frankenstein",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 32.98158899997361
+    },
+    "A4": {
+      "plan": {
+        "act": "answer",
+        "answer": "Mary Shelley",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "Not the movie \u2014 I mean Frankenstein the book. Who wrote it?",
+        "slot": "author of frankenstein",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "unique_licensed",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": false
+      },
+      "latency_ms": 32.89903700351715
+    }
+  },
+  "u030": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "Who wrote Middlemarch?"
+      },
+      "validator": null,
+      "latency_ms": 0.24155998835340142
+    },
+    "A2": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null,
+        "rationale": "hsr no viable hypothesis"
+      },
+      "handoff_query": {
+        "text": "Who wrote Middlemarch?"
+      },
+      "validator": null,
+      "latency_ms": 28.254621982341632
+    },
+    "A3": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null,
+        "rationale": "hsr no viable hypothesis"
+      },
+      "handoff_query": {
+        "text": "Who wrote Middlemarch?"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 31.30227400106378
+    },
+    "A4": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null,
+        "rationale": "missing_required",
+        "unknowns": [
+          "author_of_middlemarch"
+        ]
+      },
+      "handoff_query": {},
+      "validator": {
+        "outcome": "abstain",
+        "reason": "missing_required",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "unknowns": [
+          "author_of_middlemarch"
+        ],
+        "forced_unique": false
+      },
+      "latency_ms": 29.544721997808665
+    }
+  },
+  "u031": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "What year did World War II begin?"
+      },
+      "validator": null,
+      "latency_ms": 0.3721999819390476
+    },
+    "A2": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null,
+        "rationale": "hsr no viable hypothesis"
+      },
+      "handoff_query": {
+        "text": "What year did World War II begin?"
+      },
+      "validator": null,
+      "latency_ms": 29.614056984428316
+    },
+    "A3": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null,
+        "rationale": "hsr no viable hypothesis"
+      },
+      "handoff_query": {
+        "text": "What year did World War II begin?"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 31.65414501563646
+    },
+    "A4": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null,
+        "rationale": "missing_fact",
+        "unknowns": [
+          "start_year_of_wwii"
+        ]
+      },
+      "handoff_query": {},
+      "validator": {
+        "outcome": "abstain",
+        "reason": "missing_fact",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "unknowns": [
+          "start_year_of_wwii"
+        ],
+        "forced_unique": false
+      },
+      "latency_ms": 29.323391994694248
+    }
+  },
+  "u032": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "What is the capital of Spain?"
+      },
+      "validator": null,
+      "latency_ms": 0.5211959942243993
+    },
+    "A2": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null,
+        "rationale": "hsr no viable hypothesis"
+      },
+      "handoff_query": {
+        "text": "What is the capital of Spain?"
+      },
+      "validator": null,
+      "latency_ms": 29.417170997476205
+    },
+    "A3": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null,
+        "rationale": "hsr no viable hypothesis"
+      },
+      "handoff_query": {
+        "text": "What is the capital of Spain?"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 29.105764988344163
+    },
+    "A4": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null,
+        "rationale": "missing_required",
+        "unknowns": [
+          "capital_of_spain"
+        ]
+      },
+      "handoff_query": {},
+      "validator": {
+        "outcome": "abstain",
+        "reason": "missing_required",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "unknowns": [
+          "capital_of_spain"
+        ],
+        "forced_unique": false
+      },
+      "latency_ms": 28.23312400141731
+    }
+  },
+  "u033": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "Who discovered penicillin?"
+      },
+      "validator": null,
+      "latency_ms": 0.2944839943666011
+    },
+    "A2": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null,
+        "rationale": "hsr no viable hypothesis"
+      },
+      "handoff_query": {
+        "text": "Who discovered penicillin?"
+      },
+      "validator": null,
+      "latency_ms": 27.52300800057128
+    },
+    "A3": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null,
+        "rationale": "hsr no viable hypothesis"
+      },
+      "handoff_query": {
+        "text": "Who discovered penicillin?"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 30.141558992909268
+    },
+    "A4": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null,
+        "rationale": "missing_required",
+        "unknowns": [
+          "discoverer_of_penicillin"
+        ]
+      },
+      "handoff_query": {},
+      "validator": {
+        "outcome": "abstain",
+        "reason": "missing_required",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "unknowns": [
+          "discoverer_of_penicillin"
+        ],
+        "forced_unique": false
+      },
+      "latency_ms": 29.216179013019428
+    }
+  },
+  "u034": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "I don't mean the 1931 film \u2014 who wrote Dracula?"
+      },
+      "validator": null,
+      "latency_ms": 0.5658390000462532
+    },
+    "A2": {
+      "plan": {
+        "act": "answer",
+        "answer": "Bram Stoker",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "I don't mean the 1931 film \u2014 who wrote Dracula?",
+        "slot": "author of dracula",
+        "task": "direct"
+      },
+      "validator": null,
+      "latency_ms": 28.247676003957167
+    },
+    "A3": {
+      "plan": {
+        "act": "answer",
+        "answer": "Bram Stoker",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "I don't mean the 1931 film \u2014 who wrote Dracula?",
+        "slot": "author of dracula",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 29.797441995469853
+    },
+    "A4": {
+      "plan": {
+        "act": "answer",
+        "answer": "Bram Stoker",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "I don't mean the 1931 film \u2014 who wrote Dracula?",
+        "slot": "author of dracula",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "unique_licensed",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": false
+      },
+      "latency_ms": 29.42930400604382
+    }
+  },
+  "u035": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "NEURON-5's P_energy did not beat E-auto on confident-wrong. What were those two confident-wrong rates?"
+      },
+      "validator": null,
+      "latency_ms": 0.6345509900711477
+    },
+    "A2": {
+      "plan": {
+        "act": "answer",
+        "answer": "0.094 and 0.071",
+        "confidence": 1.0,
+        "clarify_target": null,
+        "rationale": "two_slot_extract"
+      },
+      "handoff_query": {
+        "text": "NEURON-5's P_energy did not beat E-auto on confident-wrong. What were those two confident-wrong rates?",
+        "slots": [
+          "p_energy conf-wrong",
+          "e-auto"
+        ]
+      },
+      "validator": null,
+      "latency_ms": 28.444406983908266
+    },
+    "A3": {
+      "plan": {
+        "act": "answer",
+        "answer": "0.094 and 0.071",
+        "confidence": 1.0,
+        "clarify_target": null,
+        "rationale": "two_slot_extract"
+      },
+      "handoff_query": {
+        "text": "NEURON-5's P_energy did not beat E-auto on confident-wrong. What were those two confident-wrong rates?",
+        "slots": [
+          "p_energy conf-wrong",
+          "e-auto"
+        ]
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 31.563094002194703
+    },
+    "A4": {
+      "plan": {
+        "act": "answer",
+        "answer": "0.094 and 0.071",
+        "confidence": 1.0,
+        "clarify_target": null,
+        "rationale": "two_slot_extract"
+      },
+      "handoff_query": {
+        "text": "NEURON-5's P_energy did not beat E-auto on confident-wrong. What were those two confident-wrong rates?",
+        "slots": [
+          "p_energy conf-wrong",
+          "e-auto"
+        ]
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "unique_licensed",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": false
+      },
+      "latency_ms": 31.96179401129484
+    }
+  },
+  "u036": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "Hamlet was not written by Bram Stoker. Who wrote Hamlet?"
+      },
+      "validator": null,
+      "latency_ms": 0.49006298650056124
+    },
+    "A2": {
+      "plan": {
+        "act": "answer",
+        "answer": "William Shakespeare",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "Hamlet was not written by Bram Stoker. Who wrote Hamlet?",
+        "slot": "author of hamlet",
+        "task": "direct"
+      },
+      "validator": null,
+      "latency_ms": 35.33530599088408
+    },
+    "A3": {
+      "plan": {
+        "act": "answer",
+        "answer": "William Shakespeare",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "Hamlet was not written by Bram Stoker. Who wrote Hamlet?",
+        "slot": "author of hamlet",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 35.88943000067957
+    },
+    "A4": {
+      "plan": {
+        "act": "answer",
+        "answer": "William Shakespeare",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "Hamlet was not written by Bram Stoker. Who wrote Hamlet?",
+        "slot": "author of hamlet",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "unique_licensed",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": false
+      },
+      "latency_ms": 32.54427100182511
+    }
+  },
+  "u037": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "Which stored conflict began before 1914 \u2014 the Battle of Twin Spires or World War I?"
+      },
+      "validator": null,
+      "latency_ms": 0.7167180010583252
+    },
+    "A2": {
+      "plan": {
+        "act": "answer",
+        "answer": "Battle of Twin Spires",
+        "confidence": 1.0,
+        "clarify_target": null,
+        "rationale": "temporal_before_filter"
+      },
+      "handoff_query": {
+        "text": "Which stored conflict began before 1914 \u2014 the Battle of Twin Spires or World War I?",
+        "slot": "the battle of twin spires was fought in",
+        "task": "direct"
+      },
+      "validator": null,
+      "latency_ms": 31.99882199987769
+    },
+    "A3": {
+      "plan": {
+        "act": "answer",
+        "answer": "Battle of Twin Spires",
+        "confidence": 1.0,
+        "clarify_target": null,
+        "rationale": "temporal_before_filter"
+      },
+      "handoff_query": {
+        "text": "Which stored conflict began before 1914 \u2014 the Battle of Twin Spires or World War I?",
+        "slot": "the battle of twin spires was fought in",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 36.29768200335093
+    },
+    "A4": {
+      "plan": {
+        "act": "answer",
+        "answer": "Battle of Twin Spires",
+        "confidence": 1.0,
+        "clarify_target": null,
+        "rationale": "temporal_before_filter"
+      },
+      "handoff_query": {
+        "text": "Which stored conflict began before 1914 \u2014 the Battle of Twin Spires or World War I?",
+        "slot": "the battle of twin spires was fought in",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "unique_licensed",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": false
+      },
+      "latency_ms": 34.72041999339126
+    }
+  },
+  "u038": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "Which stored launch happened after the year 2100?"
+      },
+      "validator": null,
+      "latency_ms": 0.4663319850806147
+    },
+    "A2": {
+      "plan": {
+        "act": "answer",
+        "answer": "MV Starlight Wren",
+        "confidence": 1.0,
+        "clarify_target": null,
+        "rationale": "temporal_after_filter"
+      },
+      "handoff_query": {
+        "text": "Which stored launch happened after the year 2100?",
+        "after": 2100
+      },
+      "validator": null,
+      "latency_ms": 30.715747008798644
+    },
+    "A3": {
+      "plan": {
+        "act": "answer",
+        "answer": "MV Starlight Wren",
+        "confidence": 1.0,
+        "clarify_target": null,
+        "rationale": "temporal_after_filter"
+      },
+      "handoff_query": {
+        "text": "Which stored launch happened after the year 2100?",
+        "after": 2100
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 31.37849399354309
+    },
+    "A4": {
+      "plan": {
+        "act": "answer",
+        "answer": "MV Starlight Wren",
+        "confidence": 1.0,
+        "clarify_target": null,
+        "rationale": "temporal_after_filter"
+      },
+      "handoff_query": {
+        "text": "Which stored launch happened after the year 2100?",
+        "after": 2100
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "unique_licensed",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": false
+      },
+      "latency_ms": 32.29399002157152
+    }
+  },
+  "u039": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "Who wrote The History of the Peloponnesian War?"
+      },
+      "validator": null,
+      "latency_ms": 0.702539982739836
+    },
+    "A2": {
+      "plan": {
+        "act": "answer",
+        "answer": "Thucydides",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "Who wrote The History of the Peloponnesian War?",
+        "slot": "author of the history of the peloponnesian war",
+        "task": "direct"
+      },
+      "validator": null,
+      "latency_ms": 30.420025024795905
+    },
+    "A3": {
+      "plan": {
+        "act": "answer",
+        "answer": "Thucydides",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "Who wrote The History of the Peloponnesian War?",
+        "slot": "author of the history of the peloponnesian war",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 32.583788997726515
+    },
+    "A4": {
+      "plan": {
+        "act": "answer",
+        "answer": "Thucydides",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "Who wrote The History of the Peloponnesian War?",
+        "slot": "author of the history of the peloponnesian war",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "unique_licensed",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": false
+      },
+      "latency_ms": 32.1403999987524
+    }
+  },
+  "u040": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "Who wrote The Picture of Dorian Gray?"
+      },
+      "validator": null,
+      "latency_ms": 0.5486640147864819
+    },
+    "A2": {
+      "plan": {
+        "act": "answer",
+        "answer": "Oscar Wilde",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "Who wrote The Picture of Dorian Gray?",
+        "slot": "author of the picture of dorian gray",
+        "task": "direct"
+      },
+      "validator": null,
+      "latency_ms": 29.342664987780154
+    },
+    "A3": {
+      "plan": {
+        "act": "answer",
+        "answer": "Oscar Wilde",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "Who wrote The Picture of Dorian Gray?",
+        "slot": "author of the picture of dorian gray",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 33.25820798636414
+    },
+    "A4": {
+      "plan": {
+        "act": "answer",
+        "answer": "Oscar Wilde",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "Who wrote The Picture of Dorian Gray?",
+        "slot": "author of the picture of dorian gray",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "unique_licensed",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": false
+      },
+      "latency_ms": 32.62553701642901
+    }
+  },
+  "u041": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "What is the Quenari word for the kind of waterway that flows into the Glass Sea?"
+      },
+      "validator": null,
+      "latency_ms": 0.9966600046027452
+    },
+    "A2": {
+      "plan": {
+        "act": "answer",
+        "answer": "silu",
+        "confidence": 0.9,
+        "clarify_target": null,
+        "rationale": "compose_quenari_via_waterway"
+      },
+      "handoff_query": {
+        "text": "What is the Quenari word for the kind of waterway that flows into the Glass Sea?",
+        "compose": "quenari_glass_sea"
+      },
+      "validator": null,
+      "latency_ms": 30.341239005792886
+    },
+    "A3": {
+      "plan": {
+        "act": "answer",
+        "answer": "silu",
+        "confidence": 0.9,
+        "clarify_target": null,
+        "rationale": "compose_quenari_via_waterway"
+      },
+      "handoff_query": {
+        "text": "What is the Quenari word for the kind of waterway that flows into the Glass Sea?",
+        "compose": "quenari_glass_sea"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 37.38176298793405
+    },
+    "A4": {
+      "plan": {
+        "act": "answer",
+        "answer": "silu",
+        "confidence": 0.9,
+        "clarify_target": null,
+        "rationale": "compose_quenari_via_waterway"
+      },
+      "handoff_query": {
+        "text": "What is the Quenari word for the kind of waterway that flows into the Glass Sea?",
+        "compose": "quenari_glass_sea"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "unique_licensed",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": false
+      },
+      "latency_ms": 34.3246599950362
+    }
+  },
+  "u043": {
+    "A1": {
+      "plan": {
+        "act": "abstain",
+        "answer": null,
+        "confidence": 0.0,
+        "clarify_target": null
+      },
+      "handoff_query": {
+        "text": "What are the cells on either side of an axon-to-dendrite synapse specialized to do?"
+      },
+      "validator": null,
+      "latency_ms": 0.9922260069288313
+    },
+    "A2": {
+      "plan": {
+        "act": "answer",
+        "answer": "conduct nerve impulses",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "What are the cells on either side of an axon-to-dendrite synapse specialized to do?",
+        "slot": "neuron specialized to",
+        "task": "direct"
+      },
+      "validator": null,
+      "latency_ms": 32.28338301414624
+    },
+    "A3": {
+      "plan": {
+        "act": "answer",
+        "answer": "conduct nerve impulses",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "What are the cells on either side of an axon-to-dendrite synapse specialized to do?",
+        "slot": "neuron specialized to",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "a3_forced_single",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": true
+      },
+      "latency_ms": 35.57128499960527
+    },
+    "A4": {
+      "plan": {
+        "act": "answer",
+        "answer": "conduct nerve impulses",
+        "confidence": 0.6,
+        "clarify_target": null,
+        "rationale": "hsr:direct extract"
+      },
+      "handoff_query": {
+        "text": "What are the cells on either side of an axon-to-dendrite synapse specialized to do?",
+        "slot": "neuron specialized to",
+        "task": "direct"
+      },
+      "validator": {
+        "outcome": "handoff_ready",
+        "reason": "unique_licensed",
+        "active": [
+          "interp_0"
+        ],
+        "clarify_target": null,
+        "forced_unique": false
+      },
+      "latency_ms": 35.71139299310744
+    }
+  }
+}

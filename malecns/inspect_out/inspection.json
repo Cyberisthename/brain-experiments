@@ -1,0 +1,833 @@
+{
+ "female": {
+  "N": 2875,
+  "E": 300234,
+  "synapses": 1360661.0,
+  "density": 0.03633584460379414,
+  "neurons_by_NT": {
+   "acetylcholine": 1697,
+   "glutamate": 632,
+   "gaba": 336,
+   "serotonin": 147,
+   "dopamine": 61,
+   "unknown": 1,
+   "octopamine": 1
+  },
+  "neuron_frac_inhib": 0.33669565217391306,
+  "neuron_frac_mod": 0.07269565217391305,
+  "synapse_frac_by_NT": {
+   "acetylcholine": 0.3972,
+   "dopamine": 0.0263,
+   "gaba": 0.208,
+   "glutamate": 0.3425,
+   "octopamine": 0.0,
+   "serotonin": 0.026
+  },
+  "edge_frac_inhib": 0.4557045504506485,
+  "synapse_frac_inhib": 0.5169612416318246,
+  "neurons_by_family": {
+   "FB": 591,
+   "vDelta": 391,
+   "FS": 293,
+   "ER": 278,
+   "PFNp": 244,
+   "FC": 235,
+   "hDelta": 189,
+   "PFNm": 83,
+   "PFNa": 55,
+   "PFL": 50,
+   "EPG": 47,
+   "PEN": 42,
+   "Delta7": 42,
+   "PFNd": 40,
+   "FR": 37,
+   "other": 31,
+   "PFR": 31,
+   "IbSpsP": 30,
+   "SA": 28,
+   "PFG": 28,
+   "ExR": 26,
+   "PFNv": 21,
+   "PEG": 20,
+   "untyped": 9,
+   "SAF": 8,
+   "LNO": 8,
+   "EPGt": 4,
+   "LCNO": 4,
+   "GLNO": 4,
+   "P6-8": 4,
+   "LPsP": 2
+  },
+  "in_degree": {
+   "mean": 104.42921739130435,
+   "median": 84.0,
+   "cv": 0.7107901301892667,
+   "max": 582,
+   "p99": 309.5199999999995
+  },
+  "out_degree": {
+   "mean": 104.42921739130435,
+   "median": 84.0,
+   "cv": 0.80926709000639,
+   "max": 739,
+   "p99": 392.11999999999716
+  },
+  "corr_in_out_degree": 0.6415943181612164,
+  "reciprocity": 0.40493748209729746,
+  "mutual_inhibition_pairs": 14316,
+  "reciprocal_pairs": 60788,
+  "avg_clustering_undirected": 0.3687193246370326,
+  "FFL_count": 11406217.0,
+  "cycle3_count": 2929802.0,
+  "mean_shortest_path_all": 2.407417486395183,
+  "frac_pairs_reachable": 0.9993045897920605,
+  "paths": {
+   "ER->PFL": {
+    "mean_min_hops": 2.0107913669064748,
+    "mean_hops": 2.092302158273381,
+    "frac_reachable": 1.0
+   },
+   "ER->EPG": {
+    "mean_min_hops": 1.0503597122302157,
+    "mean_hops": 1.3558089698454003,
+    "frac_reachable": 1.0
+   },
+   "EPG->PFL": {
+    "mean_min_hops": 1.127659574468085,
+    "mean_hops": 1.9012765957446809,
+    "frac_reachable": 1.0
+   },
+   "EPG->EPG": {
+    "mean_min_hops": 0.0,
+    "mean_hops": 1.73064735174287,
+    "frac_reachable": 1.0
+   },
+   "PFNa/PFNd/PF->PFL": {
+    "mean_min_hops": 1.3589164785553047,
+    "mean_hops": 2.11313769751693,
+    "frac_reachable": 1.0
+   },
+   "PFNa/PFNd/PF->EPG": {
+    "mean_min_hops": 2.0925507900677203,
+    "mean_hops": 2.748571154123241,
+    "frac_reachable": 1.0
+   },
+   "ExR->PFL": {
+    "mean_min_hops": 1.6538461538461537,
+    "mean_hops": 1.87,
+    "frac_reachable": 1.0
+   },
+   "ExR->EPG": {
+    "mean_min_hops": 1.0769230769230769,
+    "mean_hops": 1.3666121112929623,
+    "frac_reachable": 1.0
+   }
+  },
+  "ring_family_edges": {
+   "ER->ER": {
+    "signed_syn": -110202.0,
+    "edges": 12203
+   },
+   "ER->EPG": {
+    "signed_syn": -37997.0,
+    "edges": 8451
+   },
+   "ER->ExR": {
+    "signed_syn": -18023.0,
+    "edges": 1833
+   },
+   "PEN->EPG": {
+    "signed_syn": 9681.0,
+    "edges": 592
+   },
+   "EPG->ExR": {
+    "signed_syn": 9615.0,
+    "edges": 815
+   },
+   "PEN->PEN": {
+    "signed_syn": 6795.0,
+    "edges": 976
+   },
+   "EPG->PEN": {
+    "signed_syn": 6743.0,
+    "edges": 566
+   },
+   "EPG->ER": {
+    "signed_syn": 6603.0,
+    "edges": 2691
+   },
+   "ExR->EPG": {
+    "signed_syn": -5836.0,
+    "edges": 774
+   },
+   "ER->PEN": {
+    "signed_syn": -4256.0,
+    "edges": 1195
+   },
+   "PEN->ER": {
+    "signed_syn": 4036.0,
+    "edges": 1550
+   },
+   "EPG->Delta7": {
+    "signed_syn": 3698.0,
+    "edges": 960
+   },
+   "EPG->PEG": {
+    "signed_syn": 3394.0,
+    "edges": 341
+   },
+   "PEG->ExR": {
+    "signed_syn": 3116.0,
+    "edges": 255
+   },
+   "PEN->ExR": {
+    "signed_syn": 3044.0,
+    "edges": 575
+   },
+   "EPG->EPG": {
+    "signed_syn": 2899.0,
+    "edges": 501
+   },
+   "Delta7->Delta7": {
+    "signed_syn": -2680.0,
+    "edges": 1063
+   },
+   "ER->PEG": {
+    "signed_syn": -2386.0,
+    "edges": 336
+   },
+   "PEG->ER": {
+    "signed_syn": 2337.0,
+    "edges": 118
+   },
+   "Delta7->PEN": {
+    "signed_syn": -2085.0,
+    "edges": 291
+   },
+   "PEG->PEN": {
+    "signed_syn": 1400.0,
+    "edges": 152
+   },
+   "Delta7->PEG": {
+    "signed_syn": -1309.0,
+    "edges": 189
+   },
+   "ExR->PEN": {
+    "signed_syn": -1237.0,
+    "edges": 325
+   },
+   "Delta7->EPG": {
+    "signed_syn": -1166.0,
+    "edges": 336
+   },
+   "ExR->ER": {
+    "signed_syn": 850.0,
+    "edges": 1588
+   },
+   "PEG->EPG": {
+    "signed_syn": 337.0,
+    "edges": 187
+   },
+   "PEN->PEG": {
+    "signed_syn": 289.0,
+    "edges": 103
+   },
+   "ExR->ExR": {
+    "signed_syn": -247.0,
+    "edges": 383
+   },
+   "EPGt->PEG": {
+    "signed_syn": 219.0,
+    "edges": 7
+   },
+   "PEG->PEG": {
+    "signed_syn": 206.0,
+    "edges": 67
+   },
+   "EPG->EPGt": {
+    "signed_syn": 184.0,
+    "edges": 25
+   },
+   "Delta7->EPGt": {
+    "signed_syn": -154.0,
+    "edges": 27
+   },
+   "ExR->EPGt": {
+    "signed_syn": -110.0,
+    "edges": 21
+   },
+   "EPGt->PEN": {
+    "signed_syn": 109.0,
+    "edges": 16
+   },
+   "EPGt->Delta7": {
+    "signed_syn": 100.0,
+    "edges": 43
+   },
+   "PEG->Delta7": {
+    "signed_syn": 96.0,
+    "edges": 43
+   },
+   "ER->EPGt": {
+    "signed_syn": -87.0,
+    "edges": 63
+   },
+   "PEN->EPGt": {
+    "signed_syn": 72.0,
+    "edges": 16
+   },
+   "EPGt->ExR": {
+    "signed_syn": 28.0,
+    "edges": 14
+   },
+   "ExR->PEG": {
+    "signed_syn": -16.0,
+    "edges": 88
+   },
+   "EPGt->EPGt": {
+    "signed_syn": 13.0,
+    "edges": 4
+   },
+   "EPGt->EPG": {
+    "signed_syn": 11.0,
+    "edges": 5
+   },
+   "PEG->EPGt": {
+    "signed_syn": 10.0,
+    "edges": 7
+   },
+   "EPGt->ER": {
+    "signed_syn": 6.0,
+    "edges": 5
+   },
+   "PEN->Delta7": {
+    "signed_syn": 5.0,
+    "edges": 5
+   }
+  },
+  "top50_hub_types": {
+   "hDeltaB": 7,
+   "ExR1": 4,
+   "FB5A": 4,
+   "ExR5": 4,
+   "ExR6": 2,
+   "LCNOpm": 2,
+   "FB5AB": 2,
+   "ExR3": 2,
+   "FB6A_c": 2,
+   "FB4N": 2,
+   "LNOa": 2,
+   "FB1G": 2
+  },
+  "top50_hub_frac_inhib": 0.58,
+  "top5pct_degree_frac_inhib": 0.5608108108108109,
+  "top5pct_degree_types": {
+   "EPG": 17,
+   "EL": 12,
+   "hDeltaG": 7,
+   "FB4Y": 6,
+   "FB2D": 5,
+   "hDeltaH": 5,
+   "FB4P_a": 4,
+   "FB4M": 4,
+   "FB5A": 4,
+   "CB4171": 4
+  },
+  "shuffle_ref": {
+   "reciprocity": 0.06800695457543117,
+   "FFL": 3749120.0,
+   "cycle3": 955310.0,
+   "mutual_inhibition_pairs": 2009
+  }
+ },
+ "male": {
+  "N": 2950,
+  "E": 439492,
+  "synapses": 2791672.0,
+  "density": 0.05051893488743671,
+  "neurons_by_NT": {
+   "acetylcholine": 1919,
+   "glutamate": 617,
+   "gaba": 305,
+   "serotonin": 50,
+   "dopamine": 24,
+   "octopamine": 18,
+   "unclear": 17
+  },
+  "neuron_frac_inhib": 0.31254237288135595,
+  "neuron_frac_mod": 0.031186440677966103,
+  "synapse_frac_by_NT": {
+   "acetylcholine": 0.3902,
+   "dopamine": 0.0197,
+   "gaba": 0.191,
+   "glutamate": 0.3527,
+   "octopamine": 0.011,
+   "serotonin": 0.0219,
+   "unclear": 0.0134
+  },
+  "edge_frac_inhib": 0.4487408189455098,
+  "synapse_frac_inhib": 0.5436892299668442,
+  "neurons_by_family": {
+   "FB": 575,
+   "vDelta": 430,
+   "FS": 306,
+   "PFNp": 291,
+   "ER": 282,
+   "FC": 277,
+   "hDelta": 189,
+   "PFNa": 58,
+   "PFL": 50,
+   "PFNm": 47,
+   "EPG": 46,
+   "PFR": 44,
+   "Delta7": 42,
+   "PEN": 42,
+   "PFNd": 40,
+   "FR": 36,
+   "IbSpsP": 31,
+   "ExR": 26,
+   "SA": 26,
+   "other": 22,
+   "PFNv": 20,
+   "PEG": 18,
+   "PFG": 18,
+   "LNO": 8,
+   "SAF": 8,
+   "LCNO": 4,
+   "GLNO": 4,
+   "EPGt": 4,
+   "P6-8": 4,
+   "LPsP": 2
+  },
+  "in_degree": {
+   "mean": 148.98033898305084,
+   "median": 126.0,
+   "cv": 0.5847623567468296,
+   "max": 768,
+   "p99": 383.0199999999995
+  },
+  "out_degree": {
+   "mean": 148.98033898305084,
+   "median": 121.0,
+   "cv": 0.7882207683751336,
+   "max": 1226,
+   "p99": 568.0599999999986
+  },
+  "corr_in_out_degree": 0.6281644013943446,
+  "reciprocity": 0.45725064392525916,
+  "mutual_inhibition_pairs": 20036,
+  "reciprocal_pairs": 100479,
+  "avg_clustering_undirected": 0.38877794480344363,
+  "FFL_count": 25000522.0,
+  "cycle3_count": 6525721.0,
+  "mean_shortest_path_all": 2.234784672770431,
+  "frac_pairs_reachable": 1.0,
+  "paths": {
+   "ER->PFL": {
+    "mean_min_hops": 1.9609929078014185,
+    "mean_hops": 2.013404255319149,
+    "frac_reachable": 1.0
+   },
+   "ER->EPG": {
+    "mean_min_hops": 1.0,
+    "mean_hops": 1.1058433549182856,
+    "frac_reachable": 1.0
+   },
+   "EPG->PFL": {
+    "mean_min_hops": 1.108695652173913,
+    "mean_hops": 1.892608695652174,
+    "frac_reachable": 1.0
+   },
+   "EPG->EPG": {
+    "mean_min_hops": 0.0,
+    "mean_hops": 1.5586011342155008,
+    "frac_reachable": 1.0
+   },
+   "PFNa/PFNd/PF->PFL": {
+    "mean_min_hops": 1.219298245614035,
+    "mean_hops": 1.981622807017544,
+    "frac_reachable": 1.0
+   },
+   "PFNa/PFNd/PF->EPG": {
+    "mean_min_hops": 1.9364035087719298,
+    "mean_hops": 2.143258962623951,
+    "frac_reachable": 1.0
+   },
+   "ExR->PFL": {
+    "mean_min_hops": 1.3076923076923077,
+    "mean_hops": 1.8192307692307692,
+    "frac_reachable": 1.0
+   },
+   "ExR->EPG": {
+    "mean_min_hops": 1.1153846153846154,
+    "mean_hops": 1.1521739130434783,
+    "frac_reachable": 1.0
+   }
+  },
+  "ring_family_edges": {
+   "ER->ER": {
+    "signed_syn": -269271.0,
+    "edges": 18437
+   },
+   "ER->EPG": {
+    "signed_syn": -123998.0,
+    "edges": 11599
+   },
+   "ER->ExR": {
+    "signed_syn": -38594.0,
+    "edges": 2618
+   },
+   "Delta7->Delta7": {
+    "signed_syn": -26539.0,
+    "edges": 1717
+   },
+   "PEN->EPG": {
+    "signed_syn": 24069.0,
+    "edges": 735
+   },
+   "ExR->ER": {
+    "signed_syn": 22539.0,
+    "edges": 2561
+   },
+   "EPG->ExR": {
+    "signed_syn": 20167.0,
+    "edges": 1113
+   },
+   "EPG->ER": {
+    "signed_syn": 20053.0,
+    "edges": 5186
+   },
+   "EPG->Delta7": {
+    "signed_syn": 19896.0,
+    "edges": 1670
+   },
+   "PEN->PEN": {
+    "signed_syn": 17916.0,
+    "edges": 1069
+   },
+   "EPG->PEN": {
+    "signed_syn": 12330.0,
+    "edges": 664
+   },
+   "ExR->PEN": {
+    "signed_syn": -11804.0,
+    "edges": 515
+   },
+   "EPG->EPG": {
+    "signed_syn": 11486.0,
+    "edges": 842
+   },
+   "PEN->ER": {
+    "signed_syn": 9613.0,
+    "edges": 2118
+   },
+   "PEG->ExR": {
+    "signed_syn": 8053.0,
+    "edges": 369
+   },
+   "PEN->ExR": {
+    "signed_syn": 7699.0,
+    "edges": 801
+   },
+   "ER->PEN": {
+    "signed_syn": -7538.0,
+    "edges": 1650
+   },
+   "Delta7->PEN": {
+    "signed_syn": -7239.0,
+    "edges": 404
+   },
+   "EPG->PEG": {
+    "signed_syn": 6154.0,
+    "edges": 379
+   },
+   "PEG->ER": {
+    "signed_syn": 4642.0,
+    "edges": 212
+   },
+   "Delta7->EPG": {
+    "signed_syn": -4294.0,
+    "edges": 479
+   },
+   "ER->PEG": {
+    "signed_syn": -4194.0,
+    "edges": 391
+   },
+   "ExR->EPG": {
+    "signed_syn": -4145.0,
+    "edges": 1014
+   },
+   "Delta7->PEG": {
+    "signed_syn": -3926.0,
+    "edges": 219
+   },
+   "PEG->PEN": {
+    "signed_syn": 2424.0,
+    "edges": 169
+   },
+   "Delta7->EPGt": {
+    "signed_syn": -1067.0,
+    "edges": 27
+   },
+   "PEG->EPG": {
+    "signed_syn": 994.0,
+    "edges": 290
+   },
+   "ExR->ExR": {
+    "signed_syn": 930.0,
+    "edges": 516
+   },
+   "ExR->PEG": {
+    "signed_syn": -617.0,
+    "edges": 171
+   },
+   "EPGt->Delta7": {
+    "signed_syn": 594.0,
+    "edges": 109
+   },
+   "PEG->PEG": {
+    "signed_syn": 543.0,
+    "edges": 114
+   },
+   "PEN->PEG": {
+    "signed_syn": 459.0,
+    "edges": 127
+   },
+   "EPGt->PEG": {
+    "signed_syn": 341.0,
+    "edges": 5
+   },
+   "ER->EPGt": {
+    "signed_syn": -266.0,
+    "edges": 120
+   },
+   "EPG->EPGt": {
+    "signed_syn": 201.0,
+    "edges": 30
+   },
+   "EPGt->PEN": {
+    "signed_syn": 196.0,
+    "edges": 17
+   },
+   "PEN->EPGt": {
+    "signed_syn": 182.0,
+    "edges": 30
+   },
+   "ExR->EPGt": {
+    "signed_syn": -99.0,
+    "edges": 33
+   },
+   "EPGt->ExR": {
+    "signed_syn": 83.0,
+    "edges": 26
+   },
+   "EPGt->EPGt": {
+    "signed_syn": 44.0,
+    "edges": 4
+   },
+   "PEG->EPGt": {
+    "signed_syn": 44.0,
+    "edges": 11
+   },
+   "EPGt->EPG": {
+    "signed_syn": 41.0,
+    "edges": 17
+   },
+   "PEN->Delta7": {
+    "signed_syn": 29.0,
+    "edges": 26
+   },
+   "EPGt->ER": {
+    "signed_syn": 20.0,
+    "edges": 15
+   },
+   "PEG->Delta7": {
+    "signed_syn": 6.0,
+    "edges": 6
+   },
+   "ExR->Delta7": {
+    "signed_syn": 1.0,
+    "edges": 1
+   }
+  },
+  "top50_hub_types": {
+   "EPG": 8,
+   "ExR1": 4,
+   "FB5A": 4,
+   "ExR5": 4,
+   "ExR6": 2,
+   "ExR4": 2,
+   "ExR3": 2,
+   "LPsP": 2,
+   "LCNOpm": 2,
+   "FB6A_a": 2,
+   "FB4C": 2,
+   "FB1G": 2
+  },
+  "top50_hub_frac_inhib": 0.54,
+  "top5pct_degree_frac_inhib": 0.4797297297297297,
+  "top5pct_degree_types": {
+   "EPG": 25,
+   "EL": 18,
+   "FB2D": 6,
+   "ExR1": 4,
+   "ExR5": 4,
+   "FB5A": 4,
+   "FB1C": 4,
+   "FB4M": 4,
+   "FB4K": 4,
+   "FB4Y": 4
+  },
+  "shuffle_ref": {
+   "reciprocity": 0.08278193914792534,
+   "FFL": 8944993.0,
+   "cycle3": 2316720.0,
+   "mutual_inhibition_pairs": 3385
+  }
+ },
+ "male_partners": {
+  "inputs_to_CX": {
+   "total_syn": 563319,
+   "syn_by_dimorphism": {
+    "male-specific": 6719,
+    "none": 547632,
+    "potentially male-specific": 181,
+    "potentially sexually dimorphic": 1154,
+    "sexually dimorphic": 7633
+   },
+   "top_dimorphic_partner_types": {
+    "oviIN": 3089,
+    "AVLP705m": 1193,
+    "PVLP138": 719,
+    "SMP179": 703,
+    "LAL303m": 686,
+    "CRE039": 615,
+    "AVLP752m": 469,
+    "SMP165": 468,
+    "LAL300m": 427,
+    "untyped": 384,
+    "SIP128m": 328,
+    "SMP598": 316,
+    "SMP712m": 306,
+    "CRE065": 287,
+    "aIPg5": 283
+   },
+   "syn_by_superclass": {
+    "cb_intrinsic": 448799,
+    "none": 96535,
+    "visual_projection": 6255,
+    "ascending_neuron": 4699,
+    "visual_centrifugal": 3787,
+    "descending_neuron": 3130,
+    "efferent_ascending": 41,
+    "cb_endocrine": 36
+   }
+  },
+  "outputs_from_CX": {
+   "total_syn": 2415297,
+   "syn_by_dimorphism": {
+    "male-specific": 550,
+    "none": 2409451,
+    "potentially male-specific": 98,
+    "potentially sexually dimorphic": 672,
+    "sexually dimorphic": 4526
+   },
+   "top_dimorphic_partner_types": {
+    "oviIN": 4035,
+    "DNp48": 357,
+    "untyped": 175,
+    "CRE021": 153,
+    "AVLP752m": 131,
+    "CRE039": 128,
+    "CB0429": 65,
+    "VES200m": 64,
+    "SMP179": 56,
+    "AVLP705m": 54,
+    "SMP714m": 36,
+    "pC1x_d": 33,
+    "SMP712m": 33,
+    "PVLP200m_a": 28,
+    "SMP713m": 24
+   },
+   "syn_by_superclass": {
+    "none": 2224653,
+    "cb_intrinsic": 179169,
+    "descending_neuron": 7187,
+    "visual_centrifugal": 2162,
+    "visual_projection": 1146,
+    "ascending_neuron": 459,
+    "cb_endocrine": 450,
+    "cb_motor": 49
+   }
+  },
+  "CX_to_DN": {
+   "syn": 7187,
+   "top_DN_types": {
+    "DNa03": 2116,
+    "DNb01": 753,
+    "DNa02": 747,
+    "DNg36_a": 582,
+    "DNpe016": 457,
+    "DNp48": 357,
+    "DNae002": 315,
+    "DNg97": 301,
+    "DNb09": 269,
+    "DNbe006": 225
+   },
+   "dimorphic_DN_syn": 457,
+   "dimorphic_DN_types": {
+    "DNp48": 357,
+    "CB0429": 65,
+    "DNae005": 12,
+    "DNp68": 6,
+    "DNge116": 5,
+    "DNg13": 3,
+    "DNg111": 2,
+    "DNg02_g": 1,
+    "DNa08": 1,
+    "DNde007": 1
+   },
+   "by_CX_family": {
+    "PFL": 5557,
+    "ExR": 895,
+    "FB": 308,
+    "FS": 209,
+    "ER": 36,
+    "EPG": 33,
+    "Delta7": 32,
+    "LNO": 20
+   }
+  }
+ },
+ "male_cx_fru": {
+  "counts": {
+   "fru_low": 320,
+   "fru_high": 44
+  },
+  "types_fru": {
+   "hDeltaJ": 31,
+   "FC1D": 25,
+   "FC1E": 22,
+   "FC1B": 22,
+   "FC3_b": 20,
+   "hDeltaB": 19,
+   "hDeltaI": 17,
+   "FC1A": 17,
+   "FC1C_b": 17,
+   "FC3_c": 15,
+   "FC1F": 15,
+   "hDeltaA": 12,
+   "FC1C_a": 12,
+   "hDeltaL": 11,
+   "hDeltaM": 8
+  }
+ },
+ "female_dimorphism_in_CX": {
+  "dimorphism": {
+   "isomorphic": 2875
+  },
+  "fru_dsx": {
+   "fru": 243
+  }
+ }
+}

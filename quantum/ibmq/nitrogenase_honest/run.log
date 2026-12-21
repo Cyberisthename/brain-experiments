@@ -1,0 +1,45 @@
+=== CLAIM AUDIT ===
+{
+  "github": "No dedicated nitrogen/nitrogenase repo under Cyberisthename; artifacts live under chatbot 'New folder' (code search returned 0 hits on GitHub).",
+  "core_claim": "Ququart (d=4) FBSC 'simulation' of FeMo-co finds energy barrier ~97 kJ/mol and a synthetic V-Fe-S catalyst at ~78 kJ/mol that is ambient-viable at 298K/1atm.",
+  "verdict_before_quantum_test": "The kJ/mol claims are not electronic-structure results. They cannot be confirmed or refuted by chemistry until replaced with a real Hamiltonian."
+}
+
+=== PySCF N2 dissociation ===
+{
+  "binding_HF": {
+    "E_min_Ha": -107.49650051179783,
+    "r_min_ang": 1.1,
+    "E_at_rmax_Ha": -106.61695908276904,
+    "approx_De_Ha": 0.8795414290287908,
+    "approx_De_kJ_mol": 2309.2360219150905,
+    "note": "De from E(r_max)-E_min on this grid; STO-3G is crude vs experiment ~941 kJ/mol"
+  },
+  "binding_CCSD": {
+    "E_min_Ha": -107.67143909897688,
+    "r_min_ang": 1.2,
+    "E_at_rmax_Ha": -107.04430652728465,
+    "approx_De_Ha": 0.6271325716922291,
+    "approx_De_kJ_mol": 1646.5365669779476,
+    "note": "De from E(r_max)-E_min on this grid; STO-3G is crude vs experiment ~941 kJ/mol"
+  },
+  "binding_CASCI_6e6o": {
+    "E_min_Ha": -107.64502412290702,
+    "r_min_ang": 1.2,
+    "E_at_rmax_Ha": -107.43440342869698,
+    "approx_De_Ha": 0.2106206942100357,
+    "approx_De_kJ_mol": 552.9846326484487,
+    "note": "De from E(r_max)-E_min on this grid; STO-3G is crude vs experiment ~941 kJ/mol"
+  },
+  "wall_seconds": 51.73
+}
+
+=== Aer VQE vs exact ===
+/workspace/ibmq/.venv/lib/python3.13/site-packages/scipy/sparse/linalg/_dsolve/linsolve.py:653: SparseEfficiencyWarning: splu converted its input to CSC format
+  return splu(A).solve
+/workspace/ibmq/.venv/lib/python3.13/site-packages/scipy/sparse/linalg/_matfuncs.py:706: SparseEfficiencyWarning: spsolve is more efficient when sparse b is in the CSC matrix format
+  return spsolve(Q, P)
+/workspace/ibmq/.venv/lib/python3.13/site-packages/scipy/sparse/linalg/_dsolve/linsolve.py:653: SparseEfficiencyWarning: splu converted its input to CSC format
+  return splu(A).solve
+/workspace/ibmq/.venv/lib/python3.13/site-packages/scipy/sparse/linalg/_matfuncs.py:706: SparseEfficiencyWarning: spsolve is more efficient when sparse b is in the CSC matrix format
+  return spsolve(Q, P)

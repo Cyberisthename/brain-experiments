@@ -1,0 +1,842 @@
+{
+  "job_id": "dbkva79kdqps739394r0",
+  "backend": "ibm_marrakesh",
+  "qpu_charge_time_seconds": 6,
+  "usage_raw": 6,
+  "metrics_usage": {
+    "qpu_charge_time_seconds": 6,
+    "value": 0.091728,
+    "unit": "resource_units",
+    "status": "complete",
+    "details": [
+      {
+        "value": 0.091728,
+        "unit": "resource_units",
+        "metric": {
+          "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+          "value": 6
+        }
+      }
+    ]
+  },
+  "timestamps_utc": {
+    "created": "2026-11-03T14:52:13.990787Z",
+    "finished": "2026-11-03T15:01:11.32999Z",
+    "running": "2026-11-03T15:00:53.843925Z"
+  },
+  "bit_label_convention": "big-endian strings with qubit 0 as leftmost character; Qiskit counts reversed from little-endian",
+  "shots_per_circuit": {
+    "bell": 2048,
+    "ghz3": 2048,
+    "chsh_AB": 1024,
+    "chsh_AB'": 1024,
+    "chsh_A'B": 1024,
+    "chsh_A'B'": 1024,
+    "ry_0": 1024,
+    "ry_1": 1024,
+    "ry_2": 1024,
+    "ry_3": 1024,
+    "hadamard_rng": 2048
+  },
+  "mapping": {
+    "quantacap_Circuit": "Classical statevector simulator with H/CNOT/RY. Can express Bell, GHZ-3, RY sweep, and the CHSH Bell experiment faithfully. Computes quantum amplitudes/Born-rule probs on a classical computer \u2014 NOT a physical quantum computer.",
+    "run_chsh_plain": "Builds Bell statevector, applies measurement-basis rotations, reads Born-rule correlations. S is computed from quantum formulas (density matrix / statevector), so S can exceed 2 without implying local-hidden-variable violation on physical hardware. A classical program evaluating quantum predictions is allowed to output Tsirelson-bound values.",
+    "run_chsh_ybit": "Starts from the same quantum Bell statevector, then applies classical YBit/ZBit phase nudges, GGraph angle shifts, and a blend toward a product (separable) distribution. Still classical. Not a genuinely local hidden-variable model of the raw Bell experiment (it begins from the entangled quantum state); also not a general multi-qubit circuit simulator.",
+    "YBit_ZBit_GGraph_alone": "Cannot express arbitrary circuits; Y/Z/G are scalar/graph primitives."
+  },
+  "circuits": {
+    "bell": {
+      "shots": 2048,
+      "n_qubits": 2,
+      "hardware_probs": {
+        "00": 0.4892578125,
+        "01": 0.013671875,
+        "10": 0.01513671875,
+        "11": 0.48193359375
+      },
+      "ideal_probs": {
+        "00": 0.4999999999999999,
+        "10": 0.0,
+        "01": 0.0,
+        "11": 0.4999999999999999
+      },
+      "tvd_vs_hardware": {
+        "ideal_statevector": {
+          "tvd": 0.02880859375,
+          "ci95": [
+            0.0224609375,
+            0.04052734375
+          ],
+          "n_boot": 2000
+        },
+        "sampling_noise_baseline": {
+          "tvd": 0.02880859375,
+          "ci95": [
+            0.0224609375,
+            0.0517578125
+          ],
+          "n_boot": 2000
+        },
+        "noisy_aer": {
+          "tvd": 0.064453125,
+          "ci95": [
+            0.0498046875,
+            0.08056640625
+          ],
+          "n_boot": 2000
+        },
+        "user_sim": {
+          "tvd": 0.02880859375,
+          "ci95": [
+            0.0224609375,
+            0.05030517578124993
+          ],
+          "n_boot": 2000
+        }
+      },
+      "noisy_aer_probs": {
+        "00": 0.46533203125,
+        "01": 0.04638671875,
+        "10": 0.046875,
+        "11": 0.44140625
+      },
+      "user_sim_probs": {
+        "00": 0.5078125,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 0.4921875
+      },
+      "tvd_user_vs_ideal": {
+        "tvd": 0.0078125,
+        "ci95": [
+          0.00048828125,
+          0.02978515625
+        ],
+        "n_boot": 2000
+      },
+      "sampling_baseline_probs": {
+        "00": 0.5087890625,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 0.4912109375
+      }
+    },
+    "ghz3": {
+      "shots": 2048,
+      "n_qubits": 3,
+      "hardware_probs": {
+        "000": 0.49658203125,
+        "001": 0.0,
+        "010": 0.00927734375,
+        "011": 0.00341796875,
+        "100": 0.00244140625,
+        "101": 0.0078125,
+        "110": 0.00537109375,
+        "111": 0.47509765625
+      },
+      "ideal_probs": {
+        "000": 0.4999999999999999,
+        "100": 0.0,
+        "010": 0.0,
+        "110": 0.0,
+        "001": 0.0,
+        "101": 0.0,
+        "011": 0.0,
+        "111": 0.4999999999999999
+      },
+      "tvd_vs_hardware": {
+        "ideal_statevector": {
+          "tvd": 0.0283203125,
+          "ci95": [
+            0.02197265625,
+            0.04638671875
+          ],
+          "n_boot": 2000
+        },
+        "sampling_noise_baseline": {
+          "tvd": 0.0283203125,
+          "ci95": [
+            0.02294921875,
+            0.056640625
+          ],
+          "n_boot": 2000
+        },
+        "noisy_aer": {
+          "tvd": 0.0068359375,
+          "ci95": [
+            0.00830078125,
+            0.04298095703124993
+          ],
+          "n_boot": 2000
+        },
+        "user_sim": {
+          "tvd": 0.0283203125,
+          "ci95": [
+            0.02197265625,
+            0.04931640625
+          ],
+          "n_boot": 2000
+        }
+      },
+      "noisy_aer_probs": {
+        "000": 0.49609375,
+        "001": 0.00439453125,
+        "010": 0.009765625,
+        "011": 0.001953125,
+        "100": 0.00390625,
+        "101": 0.0068359375,
+        "110": 0.00146484375,
+        "111": 0.4755859375
+      },
+      "user_sim_probs": {
+        "000": 0.5078125,
+        "001": 0.0,
+        "010": 0.0,
+        "011": 0.0,
+        "100": 0.0,
+        "101": 0.0,
+        "110": 0.0,
+        "111": 0.4921875
+      },
+      "tvd_user_vs_ideal": {
+        "tvd": 0.0078125,
+        "ci95": [
+          0.00048828125,
+          0.02978515625
+        ],
+        "n_boot": 2000
+      },
+      "sampling_baseline_probs": {
+        "000": 0.4970703125,
+        "001": 0.0,
+        "010": 0.0,
+        "011": 0.0,
+        "100": 0.0,
+        "101": 0.0,
+        "110": 0.0,
+        "111": 0.5029296875
+      }
+    },
+    "ry_sweep": {
+      "ry_0": {
+        "shots": 1024,
+        "n_qubits": 1,
+        "hardware_probs": {
+          "0": 0.9970703125,
+          "1": 0.0029296875
+        },
+        "ideal_probs": {
+          "0": 1.0,
+          "1": 0.0
+        },
+        "tvd_vs_hardware": {
+          "ideal_statevector": {
+            "tvd": 0.0029296875,
+            "ci95": [
+              0.0,
+              0.0068359375
+            ],
+            "n_boot": 2000
+          },
+          "sampling_noise_baseline": {
+            "tvd": 0.0029296875,
+            "ci95": [
+              0.0,
+              0.0068359375
+            ],
+            "n_boot": 2000
+          },
+          "noisy_aer": {
+            "tvd": 0.001953125,
+            "ci95": [
+              0.0,
+              0.006860351562499867
+            ],
+            "n_boot": 2000
+          },
+          "user_sim": {
+            "tvd": 0.0029296875,
+            "ci95": [
+              0.0,
+              0.0068359375
+            ],
+            "n_boot": 2000
+          }
+        },
+        "noisy_aer_probs": {
+          "0": 0.9951171875,
+          "1": 0.0048828125
+        },
+        "user_sim_probs": {
+          "0": 1.0,
+          "1": 0.0
+        },
+        "tvd_user_vs_ideal": {
+          "tvd": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "n_boot": 2000
+        },
+        "sampling_baseline_probs": {
+          "0": 1.0,
+          "1": 0.0
+        },
+        "theta": 0.0
+      },
+      "ry_1": {
+        "shots": 1024,
+        "n_qubits": 1,
+        "hardware_probs": {
+          "0": 0.84375,
+          "1": 0.15625
+        },
+        "ideal_probs": {
+          "0": 0.8535533905932737,
+          "1": 0.14644660940672624
+        },
+        "tvd_vs_hardware": {
+          "ideal_statevector": {
+            "tvd": 0.009803390593273745,
+            "ci95": [
+              3.7765593273744735e-05,
+              0.031287765593273745
+            ],
+            "n_boot": 2000
+          },
+          "sampling_noise_baseline": {
+            "tvd": 0.017578125,
+            "ci95": [
+              0.0009765625,
+              0.048828125
+            ],
+            "n_boot": 2000
+          },
+          "noisy_aer": {
+            "tvd": 0.0078125,
+            "ci95": [
+              0.0,
+              0.0400390625
+            ],
+            "n_boot": 2000
+          },
+          "user_sim": {
+            "tvd": 0.02734375,
+            "ci95": [
+              0.001953125,
+              0.056640625
+            ],
+            "n_boot": 2000
+          }
+        },
+        "noisy_aer_probs": {
+          "0": 0.8515625,
+          "1": 0.1484375
+        },
+        "user_sim_probs": {
+          "0": 0.87109375,
+          "1": 0.12890625
+        },
+        "tvd_user_vs_ideal": {
+          "tvd": 0.017540359406726255,
+          "ci95": [
+            0.0010143280932737447,
+            0.037071609406726255
+          ],
+          "n_boot": 2000
+        },
+        "sampling_baseline_probs": {
+          "0": 0.861328125,
+          "1": 0.138671875
+        },
+        "theta": 0.7853981633974483
+      },
+      "ry_2": {
+        "shots": 1024,
+        "n_qubits": 1,
+        "hardware_probs": {
+          "0": 0.5,
+          "1": 0.5
+        },
+        "ideal_probs": {
+          "0": 0.5000000000000001,
+          "1": 0.4999999999999999
+        },
+        "tvd_vs_hardware": {
+          "ideal_statevector": {
+            "tvd": 1.1102230246251565e-16,
+            "ci95": [
+              0.000976562499999889,
+              0.03417968749999989
+            ],
+            "n_boot": 2000
+          },
+          "sampling_noise_baseline": {
+            "tvd": 0.009765625,
+            "ci95": [
+              0.0009765625,
+              0.0537109375
+            ],
+            "n_boot": 2000
+          },
+          "noisy_aer": {
+            "tvd": 0.0146484375,
+            "ci95": [
+              0.0009765625,
+              0.05859375
+            ],
+            "n_boot": 2000
+          },
+          "user_sim": {
+            "tvd": 0.015625,
+            "ci95": [
+              0.0009765625,
+              0.0615234375
+            ],
+            "n_boot": 2000
+          }
+        },
+        "noisy_aer_probs": {
+          "0": 0.5146484375,
+          "1": 0.4853515625
+        },
+        "user_sim_probs": {
+          "0": 0.515625,
+          "1": 0.484375
+        },
+        "tvd_user_vs_ideal": {
+          "tvd": 0.015624999999999889,
+          "ci95": [
+            0.000976562499999889,
+            0.04492187499999989
+          ],
+          "n_boot": 2000
+        },
+        "sampling_baseline_probs": {
+          "0": 0.509765625,
+          "1": 0.490234375
+        },
+        "theta": 1.5707963267948966
+      },
+      "ry_3": {
+        "shots": 1024,
+        "n_qubits": 1,
+        "hardware_probs": {
+          "0": 0.150390625,
+          "1": 0.849609375
+        },
+        "ideal_probs": {
+          "0": 0.1464466094067263,
+          "1": 0.8535533905932737
+        },
+        "tvd_vs_hardware": {
+          "ideal_statevector": {
+            "tvd": 0.003944015593273717,
+            "ci95": [
+              3.776559327371698e-05,
+              0.025428390593273717
+            ],
+            "n_boot": 2000
+          },
+          "sampling_noise_baseline": {
+            "tvd": 0.0029296875,
+            "ci95": [
+              0.0,
+              0.0361328125
+            ],
+            "n_boot": 2000
+          },
+          "noisy_aer": {
+            "tvd": 0.00390625,
+            "ci95": [
+              0.0009765625,
+              0.037109375
+            ],
+            "n_boot": 2000
+          },
+          "user_sim": {
+            "tvd": 0.0009765625,
+            "ci95": [
+              0.0,
+              0.0361328125
+            ],
+            "n_boot": 2000
+          }
+        },
+        "noisy_aer_probs": {
+          "0": 0.154296875,
+          "1": 0.845703125
+        },
+        "user_sim_probs": {
+          "0": 0.1494140625,
+          "1": 0.8505859375
+        },
+        "tvd_user_vs_ideal": {
+          "tvd": 0.002967453093273717,
+          "ci95": [
+            3.776559327371698e-05,
+            0.02633131018638996
+          ],
+          "n_boot": 2000
+        },
+        "sampling_baseline_probs": {
+          "0": 0.1533203125,
+          "1": 0.8466796875
+        },
+        "theta": 2.356194490192345
+      }
+    }
+  },
+  "chsh": {
+    "angles": {
+      "A": 0.0,
+      "A'": 1.5707963267948966,
+      "B": 0.7853981633974483,
+      "B'": -0.7853981633974483
+    },
+    "S": {
+      "hardware": 2.701171875,
+      "hardware_ci95": [
+        2.61328125,
+        2.787109375
+      ],
+      "ideal_statevector": 2.828427124746189,
+      "user_plain_quantacap": 2.865234375,
+      "user_plain_analytic_from_run_chsh": 2.8284271247461903,
+      "user_ybit": 2.41796875,
+      "user_ybit_analytic_from_run_chsh_y": 2.4022956242693754,
+      "noisy_aer": 2.3203125,
+      "sampling_baseline": 2.810546875,
+      "classical_chsh_bound": 2.0,
+      "tsirelson_bound": 2.8284271247461903
+    },
+    "interpretation": {
+      "what_S_gt_2_means": "Under the usual CHSH assumptions (locality, realism/outcome definiteness, fair sampling, freedom of choice, etc.), an experimental S>2 rules out local hidden-variable models for that physical setup. A classical simulator that computes quantum correlations can also output S>2; that does NOT make it a physical quantum computer, and it does NOT demonstrate an experimental Bell violation.",
+      "user_plain_source": "quantacap run_chsh: S is computed from quantum statevector / Born-rule measurement probabilities on a Bell state (quantum formulas evaluated classically).",
+      "user_ybit_source": "run_chsh_y: starts from the same entangled quantum statevector, then applies classical YBit/ZBit/GGraph modulations and blends toward a product distribution. Not a genuinely local model of the raw Bell experiment; also not physical quantum hardware.",
+      "no_quantum_advantage_claimed": true
+    },
+    "terms": {
+      "hardware": {
+        "AB": 0.708984375,
+        "AB'": 0.638671875,
+        "A'B": 0.630859375,
+        "A'B'": -0.72265625
+      },
+      "ideal": {
+        "AB": 0.7071067811865472,
+        "AB'": 0.7071067811865472,
+        "A'B": 0.7071067811865475,
+        "A'B'": -0.7071067811865472
+      },
+      "user_plain": {
+        "AB": 0.703125,
+        "AB'": 0.71875,
+        "A'B": 0.71875,
+        "A'B'": -0.724609375
+      },
+      "user_ybit": {
+        "AB": 0.60546875,
+        "AB'": 0.607421875,
+        "A'B": 0.62109375,
+        "A'B'": -0.583984375
+      }
+    },
+    "per_setting_tvd": {
+      "AB": {
+        "tvd_vs_hardware": {
+          "user_plain_quantacap": {
+            "tvd": 0.017578125,
+            "ci95": [
+              0.011694335937500001,
+              0.0654296875
+            ],
+            "n_boot": 2000
+          },
+          "user_ybit": {
+            "tvd": 0.0517578125,
+            "ci95": [
+              0.0283203125,
+              0.0869140625
+            ],
+            "n_boot": 2000
+          },
+          "ideal_statevector": {
+            "tvd": 0.033203125,
+            "ci95": [
+              0.010722832633447157,
+              0.0654296875
+            ],
+            "n_boot": 2000
+          },
+          "sampling_noise_baseline": {
+            "tvd": 0.033203125,
+            "ci95": [
+              0.0107421875,
+              0.07814941406249987
+            ],
+            "n_boot": 2000
+          },
+          "noisy_aer": {
+            "tvd": 0.0556640625,
+            "ci95": [
+              0.0302734375,
+              0.09377441406249987
+            ],
+            "n_boot": 2000
+          }
+        }
+      },
+      "AB'": {
+        "tvd_vs_hardware": {
+          "user_plain_quantacap": {
+            "tvd": 0.0400390625,
+            "ci95": [
+              0.01953125,
+              0.078125
+            ],
+            "n_boot": 2000
+          },
+          "user_ybit": {
+            "tvd": 0.0185546875,
+            "ci95": [
+              0.009765625,
+              0.0673828125
+            ],
+            "n_boot": 2000
+          },
+          "ideal_statevector": {
+            "tvd": 0.0342174530932738,
+            "ci95": [
+              0.01466732029663692,
+              0.0605846405932738
+            ],
+            "n_boot": 2000
+          },
+          "sampling_noise_baseline": {
+            "tvd": 0.041015625,
+            "ci95": [
+              0.01953125,
+              0.07619628906249987
+            ],
+            "n_boot": 2000
+          },
+          "noisy_aer": {
+            "tvd": 0.0205078125,
+            "ci95": [
+              0.009765625,
+              0.06252441406249987
+            ],
+            "n_boot": 2000
+          }
+        }
+      },
+      "A'B": {
+        "tvd_vs_hardware": {
+          "user_plain_quantacap": {
+            "tvd": 0.0439453125,
+            "ci95": [
+              0.021484375,
+              0.0869140625
+            ],
+            "n_boot": 2000
+          },
+          "user_ybit": {
+            "tvd": 0.02734375,
+            "ci95": [
+              0.009765625,
+              0.076171875
+            ],
+            "n_boot": 2000
+          },
+          "ideal_statevector": {
+            "tvd": 0.03812370309327384,
+            "ci95": [
+              0.020526223226721,
+              0.06549139508585779
+            ],
+            "n_boot": 2000
+          },
+          "sampling_noise_baseline": {
+            "tvd": 0.0546875,
+            "ci95": [
+              0.0234375,
+              0.099609375
+            ],
+            "n_boot": 2000
+          },
+          "noisy_aer": {
+            "tvd": 0.033203125,
+            "ci95": [
+              0.01171875,
+              0.080078125
+            ],
+            "n_boot": 2000
+          }
+        }
+      },
+      "A'B'": {
+        "tvd_vs_hardware": {
+          "user_plain_quantacap": {
+            "tvd": 0.0517578125,
+            "ci95": [
+              0.017578125,
+              0.09765625
+            ],
+            "n_boot": 2000
+          },
+          "user_ybit": {
+            "tvd": 0.0703125,
+            "ci95": [
+              0.0478515625,
+              0.1162109375
+            ],
+            "n_boot": 2000
+          },
+          "ideal_statevector": {
+            "tvd": 0.02734375000000002,
+            "ci95": [
+              0.009746270133447234,
+              0.060527992203363155
+            ],
+            "n_boot": 2000
+          },
+          "sampling_noise_baseline": {
+            "tvd": 0.0205078125,
+            "ci95": [
+              0.009765625,
+              0.06640625
+            ],
+            "n_boot": 2000
+          },
+          "noisy_aer": {
+            "tvd": 0.09765625,
+            "ci95": [
+              0.0663818359375,
+              0.1328125
+            ],
+            "n_boot": 2000
+          }
+        }
+      }
+    },
+    "mean_tvd_vs_hardware": {
+      "user_plain_quantacap": 0.038330078125,
+      "user_ybit": 0.0419921875,
+      "ideal_statevector": 0.033222007796636914,
+      "sampling_noise_baseline": 0.037353515625,
+      "noisy_aer": 0.0517578125
+    },
+    "ybit_mod": {
+      "phiA": 0.006235223018217882,
+      "phiB": 0.06489198330325521,
+      "etaA": 1.0,
+      "etaB": 1.0,
+      "lam": 0.85,
+      "eps": 0.02,
+      "delta": 0.03
+    }
+  },
+  "random_bits": {
+    "status": "exploratory, uncertified",
+    "n_bits": 2000,
+    "source": "single-qubit Hadamard + Z-measure on ibm_marrakesh; counts expanded and shuffled \u2014 not a certified QRNG protocol",
+    "bias": {
+      "ones_fraction": 0.515,
+      "zeros_fraction": 0.485,
+      "expected": 0.5
+    },
+    "serial_correlation_lag1": -0.033416488834119844,
+    "serial_correlation_lag2": 0.021168743719339942,
+    "nist_sp800_22_monobit": {
+      "n": 2000,
+      "S_n": 60,
+      "p_value": 0.17971249487899985,
+      "pass_p_ge_0.01": true
+    },
+    "nist_sp800_22_runs": {
+      "n": 2000,
+      "pi": 0.515,
+      "V_n": 1033,
+      "p_value": 0.12916073645351672,
+      "pass_p_ge_0.01": true
+    },
+    "certification_note": "Passing monobit/runs is a minimal sanity check only. Cryptographic or scientific certification requires a proper QRNG protocol (entropy source characterization, side-channel analysis, composition theorems, etc.). Do not treat these bits as trusted randomness."
+  },
+  "summary_tvd_vs_hardware": {
+    "bell": {
+      "ideal_statevector": {
+        "tvd": 0.02880859375,
+        "ci95": [
+          0.0224609375,
+          0.04052734375
+        ]
+      },
+      "sampling_noise_baseline": {
+        "tvd": 0.02880859375,
+        "ci95": [
+          0.0224609375,
+          0.0517578125
+        ]
+      },
+      "noisy_aer": {
+        "tvd": 0.064453125,
+        "ci95": [
+          0.0498046875,
+          0.08056640625
+        ]
+      },
+      "user_sim": {
+        "tvd": 0.02880859375,
+        "ci95": [
+          0.0224609375,
+          0.05030517578124993
+        ]
+      }
+    },
+    "ghz3": {
+      "ideal_statevector": {
+        "tvd": 0.0283203125,
+        "ci95": [
+          0.02197265625,
+          0.04638671875
+        ]
+      },
+      "sampling_noise_baseline": {
+        "tvd": 0.0283203125,
+        "ci95": [
+          0.02294921875,
+          0.056640625
+        ]
+      },
+      "noisy_aer": {
+        "tvd": 0.0068359375,
+        "ci95": [
+          0.00830078125,
+          0.04298095703124993
+        ]
+      },
+      "user_sim": {
+        "tvd": 0.0283203125,
+        "ci95": [
+          0.02197265625,
+          0.04931640625
+        ]
+      }
+    },
+    "ry_mean": {
+      "user_sim": 0.01171875,
+      "ideal_statevector": 0.004169273421636893,
+      "sampling_noise_baseline": 0.00830078125,
+      "noisy_aer": 0.007080078125
+    },
+    "chsh_mean": {
+      "user_plain_quantacap": 0.038330078125,
+      "user_ybit": 0.0419921875,
+      "ideal_statevector": 0.033222007796636914,
+      "sampling_noise_baseline": 0.037353515625,
+      "noisy_aer": 0.0517578125
+    }
+  }
+}

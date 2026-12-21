@@ -1,0 +1,75 @@
+{'net': 'M', 'manip': 'ablate_random50', 'seed': 0, 'N': 2900, 'E': 425930, 'n_removed': 50, 'MemoryCapacity': 8.502789906854792, 'NARMA10_NRMSE': 0.5076472402561475, 'sec': 27.321568489074707}
+{'net': 'M', 'manip': 'ablate_random600', 'seed': 0, 'N': 2350, 'E': 281113, 'n_removed': 600, 'MemoryCapacity': 8.635875589815495, 'NARMA10_NRMSE': 0.5077499293759501, 'sec': 23.043351888656616}
+{'net': 'M', 'manip': 'flip_inhib_to_exc', 'seed': 0, 'N': 2950, 'E': 439492, 'MemoryCapacity': 6.528373535662267, 'NARMA10_NRMSE': 0.5616366121636887, 'sec': 52.24398374557495}
+{'net': 'M', 'manip': 'remove_inhib_edges', 'seed': 0, 'N': 2950, 'E': 242274, 'edges_removed': 197218, 'MemoryCapacity': 6.27737791429148, 'NARMA10_NRMSE': 0.5692290095552216, 'sec': 40.58582854270935}
+{'net': 'M', 'manip': 'weight_shuffle_same_topology', 'seed': 0, 'N': 2950, 'E': 439492, 'MemoryCapacity': 5.150760414073492, 'NARMA10_NRMSE': 0.478318092129702, 'sec': 33.10105800628662}
+{'net': 'M', 'manip': 'shuffle_neuron_signs', 'seed': 0, 'N': 2950, 'E': 439492, 'MemoryCapacity': 7.616661714845211, 'NARMA10_NRMSE': 0.5190890260300052, 'sec': 51.25301146507263}
+{'net': 'M', 'manip': 'shuffle_within_type', 'seed': 0, 'N': 2950, 'E': 357068, 'dropped_dupes': 82424, 'MemoryCapacity': 9.62991022848652, 'NARMA10_NRMSE': 0.495936152703338, 'sec': 41.21406078338623}
+{'net': 'M', 'manip': 'cut_reciprocal_one_direction', 'seed': 0, 'N': 2950, 'E': 339013, 'edges_removed': 100479, 'MemoryCapacity': 9.738415591779031, 'NARMA10_NRMSE': 0.4974963220295399, 'sec': 28.18372106552124}
+{'net': 'M', 'manip': 'cut_random_nonreciprocal_ctrl', 'seed': 0, 'N': 2950, 'E': 339013, 'edges_removed': 100479, 'MemoryCapacity': 8.615322785000545, 'NARMA10_NRMSE': 0.5101844584022309, 'sec': 30.853269338607788}
+{'net': 'M', 'manip': 'REAL', 'seed': 1, 'N': 2950, 'E': 439492, 'MemoryCapacity': 8.374800587002921, 'NARMA10_NRMSE': 0.49798516060951203, 'sec': 56.16309833526611}
+{'net': 'M', 'manip': 'ablate_EPG', 'seed': 1, 'N': 2900, 'E': 410590, 'n_removed': 50, 'MemoryCapacity': 8.399357888510318, 'NARMA10_NRMSE': 0.5182848932076255, 'sec': 65.90012097358704}
+{'net': 'M', 'manip': 'ablate_PEN', 'seed': 1, 'N': 2908, 'E': 428501, 'n_removed': 42, 'MemoryCapacity': 8.220762691462172, 'NARMA10_NRMSE': 0.5219461624901842, 'sec': 99.77671933174133}
+{'net': 'M', 'manip': 'ablate_PEG', 'seed': 1, 'N': 2932, 'E': 436353, 'n_removed': 18, 'MemoryCapacity': 8.721841948482925, 'NARMA10_NRMSE': 0.508164654469324, 'sec': 64.52907371520996}
+{'net': 'M', 'manip': 'ablate_Delta7', 'seed': 1, 'N': 2908, 'E': 428703, 'n_removed': 42, 'MemoryCapacity': 8.495555578048252, 'NARMA10_NRMSE': 0.4991029051752822, 'sec': 45.17791271209717}
+{'net': 'M', 'manip': 'ablate_PFL', 'seed': 1, 'N': 2900, 'E': 425206, 'n_removed': 50, 'MemoryCapacity': 8.579854551826978, 'NARMA10_NRMSE': 0.49136642286430865, 'sec': 32.23162770271301}
+{'net': 'M', 'manip': 'ablate_ER_ring', 'seed': 1, 'N': 2668, 'E': 384813, 'n_removed': 282, 'MemoryCapacity': 9.876773014856782, 'NARMA10_NRMSE': 0.4513111725899001, 'sec': 44.554306507110596}
+{'net': 'M', 'manip': 'ablate_ExR', 'seed': 1, 'N': 2924, 'E': 422653, 'n_removed': 26, 'MemoryCapacity': 8.074360629513414, 'NARMA10_NRMSE': 0.5146943191845353, 'sec': 69.4529767036438}
+{'net': 'M', 'manip': 'ablate_FB_tangential', 'seed': 1, 'N': 2375, 'E': 209650, 'n_removed': 575, 'MemoryCapacity': 8.671816782521468, 'NARMA10_NRMSE': 0.5123267717339206, 'sec': 101.52698159217834}
+{'net': 'M', 'manip': 'ablate_hDelta', 'seed': 1, 'N': 2761, 'E': 365565, 'n_removed': 189, 'MemoryCapacity': 8.285433266969806, 'NARMA10_NRMSE': 0.5066915549899503, 'sec': 180.07291865348816}
+{'net': 'M', 'manip': 'ablate_vDelta', 'seed': 1, 'N': 2520, 'E': 368002, 'n_removed': 430, 'MemoryCapacity': 8.4186928073763, 'NARMA10_NRMSE': 0.5004569359900359, 'sec': 129.21469354629517}
+{'net': 'M', 'manip': 'ablate_PFN_all', 'seed': 1, 'N': 2494, 'E': 376309, 'n_removed': 456, 'MemoryCapacity': 8.305522789381149, 'NARMA10_NRMSE': 0.501129210164357, 'sec': 118.98640871047974}
+{'net': 'M', 'manip': 'ablate_FC_FS_FR', 'seed': 1, 'N': 2331, 'E': 312152, 'n_removed': 619, 'MemoryCapacity': 8.68877167335469, 'NARMA10_NRMSE': 0.5015824561288773, 'sec': 70.53400778770447}
+{'net': 'M', 'manip': 'ablate_random50', 'seed': 1, 'N': 2900, 'E': 425511, 'n_removed': 50, 'MemoryCapacity': 8.815949518209177, 'NARMA10_NRMSE': 0.5001515978055368, 'sec': 255.91364097595215}
+{'net': 'M', 'manip': 'ablate_random600', 'seed': 1, 'N': 2350, 'E': 279889, 'n_removed': 600, 'MemoryCapacity': 8.893031803914576, 'NARMA10_NRMSE': 0.47890192411535476, 'sec': 214.88867592811584}
+{'net': 'M', 'manip': 'flip_inhib_to_exc', 'seed': 1, 'N': 2950, 'E': 439492, 'MemoryCapacity': 6.507113303785536, 'NARMA10_NRMSE': 0.5445303262956468, 'sec': 163.48965668678284}
+{'net': 'M', 'manip': 'remove_inhib_edges', 'seed': 1, 'N': 2950, 'E': 242274, 'edges_removed': 197218, 'MemoryCapacity': 5.849133878284117, 'NARMA10_NRMSE': 0.5432942101674726, 'sec': 118.69811463356018}
+{'net': 'M', 'manip': 'weight_shuffle_same_topology', 'seed': 1, 'N': 2950, 'E': 439492, 'MemoryCapacity': 4.701653795971784, 'NARMA10_NRMSE': 0.4112303936183618, 'sec': 215.63350129127502}
+{'net': 'M', 'manip': 'shuffle_neuron_signs', 'seed': 1, 'N': 2950, 'E': 439492, 'MemoryCapacity': 6.799469618417038, 'NARMA10_NRMSE': 0.5172245002387, 'sec': 356.3706600666046}
+{'net': 'M', 'manip': 'shuffle_within_type', 'seed': 1, 'N': 2950, 'E': 357085, 'dropped_dupes': 82407, 'MemoryCapacity': 9.184212046095865, 'NARMA10_NRMSE': 0.47792441519355516, 'sec': 318.67822551727295}
+{'net': 'M', 'manip': 'cut_reciprocal_one_direction', 'seed': 1, 'N': 2950, 'E': 339013, 'edges_removed': 100479, 'MemoryCapacity': 8.955215127347307, 'NARMA10_NRMSE': 0.4853632507932034, 'sec': 302.4049074649811}
+{'net': 'M', 'manip': 'cut_random_nonreciprocal_ctrl', 'seed': 1, 'N': 2950, 'E': 339013, 'edges_removed': 100479, 'MemoryCapacity': 8.3648891340481, 'NARMA10_NRMSE': 0.5016049354076159, 'sec': 292.30286145210266}
+{'net': 'M', 'manip': 'REAL', 'seed': 2, 'N': 2950, 'E': 439492, 'MemoryCapacity': 8.242800799259362, 'NARMA10_NRMSE': 0.500850297174503, 'sec': 170.50785326957703}
+{'net': 'M', 'manip': 'ablate_EPG', 'seed': 2, 'N': 2900, 'E': 410590, 'n_removed': 50, 'MemoryCapacity': 7.759674254184378, 'NARMA10_NRMSE': 0.5330362252871118, 'sec': 38.056102991104126}
+{'net': 'M', 'manip': 'ablate_PEN', 'seed': 2, 'N': 2908, 'E': 428501, 'n_removed': 42, 'MemoryCapacity': 8.051473065784739, 'NARMA10_NRMSE': 0.5339506183169745, 'sec': 31.24387788772583}
+{'net': 'M', 'manip': 'ablate_PEG', 'seed': 2, 'N': 2932, 'E': 436353, 'n_removed': 18, 'MemoryCapacity': 8.079850867499635, 'NARMA10_NRMSE': 0.515542485814995, 'sec': 38.144166231155396}
+{'net': 'M', 'manip': 'ablate_Delta7', 'seed': 2, 'N': 2908, 'E': 428703, 'n_removed': 42, 'MemoryCapacity': 8.055939899542759, 'NARMA10_NRMSE': 0.5003924908443405, 'sec': 31.46485996246338}
+{'net': 'M', 'manip': 'ablate_PFL', 'seed': 2, 'N': 2900, 'E': 425206, 'n_removed': 50, 'MemoryCapacity': 8.599054886376528, 'NARMA10_NRMSE': 0.5147902182858847, 'sec': 48.9253363609314}
+{'net': 'M', 'manip': 'ablate_ER_ring', 'seed': 2, 'N': 2668, 'E': 384813, 'n_removed': 282, 'MemoryCapacity': 9.958103896115386, 'NARMA10_NRMSE': 0.45732313702577665, 'sec': 40.47647190093994}
+{'net': 'M', 'manip': 'ablate_ExR', 'seed': 2, 'N': 2924, 'E': 422653, 'n_removed': 26, 'MemoryCapacity': 7.73605897758288, 'NARMA10_NRMSE': 0.5208547272977494, 'sec': 26.24250316619873}
+{'net': 'M', 'manip': 'ablate_FB_tangential', 'seed': 2, 'N': 2375, 'E': 209650, 'n_removed': 575, 'MemoryCapacity': 8.094731567134398, 'NARMA10_NRMSE': 0.5065652307036171, 'sec': 19.967567920684814}
+{'net': 'M', 'manip': 'ablate_hDelta', 'seed': 2, 'N': 2761, 'E': 365565, 'n_removed': 189, 'MemoryCapacity': 8.181744098180966, 'NARMA10_NRMSE': 0.5099211040021753, 'sec': 24.57578444480896}
+{'net': 'M', 'manip': 'ablate_vDelta', 'seed': 2, 'N': 2520, 'E': 368002, 'n_removed': 430, 'MemoryCapacity': 8.313911930783998, 'NARMA10_NRMSE': 0.49643049193502226, 'sec': 29.506401777267456}
+{'net': 'M', 'manip': 'ablate_PFN_all', 'seed': 2, 'N': 2494, 'E': 376309, 'n_removed': 456, 'MemoryCapacity': 8.25091421491819, 'NARMA10_NRMSE': 0.5057396359891815, 'sec': 42.20441126823425}
+{'net': 'M', 'manip': 'ablate_FC_FS_FR', 'seed': 2, 'N': 2331, 'E': 312152, 'n_removed': 619, 'MemoryCapacity': 8.252784459709256, 'NARMA10_NRMSE': 0.49361116010706274, 'sec': 20.80865168571472}
+{'net': 'M', 'manip': 'ablate_random50', 'seed': 2, 'N': 2900, 'E': 424760, 'n_removed': 50, 'MemoryCapacity': 8.404524246260886, 'NARMA10_NRMSE': 0.5131173394829417, 'sec': 48.93528628349304}
+{'net': 'M', 'manip': 'ablate_random600', 'seed': 2, 'N': 2350, 'E': 280941, 'n_removed': 600, 'MemoryCapacity': 8.051955794142717, 'NARMA10_NRMSE': 0.5155118221978544, 'sec': 27.437413454055786}
+{'net': 'M', 'manip': 'flip_inhib_to_exc', 'seed': 2, 'N': 2950, 'E': 439492, 'MemoryCapacity': 6.124620366205682, 'NARMA10_NRMSE': 0.5521947962468333, 'sec': 40.20139956474304}
+{'net': 'M', 'manip': 'remove_inhib_edges', 'seed': 2, 'N': 2950, 'E': 242274, 'edges_removed': 197218, 'MemoryCapacity': 6.128220004078849, 'NARMA10_NRMSE': 0.5561336804634264, 'sec': 45.031065940856934}
+{'net': 'M', 'manip': 'weight_shuffle_same_topology', 'seed': 2, 'N': 2950, 'E': 439492, 'MemoryCapacity': 5.816364494230088, 'NARMA10_NRMSE': 0.4649055753601712, 'sec': 44.261101961135864}
+{'net': 'M', 'manip': 'shuffle_neuron_signs', 'seed': 2, 'N': 2950, 'E': 439492, 'MemoryCapacity': 7.205400790917023, 'NARMA10_NRMSE': 0.5311051849342491, 'sec': 20.919284105300903}
+{'net': 'M', 'manip': 'shuffle_within_type', 'seed': 2, 'N': 2950, 'E': 357124, 'dropped_dupes': 82368, 'MemoryCapacity': 8.771643244941128, 'NARMA10_NRMSE': 0.4948950760895728, 'sec': 78.45035314559937}
+{'net': 'M', 'manip': 'cut_reciprocal_one_direction', 'seed': 2, 'N': 2950, 'E': 339013, 'edges_removed': 100479, 'MemoryCapacity': 9.142428124159553, 'NARMA10_NRMSE': 0.49242574050657917, 'sec': 51.057464361190796}
+{'net': 'M', 'manip': 'cut_random_nonreciprocal_ctrl', 'seed': 2, 'N': 2950, 'E': 339013, 'edges_removed': 100479, 'MemoryCapacity': 8.053265997165528, 'NARMA10_NRMSE': 0.5033351073498893, 'sec': 43.476885080337524}
+{'net': 'M', 'manip': 'REAL', 'seed': 3, 'N': 2950, 'E': 439492, 'MemoryCapacity': 7.477311284485856, 'NARMA10_NRMSE': 0.507764580123472, 'sec': 49.83739876747131}
+{'net': 'M', 'manip': 'ablate_EPG', 'seed': 3, 'N': 2900, 'E': 410590, 'n_removed': 50, 'MemoryCapacity': 7.251494985319749, 'NARMA10_NRMSE': 0.5084611472739708, 'sec': 56.26959562301636}
+{'net': 'M', 'manip': 'ablate_PEN', 'seed': 3, 'N': 2908, 'E': 428501, 'n_removed': 42, 'MemoryCapacity': 7.123940900372023, 'NARMA10_NRMSE': 0.5190139385234421, 'sec': 71.02952647209167}
+{'net': 'M', 'manip': 'ablate_PEG', 'seed': 3, 'N': 2932, 'E': 436353, 'n_removed': 18, 'MemoryCapacity': 7.635959794745627, 'NARMA10_NRMSE': 0.4935405231870113, 'sec': 39.430225133895874}
+{'net': 'M', 'manip': 'ablate_Delta7', 'seed': 3, 'N': 2908, 'E': 428703, 'n_removed': 42, 'MemoryCapacity': 7.414784133770476, 'NARMA10_NRMSE': 0.5220323905051228, 'sec': 41.67164707183838}
+{'net': 'M', 'manip': 'ablate_PFL', 'seed': 3, 'N': 2900, 'E': 425206, 'n_removed': 50, 'MemoryCapacity': 8.162795403451735, 'NARMA10_NRMSE': 0.49299297097766787, 'sec': 55.71630907058716}
+{'net': 'M', 'manip': 'ablate_ER_ring', 'seed': 3, 'N': 2668, 'E': 384813, 'n_removed': 282, 'MemoryCapacity': 9.315003728069335, 'NARMA10_NRMSE': 0.4557533413161212, 'sec': 38.574854373931885}
+{'net': 'M', 'manip': 'ablate_ExR', 'seed': 3, 'N': 2924, 'E': 422653, 'n_removed': 26, 'MemoryCapacity': 7.350427223787942, 'NARMA10_NRMSE': 0.5191040210197073, 'sec': 38.28011131286621}
+{'net': 'M', 'manip': 'ablate_FB_tangential', 'seed': 3, 'N': 2375, 'E': 209650, 'n_removed': 575, 'MemoryCapacity': 7.877275203847921, 'NARMA10_NRMSE': 0.49532656900124, 'sec': 25.775612354278564}
+{'net': 'M', 'manip': 'ablate_hDelta', 'seed': 3, 'N': 2761, 'E': 365565, 'n_removed': 189, 'MemoryCapacity': 7.556740528907172, 'NARMA10_NRMSE': 0.5059703143860682, 'sec': 35.87835645675659}
+{'net': 'M', 'manip': 'ablate_vDelta', 'seed': 3, 'N': 2520, 'E': 368002, 'n_removed': 430, 'MemoryCapacity': 7.769255597778114, 'NARMA10_NRMSE': 0.49572619559091463, 'sec': 61.2748167514801}
+{'net': 'M', 'manip': 'ablate_PFN_all', 'seed': 3, 'N': 2494, 'E': 376309, 'n_removed': 456, 'MemoryCapacity': 7.7510735621677815, 'NARMA10_NRMSE': 0.49486991492316973, 'sec': 29.77091145515442}
+{'net': 'M', 'manip': 'ablate_FC_FS_FR', 'seed': 3, 'N': 2331, 'E': 312152, 'n_removed': 619, 'MemoryCapacity': 7.68913900955507, 'NARMA10_NRMSE': 0.5012673865351431, 'sec': 33.00796866416931}
+{'net': 'M', 'manip': 'ablate_random50', 'seed': 3, 'N': 2900, 'E': 424806, 'n_removed': 50, 'MemoryCapacity': 7.692419890689747, 'NARMA10_NRMSE': 0.49866391861134124, 'sec': 34.13076710700989}
+{'net': 'M', 'manip': 'ablate_random600', 'seed': 3, 'N': 2350, 'E': 277830, 'n_removed': 600, 'MemoryCapacity': 8.303353706552295, 'NARMA10_NRMSE': 0.4845018246386116, 'sec': 17.147420167922974}
+{'net': 'M', 'manip': 'flip_inhib_to_exc', 'seed': 3, 'N': 2950, 'E': 439492, 'MemoryCapacity': 5.463957986954435, 'NARMA10_NRMSE': 0.5588976994024558, 'sec': 31.071309804916382}
+{'net': 'M', 'manip': 'remove_inhib_edges', 'seed': 3, 'N': 2950, 'E': 242274, 'edges_removed': 197218, 'MemoryCapacity': 5.709856175750884, 'NARMA10_NRMSE': 0.5593241820492626, 'sec': 30.923460960388184}
+{'net': 'M', 'manip': 'weight_shuffle_same_topology', 'seed': 3, 'N': 2950, 'E': 439492, 'MemoryCapacity': 5.38709241540891, 'NARMA10_NRMSE': 0.4041852761186099, 'sec': 33.00867319107056}
+{'net': 'M', 'manip': 'shuffle_neuron_signs', 'seed': 3, 'N': 2950, 'E': 439492, 'MemoryCapacity': 6.338250037172257, 'NARMA10_NRMSE': 0.5275494639762821, 'sec': 30.1140456199646}
+{'net': 'M', 'manip': 'shuffle_within_type', 'seed': 3, 'N': 2950, 'E': 357119, 'dropped_dupes': 82373, 'MemoryCapacity': 8.134620072650375, 'NARMA10_NRMSE': 0.4764154015171178, 'sec': 19.414740324020386}
+{'net': 'M', 'manip': 'cut_reciprocal_one_direction', 'seed': 3, 'N': 2950, 'E': 339013, 'edges_removed': 100479, 'MemoryCapacity': 8.512786143719456, 'NARMA10_NRMSE': 0.4813544538478914, 'sec': 10.537129640579224}
+{'net': 'M', 'manip': 'cut_random_nonreciprocal_ctrl', 'seed': 3, 'N': 2950, 'E': 339013, 'edges_removed': 100479, 'MemoryCapacity': 7.343427658347663, 'NARMA10_NRMSE': 0.512727349885637, 'sec': 10.070369958877563}

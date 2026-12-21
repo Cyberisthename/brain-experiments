@@ -1,0 +1,28 @@
+[2026-11-03T11:21:57.754069-05:00] Full QDR analysis start (no QPU)
+[2026-11-03T11:21:57.755524-05:00] cal q45 T1=148.14us T2=135.87us source=/workspace/ibmq/qdr/share/calibration_prior_qec_map.json
+[2026-11-03T11:21:57.756447-05:00] usage: {'A_ramsey': 14, 'B_process': 35, 'C_zz': 10} sum_charge=59 account_delta=73
+[2026-11-03T11:21:57.756689-05:00] A reused: T2*=80.50 echo=84.44
+[2026-11-03T11:21:57.787870-05:00] B generator success=True cost=0.0400
+[2026-11-03T11:21:57.788259-05:00] B A=
+[[-0.01767356 -0.00823566 -0.00065919]
+ [ 0.00869872 -0.01698606  0.00214083]
+ [ 0.00252704  0.001089   -0.01337106]]
+b=[ 0.00134841 -0.00065185  0.01133076]
+[2026-11-03T11:21:58.794940-05:00] semigroup mean fro=0.1805 CI=[0.15278064369950115, 0.20974312254156122]
+[2026-11-03T11:21:59.956158-05:00] B held ideal: NLL=66335.4 CI=[64636.126782597006, 67889.67952177483] TVD=0.1063 L2=0.4583
+[2026-11-03T11:21:59.956198-05:00] B held cal_lindblad: NLL=23187.1 CI=[22821.16490754342, 23554.92790485453] TVD=0.0582 L2=0.2346
+[2026-11-03T11:21:59.956206-05:00] B held cal_lindblad_plus_ramsey_detuning: NLL=23300.2 CI=[22940.887584985503, 23669.965886078724] TVD=0.0665 L2=0.2620
+[2026-11-03T11:21:59.956212-05:00] B held learned_bloch_Ab: NLL=21509.7 CI=[21374.436341011067, 21648.932168359224] TVD=0.0205 L2=0.0825
+[2026-11-03T11:22:00.266578-05:00] C n=0 fit {'V0': 0.9457662454217737, 'T2_star_us': 81.74836307419677, 'omega_rad_per_us': 0.007934380289644325, 'phi': 0.01947294187950729, 'success': True}
+[2026-11-03T11:22:00.268975-05:00] C n=1 fit {'V0': 0.9851442819355842, 'T2_star_us': 47.55834133930597, 'omega_rad_per_us': -0.04952515536559802, 'phi': 0.03822336543893082, 'success': True}
+[2026-11-03T11:22:00.504863-05:00] C held fitted: NLL=4448.7 CI=[4369.069586704947, 4526.527832896844] TVD=0.0103
+[2026-11-03T11:22:00.504895-05:00] C held shared_omega0_eta: NLL=4461.2 CI=[4374.049571188079, 4543.988693404106] TVD=0.0187
+[2026-11-03T11:22:00.504901-05:00] C held no_conditional: NLL=4851.1 CI=[4769.104743269011, 4933.972044097816] TVD=0.0977
+[2026-11-03T11:22:00.504905-05:00] C held ideal_no_zz: NLL=5824.1 CI=[5675.088737776141, 5979.602522125609] TVD=0.1612
+[2026-11-03T11:22:00.641684-05:00] HYP H_A_fitted_beats_ideal_held: PASS {'detail': {'win_signal': 'held-out NLL/TVD of fitted Ramsey vs ideal (no decay) and vs cal T2 exponential', 'fitted_beats_ideal_on_held': True, 'fitted_beats_cal_T2_on_held_nll': True, 'fitted_nll_ci95': [2004.0280871561208, 2132.593476609303], 'cal_nll_ci95': [2038.4403997975417, 2203.8377078855847], 'cis_overlap': True, 'pass_prereg_primary': True, 'cal_comparison_status': 'fitted better NLL than cal-T2 envelope with same w,phi'}}
+[2026-11-03T11:22:00.641716-05:00] HYP H_A_fitted_beats_cal_T2_held_nll: PASS {'cis_overlap': True, 'note': 'Point estimate wins but bootstrap NLL CIs overlap → not decisive.'}
+[2026-11-03T11:22:00.641725-05:00] HYP H_B_learned_Ab_beats_ideal_held: PASS {'learned_nll': 21509.735589634234, 'ideal_nll': 66335.43458283444}
+[2026-11-03T11:22:00.641734-05:00] HYP H_B_learned_Ab_beats_cal_lindblad_held: PASS {'learned_nll': 21509.735589634234, 'cal_nll': 23187.126263494833, 'learned_ci': [21374.436341011067, 21648.932168359224], 'cal_ci': [22821.16490754342, 23554.92790485453]}
+[2026-11-03T11:22:00.641741-05:00] HYP H_B_semigroup_holds: FAIL {'mean_fro': 0.18046520332948562, 'ci95': [0.15278064369950115, 0.20974312254156122], 'note': 'FAIL to hold composition exactly; do NOT claim non-Markovianity.'}
+[2026-11-03T11:22:00.641746-05:00] HYP H_C_eta_improves_held_vs_no_conditional: PASS {'decisive_ci_nonoverlap': True, 'eta_Hz': -9144.969127296827}
+[2026-11-03T11:22:00.641749-05:00] HYP H_layer4_memory_required: FAIL {'accepted_by_rule': False}

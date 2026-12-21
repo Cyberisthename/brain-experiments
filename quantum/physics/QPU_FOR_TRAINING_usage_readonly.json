@@ -1,0 +1,38 @@
+{
+  "queried_at_et": "2026-11-16T13:02:21.311346+00:00",
+  "submitted": false,
+  "mode": "read_only_usage_only",
+  "usage_consumed_seconds": 297,
+  "usage_limit_seconds": 600,
+  "usage_remaining_seconds": 303,
+  "usage_period": {
+    "start_time": "2026-10-19T13:02:21.277Z",
+    "end_time": "2026-11-16T13:02:21.277Z"
+  },
+  "usage_limit_reached": false,
+  "raw_keys": [
+    "instance_id",
+    "plan_id",
+    "usage_consumed_ru",
+    "usage_consumed_seconds",
+    "usage_limit_reached",
+    "usage_limit_ru",
+    "usage_limit_seconds",
+    "usage_period",
+    "usage_remaining_ru",
+    "usage_remaining_seconds"
+  ],
+  "usage_safe": {
+    "usage_consumed_seconds": 297,
+    "usage_consumed_ru": 4.812875,
+    "usage_period": {
+      "start_time": "2026-10-19T13:02:21.277Z",
+      "end_time": "2026-11-16T13:02:21.277Z"
+    },
+    "usage_limit_seconds": 600,
+    "usage_limit_ru": 10,
+    "usage_limit_reached": false,
+    "usage_remaining_seconds": 303,
+    "usage_remaining_ru": 5.187125
+  }
+}

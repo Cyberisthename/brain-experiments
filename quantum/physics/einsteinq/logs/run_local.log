@@ -1,0 +1,10 @@
+Total pubs: 12
+qiskit_runtime_service._discover_account:WARNING:2026-11-05 18:28:28,500: Loading account with the given token. A saved account will not be used.
+qiskit_runtime_service.__init__:WARNING:2026-11-05 18:28:31,209: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-11-05 18:28:31,209: Using instance: open-instance, plan: open
+GATE: PASS
+  PASS rindler κ=0.5: S_exact=0.1552 S_meas=0.1431 |dS|=0.0121
+  PASS rindler κ=1.0: S_exact=0.1552 S_meas=0.1434 |dS|=0.0117
+  PASS rindler κ=2.0: S_exact=0.1552 S_meas=0.1573 |dS|=0.0022
+  PASS flat κ=None: S_exact=0.4133 S_meas=0.3936 |dS|=0.0197
+Wrote local_results.json gate_passed= True

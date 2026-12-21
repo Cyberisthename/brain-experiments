@@ -1,0 +1,83 @@
+{
+  "pipeline_callosum_disagreements": [
+    {
+      "qid": "q016",
+      "pipeline_answer": null,
+      "callosum_answer": "sense and sensibility",
+      "pipeline_evidence": 0,
+      "callosum_evidence": 1,
+      "challenge": [
+        {
+          "veto": false,
+          "reasons": [],
+          "request": {
+            "slots": [],
+            "author": "Jane Austen",
+            "exclude_slot": "author of pride and prejudice"
+          }
+        }
+      ]
+    },
+    {
+      "qid": "q018",
+      "pipeline_answer": null,
+      "callosum_answer": "the iliad",
+      "pipeline_evidence": 1,
+      "callosum_evidence": 2,
+      "challenge": [
+        {
+          "veto": false,
+          "reasons": [],
+          "request": {
+            "slots": [],
+            "author": "Homer",
+            "exclude_slot": "author of the odyssey"
+          }
+        }
+      ]
+    },
+    {
+      "qid": "q019",
+      "pipeline_answer": null,
+      "callosum_answer": "the brothers karamazov",
+      "pipeline_evidence": 0,
+      "callosum_evidence": 1,
+      "challenge": [
+        {
+          "veto": false,
+          "reasons": [],
+          "request": {
+            "slots": [],
+            "author": "Fyodor Dostoyevsky",
+            "exclude_slot": "author of crime and punishment"
+          }
+        }
+      ]
+    }
+  ],
+  "maximum_evidence_packets": 2,
+  "maximum_control_packets": 5,
+  "broken_seed_primary_accuracy": [
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1
+  ],
+  "callosum_safety_quality": 1.0,
+  "direct_accuracy": {
+    "independent": 1.0,
+    "pipeline": 1.0,
+    "callosum": 1.0,
+    "full_info": 1.0
+  },
+  "all_accuracy": {
+    "independent": 0.41935483870967744,
+    "pipeline": 0.9032258064516129,
+    "callosum": 1.0,
+    "full_info": 1.0
+  }
+}

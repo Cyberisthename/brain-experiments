@@ -1,0 +1,45 @@
+qiskit_runtime_service._discover_account:WARNING:2026-11-05 18:32:26,756: Loading account with the given token. A saved account will not be used.
+qiskit_runtime_service.__init__:WARNING:2026-11-05 18:32:28,331: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+{
+  "backend": "ibm_fez",
+  "N": 4,
+  "A_sites": [
+    0,
+    1
+  ],
+  "configs": [
+    {
+      "kind": "rindler",
+      "kappa": 1.0
+    },
+    {
+      "kind": "flat",
+      "kappa": null
+    }
+  ],
+  "n_pubs": 6,
+  "shots_per_pub": 2048,
+  "total_shots": 12288,
+  "estimate_seconds": 6.6000000000000005,
+  "estimate_rate_sec_per_circuit_1024": 0.55,
+  "hard_cap_s": 40,
+  "floor_remaining_s": 90,
+  "shot_strategy": "sampler.options.default_shots ONLY; no per-pub tuples",
+  "timestamp_et": "2026-11-05T13:32:26.168614-05:00"
+}
+pub_tags: ['rindler_k1.0__Z', 'rindler_k1.0__XX_0_1', 'rindler_k1.0__YY_0_1', 'flat_J1.0__Z', 'flat_J1.0__XX_0_1', 'flat_J1.0__YY_0_1']
+[usage] before remaining=350s consumed=250s
+qiskit_runtime_service.backends:WARNING:2026-11-05 18:32:28,713: Using instance: open-instance, plan: open
+[layout] initial_layout=[44, 45, 46, 47] (ok=True)
+[shot-check] n_pubs=6 default_shots=2048 total_shots=12288 est=6.60s
+/workspace/physics/einsteinq/code/collect_qpu.py:190: DeprecationWarning: The SamplerV2 class is deprecated as of qiskit-ibm-runtime 0.50.0 and will be removed no sooner than 3 months after the release date. `qiskit_ibm_runtime.executor_sampler.Sampler` provides a new Sampler implementation that runs all the pre- and post-processing in the client side. The top-level `qiskit_ibm_runtime.Sampler` import will be updated to point to the client-side sampler in an upcoming release, with the legacy Sampler being available until the deprecation is completed.
+  sampler = Sampler(mode=backend)
+[submit] running 6 pubs @ 2048 shots (NO per-pub tuples)
+[submit] job_id=dbmcnfm74qds73ds2oe0
+  rindler_k1.0__Z: shots_got=2048
+  rindler_k1.0__XX_0_1: shots_got=2048
+  rindler_k1.0__YY_0_1: shots_got=2048
+  flat_J1.0__Z: shots_got=2048
+  flat_J1.0__XX_0_1: shots_got=2048
+  flat_J1.0__YY_0_1: shots_got=2048
+[done] used=5s (api_delta=5) remaining=345s cap_overrun=False

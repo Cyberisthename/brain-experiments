@@ -1,0 +1,18 @@
+{
+  "agent": "EMPN+SCNC+ALL3+TR",
+  "seed": 0,
+  "use_tr": true,
+  "tau": 0.85,
+  "success": 0.8666666666666667,
+  "success_no_odour": 0.9285714285714286,
+  "steps_to_food": 16.5,
+  "threat_hit_loom": 0.14814814814814814,
+  "short_route_when_safe": 0.6060606060606061,
+  "short_route_when_loom": 0.14814814814814814,
+  "ca3_clutter_relL1": 1.7265748252504354,
+  "wq_final": 1.2937594570356825,
+  "wq_start": 0.039264402867538656,
+  "train_food_rate": 0.25,
+  "train_food_last40": 1.0,
+  "sec_this_run": 379.1746802330017
+}

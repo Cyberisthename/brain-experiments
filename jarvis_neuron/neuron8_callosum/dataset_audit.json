@@ -1,0 +1,716 @@
+[
+  {
+    "qid": "q000",
+    "kind": "compose",
+    "support_stores": [
+      "A",
+      "B"
+    ],
+    "straddles": true,
+    "dependency_availability": [
+      {
+        "slot": "training-free chat_rag full eval hybrid accuracy",
+        "available_stores": [
+          "A"
+        ]
+      },
+      {
+        "slot": "training-free chat_rag generation accuracy",
+        "available_stores": [
+          "B"
+        ]
+      }
+    ],
+    "A_missing_dependency": true
+  },
+  {
+    "qid": "q001",
+    "kind": "compose",
+    "support_stores": [
+      "A",
+      "B"
+    ],
+    "straddles": true,
+    "dependency_availability": [
+      {
+        "slot": "training-free chat_rag full eval hybrid accuracy",
+        "available_stores": [
+          "A"
+        ]
+      },
+      {
+        "slot": "training-free chat_rag generation accuracy",
+        "available_stores": [
+          "B"
+        ]
+      }
+    ],
+    "A_missing_dependency": true
+  },
+  {
+    "qid": "q002",
+    "kind": "compose",
+    "support_stores": [
+      "A"
+    ],
+    "straddles": false,
+    "dependency_availability": [
+      {
+        "slot": "training-free chat_rag full eval hybrid accuracy",
+        "available_stores": [
+          "A"
+        ]
+      },
+      {
+        "slot": "training-free chat_rag cad accuracy",
+        "available_stores": [
+          "A"
+        ]
+      }
+    ],
+    "A_missing_dependency": false
+  },
+  {
+    "qid": "q003",
+    "kind": "compose",
+    "support_stores": [
+      "A",
+      "B"
+    ],
+    "straddles": true,
+    "dependency_availability": [
+      {
+        "slot": "training-free chat_rag pack-routed retrieval accuracy",
+        "available_stores": [
+          "B"
+        ]
+      },
+      {
+        "slot": "training-free chat_rag cad accuracy",
+        "available_stores": [
+          "A"
+        ]
+      }
+    ],
+    "A_missing_dependency": true
+  },
+  {
+    "qid": "q004",
+    "kind": "compose",
+    "support_stores": [
+      "A",
+      "B"
+    ],
+    "straddles": true,
+    "dependency_availability": [
+      {
+        "slot": "training-free chat_rag full eval hybrid accuracy",
+        "available_stores": [
+          "A"
+        ]
+      },
+      {
+        "slot": "training-free chat_rag generation accuracy",
+        "available_stores": [
+          "B"
+        ]
+      },
+      {
+        "slot": "training-free chat_rag cad accuracy",
+        "available_stores": [
+          "A"
+        ]
+      },
+      {
+        "slot": "training-free chat_rag pack-routed retrieval accuracy",
+        "available_stores": [
+          "B"
+        ]
+      }
+    ],
+    "A_missing_dependency": true
+  },
+  {
+    "qid": "q005",
+    "kind": "compose",
+    "support_stores": [
+      "A",
+      "B"
+    ],
+    "straddles": true,
+    "dependency_availability": [
+      {
+        "slot": "training-free chat_rag full eval hybrid accuracy",
+        "available_stores": [
+          "A"
+        ]
+      },
+      {
+        "slot": "training-free chat_rag generation accuracy",
+        "available_stores": [
+          "B"
+        ]
+      },
+      {
+        "slot": "training-free chat_rag cad accuracy",
+        "available_stores": [
+          "A"
+        ]
+      },
+      {
+        "slot": "training-free chat_rag pack-routed retrieval accuracy",
+        "available_stores": [
+          "B"
+        ]
+      }
+    ],
+    "A_missing_dependency": true
+  },
+  {
+    "qid": "q006",
+    "kind": "compose",
+    "support_stores": [
+      "A",
+      "B"
+    ],
+    "straddles": true,
+    "dependency_availability": [
+      {
+        "slot": "e-auto confident-wrong",
+        "available_stores": [
+          "B"
+        ]
+      },
+      {
+        "slot": "exact search confident-wrong",
+        "available_stores": [
+          "A"
+        ]
+      }
+    ],
+    "A_missing_dependency": true
+  },
+  {
+    "qid": "q007",
+    "kind": "compose",
+    "support_stores": [
+      "A",
+      "B"
+    ],
+    "straddles": true,
+    "dependency_availability": [
+      {
+        "slot": "exact search confident-wrong",
+        "available_stores": [
+          "A"
+        ]
+      },
+      {
+        "slot": "e-auto confident-wrong",
+        "available_stores": [
+          "B"
+        ]
+      }
+    ],
+    "A_missing_dependency": true
+  },
+  {
+    "qid": "q008",
+    "kind": "compose",
+    "support_stores": [
+      "B"
+    ],
+    "straddles": false,
+    "dependency_availability": [
+      {
+        "slot": "p_energy conf-wrong",
+        "available_stores": [
+          "B"
+        ]
+      },
+      {
+        "slot": "e-auto",
+        "available_stores": [
+          "B"
+        ]
+      }
+    ],
+    "A_missing_dependency": true
+  },
+  {
+    "qid": "q009",
+    "kind": "compose",
+    "support_stores": [
+      "B"
+    ],
+    "straddles": false,
+    "dependency_availability": [
+      {
+        "slot": "shuffled",
+        "available_stores": [
+          "B"
+        ]
+      },
+      {
+        "slot": "tutor primary mean",
+        "available_stores": [
+          "B"
+        ]
+      }
+    ],
+    "A_missing_dependency": true
+  },
+  {
+    "qid": "q010",
+    "kind": "compose",
+    "support_stores": [
+      "A"
+    ],
+    "straddles": false,
+    "dependency_availability": [
+      {
+        "slot": "stp xor_hard",
+        "available_stores": [
+          "A"
+        ]
+      },
+      {
+        "slot": "base",
+        "available_stores": [
+          "A"
+        ]
+      }
+    ],
+    "A_missing_dependency": false
+  },
+  {
+    "qid": "q011",
+    "kind": "compose",
+    "support_stores": [
+      "A",
+      "B"
+    ],
+    "straddles": true,
+    "dependency_availability": [
+      {
+        "slot": "author of pride and prejudice",
+        "available_stores": [
+          "A"
+        ]
+      },
+      {
+        "slot": "author of sense and sensibility",
+        "available_stores": [
+          "B"
+        ]
+      }
+    ],
+    "A_missing_dependency": true
+  },
+  {
+    "qid": "q012",
+    "kind": "compose",
+    "support_stores": [
+      "A",
+      "B"
+    ],
+    "straddles": true,
+    "dependency_availability": [
+      {
+        "slot": "author of a tale of two cities",
+        "available_stores": [
+          "A"
+        ]
+      },
+      {
+        "slot": "author of great expectations",
+        "available_stores": [
+          "B"
+        ]
+      }
+    ],
+    "A_missing_dependency": true
+  },
+  {
+    "qid": "q013",
+    "kind": "compose",
+    "support_stores": [
+      "A",
+      "B"
+    ],
+    "straddles": true,
+    "dependency_availability": [
+      {
+        "slot": "author of adventures of huckleberry finn",
+        "available_stores": [
+          "A"
+        ]
+      },
+      {
+        "slot": "author of the adventures of tom sawyer, complete",
+        "available_stores": [
+          "B"
+        ]
+      }
+    ],
+    "A_missing_dependency": true
+  },
+  {
+    "qid": "q014",
+    "kind": "compose",
+    "support_stores": [
+      "A",
+      "B"
+    ],
+    "straddles": true,
+    "dependency_availability": [
+      {
+        "slot": "author of crime and punishment",
+        "available_stores": [
+          "A"
+        ]
+      },
+      {
+        "slot": "author of the brothers karamazov",
+        "available_stores": [
+          "B"
+        ]
+      }
+    ],
+    "A_missing_dependency": true
+  },
+  {
+    "qid": "q015",
+    "kind": "compose",
+    "support_stores": [
+      "B"
+    ],
+    "straddles": false,
+    "dependency_availability": [
+      {
+        "slot": "author of the iliad",
+        "available_stores": [
+          "B"
+        ]
+      },
+      {
+        "slot": "author of the odyssey",
+        "available_stores": [
+          "B"
+        ]
+      }
+    ],
+    "A_missing_dependency": true
+  },
+  {
+    "qid": "q016",
+    "kind": "multihop",
+    "support_stores": [
+      "A",
+      "B"
+    ],
+    "straddles": true,
+    "dependency_availability": [
+      {
+        "slot": "author of pride and prejudice",
+        "available_stores": [
+          "A"
+        ]
+      },
+      {
+        "slot": "author of sense and sensibility",
+        "available_stores": [
+          "B"
+        ]
+      }
+    ],
+    "A_missing_dependency": true
+  },
+  {
+    "qid": "q017",
+    "kind": "multihop",
+    "support_stores": [
+      "A",
+      "B"
+    ],
+    "straddles": true,
+    "dependency_availability": [
+      {
+        "slot": "author of great expectations",
+        "available_stores": [
+          "B"
+        ]
+      },
+      {
+        "slot": "author of a tale of two cities",
+        "available_stores": [
+          "A"
+        ]
+      }
+    ],
+    "A_missing_dependency": true
+  },
+  {
+    "qid": "q018",
+    "kind": "multihop",
+    "support_stores": [
+      "B"
+    ],
+    "straddles": false,
+    "dependency_availability": [
+      {
+        "slot": "author of the odyssey",
+        "available_stores": [
+          "B"
+        ]
+      },
+      {
+        "slot": "author of the iliad",
+        "available_stores": [
+          "B"
+        ]
+      }
+    ],
+    "A_missing_dependency": true
+  },
+  {
+    "qid": "q019",
+    "kind": "multihop",
+    "support_stores": [
+      "A",
+      "B"
+    ],
+    "straddles": true,
+    "dependency_availability": [
+      {
+        "slot": "author of crime and punishment",
+        "available_stores": [
+          "A"
+        ]
+      },
+      {
+        "slot": "author of the brothers karamazov",
+        "available_stores": [
+          "B"
+        ]
+      }
+    ],
+    "A_missing_dependency": true
+  },
+  {
+    "qid": "q020",
+    "kind": "conflict",
+    "support_stores": [
+      "A",
+      "B"
+    ],
+    "straddles": true,
+    "dependency_availability": [
+      {
+        "slot": "shadow probe metric kappa",
+        "available_stores": [
+          "B"
+        ]
+      },
+      {
+        "slot": "shadow probe metric kappa",
+        "available_stores": [
+          "A"
+        ]
+      }
+    ],
+    "A_missing_dependency": true
+  },
+  {
+    "qid": "q021",
+    "kind": "uncertain",
+    "support_stores": [
+      "B"
+    ],
+    "straddles": false,
+    "dependency_availability": [
+      {
+        "slot": "shadow probe metric lambda",
+        "available_stores": [
+          "B"
+        ]
+      }
+    ],
+    "A_missing_dependency": true
+  },
+  {
+    "qid": "q022",
+    "kind": "missing",
+    "support_stores": [
+      "A"
+    ],
+    "straddles": false,
+    "dependency_availability": [
+      {
+        "slot": "training-free chat_rag full eval hybrid accuracy",
+        "available_stores": [
+          "A"
+        ]
+      }
+    ],
+    "A_missing_dependency": false
+  },
+  {
+    "qid": "q023",
+    "kind": "missing",
+    "support_stores": [
+      "A"
+    ],
+    "straddles": false,
+    "dependency_availability": [
+      {
+        "slot": "author of pride and prejudice",
+        "available_stores": [
+          "A"
+        ]
+      }
+    ],
+    "A_missing_dependency": false
+  },
+  {
+    "qid": "q024",
+    "kind": "distractor",
+    "support_stores": [
+      "B"
+    ],
+    "straddles": false,
+    "dependency_availability": [
+      {
+        "slot": "e-auto confident-wrong",
+        "available_stores": [
+          "B"
+        ]
+      },
+      {
+        "slot": "training-free chat_rag generation accuracy",
+        "available_stores": [
+          "B"
+        ]
+      }
+    ],
+    "A_missing_dependency": true
+  },
+  {
+    "qid": "q025",
+    "kind": "distractor",
+    "support_stores": [
+      "A",
+      "B"
+    ],
+    "straddles": true,
+    "dependency_availability": [
+      {
+        "slot": "tutor primary mean",
+        "available_stores": [
+          "B"
+        ]
+      },
+      {
+        "slot": "stp xor_hard",
+        "available_stores": [
+          "A"
+        ]
+      }
+    ],
+    "A_missing_dependency": true
+  },
+  {
+    "qid": "q026",
+    "kind": "direct",
+    "support_stores": [
+      "A"
+    ],
+    "straddles": false,
+    "dependency_availability": [
+      {
+        "slot": "training-free chat_rag full eval hybrid accuracy",
+        "available_stores": [
+          "A"
+        ]
+      }
+    ],
+    "A_missing_dependency": false
+  },
+  {
+    "qid": "q027",
+    "kind": "direct",
+    "support_stores": [
+      "B"
+    ],
+    "straddles": false,
+    "dependency_availability": [
+      {
+        "slot": "training-free chat_rag generation accuracy",
+        "available_stores": [
+          "B"
+        ]
+      }
+    ],
+    "A_missing_dependency": true
+  },
+  {
+    "qid": "q028",
+    "kind": "direct",
+    "support_stores": [
+      "B"
+    ],
+    "straddles": false,
+    "dependency_availability": [
+      {
+        "slot": "e-auto confident-wrong",
+        "available_stores": [
+          "B"
+        ]
+      }
+    ],
+    "A_missing_dependency": true
+  },
+  {
+    "qid": "q029",
+    "kind": "direct",
+    "support_stores": [
+      "A",
+      "B"
+    ],
+    "straddles": true,
+    "dependency_availability": [
+      {
+        "slot": "author of dracula",
+        "available_stores": [
+          "A",
+          "B"
+        ]
+      },
+      {
+        "slot": "author of dracula",
+        "available_stores": [
+          "A",
+          "B"
+        ]
+      }
+    ],
+    "A_missing_dependency": false
+  },
+  {
+    "qid": "q030",
+    "kind": "direct",
+    "support_stores": [
+      "A"
+    ],
+    "straddles": false,
+    "dependency_availability": [
+      {
+        "slot": "author of common sense",
+        "available_stores": [
+          "A"
+        ]
+      }
+    ],
+    "A_missing_dependency": false
+  }
+]

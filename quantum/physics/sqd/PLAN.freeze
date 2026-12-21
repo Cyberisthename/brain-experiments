@@ -1,0 +1,18 @@
+{
+ "locked_at_et": "2026-11-12T09:54:11.990205-05:00",
+ "sha256": {
+  "PLAN.md": "ee42a4c2c7416a13d361c84124c794db7f31f98fc160b5ba5e5e69799193389c",
+  "FALLBACK_DECISION.md": "a68c13b6c6da603c91683c2297aae60da27e5ce38b18a3daadd848cdc244113f",
+  "run/build_system.py": "c984134d07c83bf008e66d9df9c8b66b8950ea2314e1da38f9bce70df6c4559f",
+  "run/submit.py": "d422a08438a3ecd6170059371f6d3221085b22cf33800adb1a531c00acced7bc",
+  "run/analysis.py": "d8fd7aedb5a23cad5ec71ed5eaa205d2a4120c99e3a97bab173d3947f434edab",
+  "run/summarize.py": "633c6668cc010b8a6953d4b7d63c739eafa40c2d63bee5c7383ee219a3fb6431",
+  "run_n2/system_ref.json": "003e52d19fd89299cb2d8cef7e677592eef4b68a47c3b5a883cd94dca2de12bd",
+  "run_n2/hamiltonian.npz": "2cefab8b9291fae2d58caffcf8af7338c461082f260542fe16847376fb202e00",
+  "run_n2/lucj_vec_Ms0.npy": "024a86678ecd7abf3813fe0535d6bb12dfd5ff1a0af33dad982e4bf684160486",
+  "run_n2/lucj_vec_Ms1.npy": "c214da0c14c03a66dc6e0e4d5d62b445b99ca539675f403218a5f4fffb43ca01",
+  "run_n2/circuits_logical.pkl": "5c1b6f4768809a988628649c7b75242947d8d92430260a23e018d9d1b8a001f5",
+  "run_n2/dryrun_submit_log.json": "20d44ca13aa6130e47f673ac51f8976f359296187ca7277172a82adc9b1e9728"
+ },
+ "note": "Locked before any QPU submission for SQD-SPIN-24"
+}

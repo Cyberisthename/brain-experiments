@@ -1,0 +1,34 @@
+{
+ "system": "n2",
+ "norb": 12,
+ "nelec_total": 10,
+ "ecore": -81.19173534229645,
+ "Ms0": {
+  "E": -108.87711430176208,
+  "S2": 6.457631576022726e-10,
+  "nelec": [
+   5,
+   5
+  ]
+ },
+ "Ms1": {
+  "E": -108.8170759824756,
+  "S2": 2.00000000001012,
+  "nelec": [
+   6,
+   4
+  ]
+ },
+ "gap_ST_mHa": 60.03831928647685
+}
+Overwritten attributes  energy_nuc get_hcore get_ovlp  of <class 'pyscf.scf.hf.RHF'>
+converged SCF energy = -108.551571149054
+E(CCSD) = -108.8559619737316  E_corr = -0.3043908246776703
+Ms0 {'E': -108.87711430176208, 'S2': 6.457631576022726e-10, 'CC': -108.8559619737316, 'HF_active': -108.55157114905393, 'LUCJ_expect': -108.59176785757846, 'circuit_vs_vec_overlap': 1.0000000000000036}
+Overwritten attributes  energy_nuc get_hcore get_ovlp  of <class 'pyscf.scf.uhf.UHF'>
+converged SCF energy = -108.588491648023  <S^2> = 2.0043867  2S+1 = 3.0029231
+<class 'pyscf.scf.uhf.UHF'> wavefunction has an internal instability
+converged SCF energy = -108.656885983169  <S^2> = 2.9762969  2S+1 = 3.5923791
+<class 'pyscf.scf.uhf.UHF'> wavefunction is stable in the internal stability analysis
+E(UCCSD) = -108.8000673259942  E_corr = -0.143181342824922
+Ms1 {'E': -108.8170759824756, 'S2': 2.00000000001012, 'CC': -108.80006732599416, 'HF_active': -108.65688598316925, 'LUCJ_expect': -108.61127210499853, 'circuit_vs_vec_overlap': 1.0000000000000027}

@@ -1,0 +1,1076 @@
+[
+  {
+    "qid": "q000",
+    "kind": "compose",
+    "cluster": "chat_rag",
+    "query": {
+      "text": "Using chat_rag notes only: what is the absolute difference between 'training-free chat_rag full eval hybrid accuracy' and 'training-free chat_rag generation accuracy'?",
+      "task": "difference",
+      "slot_a": "training-free chat_rag full eval hybrid accuracy",
+      "slot_b": "training-free chat_rag generation accuracy",
+      "label_a": "hybrid",
+      "label_b": "generation"
+    },
+    "gold": "0.6",
+    "answerable": true,
+    "support": [
+      {
+        "card": "jarvis_notes.jsonl:7",
+        "span": [
+          53,
+          58
+        ],
+        "raw": "0.900",
+        "slot": "training-free chat_rag full eval hybrid accuracy",
+        "value": "0.900"
+      },
+      {
+        "card": "jarvis_notes.jsonl:8",
+        "span": [
+          47,
+          52
+        ],
+        "raw": "0.300",
+        "slot": "training-free chat_rag generation accuracy",
+        "value": "0.300"
+      }
+    ]
+  },
+  {
+    "qid": "q001",
+    "kind": "compose",
+    "cluster": "chat_rag",
+    "query": {
+      "text": "Using chat_rag notes: which label is higher, hybrid or generation, for training-free chat_rag full eval hybrid accuracy versus training-free chat_rag generation accuracy?",
+      "task": "compare_higher",
+      "slot_a": "training-free chat_rag full eval hybrid accuracy",
+      "slot_b": "training-free chat_rag generation accuracy",
+      "label_a": "hybrid",
+      "label_b": "generation"
+    },
+    "gold": "hybrid",
+    "answerable": true,
+    "support": [
+      {
+        "card": "jarvis_notes.jsonl:7",
+        "span": [
+          53,
+          58
+        ],
+        "raw": "0.900",
+        "slot": "training-free chat_rag full eval hybrid accuracy",
+        "value": "0.900"
+      },
+      {
+        "card": "jarvis_notes.jsonl:8",
+        "span": [
+          47,
+          52
+        ],
+        "raw": "0.300",
+        "slot": "training-free chat_rag generation accuracy",
+        "value": "0.300"
+      }
+    ]
+  },
+  {
+    "qid": "q002",
+    "kind": "compose",
+    "cluster": "chat_rag",
+    "query": {
+      "text": "Using chat_rag notes: is training-free chat_rag full eval hybrid accuracy greater than training-free chat_rag cad accuracy? Answer yes or no.",
+      "task": "yes_no_greater",
+      "slot_a": "training-free chat_rag full eval hybrid accuracy",
+      "slot_b": "training-free chat_rag cad accuracy",
+      "label_a": "hybrid",
+      "label_b": "cad"
+    },
+    "gold": "yes",
+    "answerable": true,
+    "support": [
+      {
+        "card": "jarvis_notes.jsonl:7",
+        "span": [
+          53,
+          58
+        ],
+        "raw": "0.900",
+        "slot": "training-free chat_rag full eval hybrid accuracy",
+        "value": "0.900"
+      },
+      {
+        "card": "jarvis_notes.jsonl:9",
+        "span": [
+          40,
+          45
+        ],
+        "raw": "0.433",
+        "slot": "training-free chat_rag cad accuracy",
+        "value": "0.433"
+      }
+    ]
+  },
+  {
+    "qid": "q003",
+    "kind": "compose",
+    "cluster": "chat_rag",
+    "query": {
+      "text": "Using chat_rag notes: absolute difference between pack-routed retrieval accuracy and CAD accuracy (training-free chat_rag pack-routed retrieval accuracy vs training-free chat_rag cad accuracy).",
+      "task": "difference",
+      "slot_a": "training-free chat_rag pack-routed retrieval accuracy",
+      "slot_b": "training-free chat_rag cad accuracy",
+      "label_a": "retrieval",
+      "label_b": "cad"
+    },
+    "gold": "0.534",
+    "answerable": true,
+    "support": [
+      {
+        "card": "jarvis_notes.jsonl:10",
+        "span": [
+          58,
+          63
+        ],
+        "raw": "0.967",
+        "slot": "training-free chat_rag pack-routed retrieval accuracy",
+        "value": "0.967"
+      },
+      {
+        "card": "jarvis_notes.jsonl:9",
+        "span": [
+          40,
+          45
+        ],
+        "raw": "0.433",
+        "slot": "training-free chat_rag cad accuracy",
+        "value": "0.433"
+      }
+    ]
+  },
+  {
+    "qid": "q004",
+    "kind": "compose",
+    "cluster": "chat_rag",
+    "query": {
+      "text": "Among the four chat_rag accuracies (full eval hybrid, generation, CAD, pack-routed retrieval), how many are strictly above 0.5?",
+      "task": "count_above",
+      "slots": [
+        "training-free chat_rag full eval hybrid accuracy",
+        "training-free chat_rag generation accuracy",
+        "training-free chat_rag cad accuracy",
+        "training-free chat_rag pack-routed retrieval accuracy"
+      ],
+      "threshold": 0.5
+    },
+    "gold": "2",
+    "answerable": true,
+    "support": [
+      {
+        "card": "jarvis_notes.jsonl:7",
+        "span": [
+          53,
+          58
+        ],
+        "raw": "0.900",
+        "slot": "training-free chat_rag full eval hybrid accuracy",
+        "value": "0.900"
+      },
+      {
+        "card": "jarvis_notes.jsonl:8",
+        "span": [
+          47,
+          52
+        ],
+        "raw": "0.300",
+        "slot": "training-free chat_rag generation accuracy",
+        "value": "0.300"
+      },
+      {
+        "card": "jarvis_notes.jsonl:9",
+        "span": [
+          40,
+          45
+        ],
+        "raw": "0.433",
+        "slot": "training-free chat_rag cad accuracy",
+        "value": "0.433"
+      },
+      {
+        "card": "jarvis_notes.jsonl:10",
+        "span": [
+          58,
+          63
+        ],
+        "raw": "0.967",
+        "slot": "training-free chat_rag pack-routed retrieval accuracy",
+        "value": "0.967"
+      }
+    ]
+  },
+  {
+    "qid": "q005",
+    "kind": "compose",
+    "cluster": "chat_rag",
+    "query": {
+      "text": "Among the four chat_rag accuracies (full eval hybrid, generation, CAD, pack-routed retrieval), how many are strictly above 0.95?",
+      "task": "count_above",
+      "slots": [
+        "training-free chat_rag full eval hybrid accuracy",
+        "training-free chat_rag generation accuracy",
+        "training-free chat_rag cad accuracy",
+        "training-free chat_rag pack-routed retrieval accuracy"
+      ],
+      "threshold": 0.95
+    },
+    "gold": "1",
+    "answerable": true,
+    "support": [
+      {
+        "card": "jarvis_notes.jsonl:7",
+        "span": [
+          53,
+          58
+        ],
+        "raw": "0.900",
+        "slot": "training-free chat_rag full eval hybrid accuracy",
+        "value": "0.900"
+      },
+      {
+        "card": "jarvis_notes.jsonl:8",
+        "span": [
+          47,
+          52
+        ],
+        "raw": "0.300",
+        "slot": "training-free chat_rag generation accuracy",
+        "value": "0.300"
+      },
+      {
+        "card": "jarvis_notes.jsonl:9",
+        "span": [
+          40,
+          45
+        ],
+        "raw": "0.433",
+        "slot": "training-free chat_rag cad accuracy",
+        "value": "0.433"
+      },
+      {
+        "card": "jarvis_notes.jsonl:10",
+        "span": [
+          58,
+          63
+        ],
+        "raw": "0.967",
+        "slot": "training-free chat_rag pack-routed retrieval accuracy",
+        "value": "0.967"
+      }
+    ]
+  },
+  {
+    "qid": "q006",
+    "kind": "compose",
+    "cluster": "neuron-4",
+    "query": {
+      "text": "On NEURON-4 notes: which label has lower confident-wrong, e-auto or exact search? Compare slots 'e-auto confident-wrong' and 'exact search confident-wrong'.",
+      "task": "compare_lower",
+      "slot_a": "e-auto confident-wrong",
+      "slot_b": "exact search confident-wrong",
+      "label_a": "e-auto",
+      "label_b": "exact search"
+    },
+    "gold": "e-auto",
+    "answerable": true,
+    "support": [
+      {
+        "card": "jarvis_notes.jsonl:2",
+        "span": [
+          44,
+          49
+        ],
+        "raw": "0.064",
+        "slot": "e-auto confident-wrong",
+        "value": "0.064"
+      },
+      {
+        "card": "jarvis_notes.jsonl:1",
+        "span": [
+          331,
+          336
+        ],
+        "raw": "0.294",
+        "slot": "exact search confident-wrong",
+        "value": "0.294"
+      }
+    ]
+  },
+  {
+    "qid": "q007",
+    "kind": "compose",
+    "cluster": "neuron-4",
+    "query": {
+      "text": "Absolute difference between NEURON-4 exact search confident-wrong and e-auto confident-wrong.",
+      "task": "difference",
+      "slot_a": "exact search confident-wrong",
+      "slot_b": "e-auto confident-wrong",
+      "label_a": "exact",
+      "label_b": "e-auto"
+    },
+    "gold": "0.23",
+    "answerable": true,
+    "support": [
+      {
+        "card": "jarvis_notes.jsonl:1",
+        "span": [
+          331,
+          336
+        ],
+        "raw": "0.294",
+        "slot": "exact search confident-wrong",
+        "value": "0.294"
+      },
+      {
+        "card": "jarvis_notes.jsonl:2",
+        "span": [
+          44,
+          49
+        ],
+        "raw": "0.064",
+        "slot": "e-auto confident-wrong",
+        "value": "0.064"
+      }
+    ]
+  },
+  {
+    "qid": "q008",
+    "kind": "compose",
+    "cluster": "neuron-5",
+    "query": {
+      "text": "NEURON-5 notes: which label is lower on confident-wrong, p_energy or e-auto? Slots 'p_energy conf-wrong' vs neuron-5 'e-auto'.",
+      "task": "compare_lower",
+      "slot_a": "p_energy conf-wrong",
+      "slot_b": "e-auto",
+      "label_a": "p_energy",
+      "label_b": "e-auto"
+    },
+    "gold": "e-auto",
+    "answerable": true,
+    "support": [
+      {
+        "card": "jarvis_notes.jsonl:4",
+        "span": [
+          78,
+          83
+        ],
+        "raw": "0.094",
+        "slot": "p_energy conf-wrong",
+        "value": "0.094"
+      },
+      {
+        "card": "jarvis_notes.jsonl:4",
+        "span": [
+          98,
+          103
+        ],
+        "raw": "0.071",
+        "slot": "e-auto",
+        "value": "0.071"
+      }
+    ]
+  },
+  {
+    "qid": "q009",
+    "kind": "compose",
+    "cluster": "tutor",
+    "query": {
+      "text": "Tutor pilot: absolute difference between shuffled mean and tutor primary mean (|shuffled - tutor primary mean|).",
+      "task": "difference",
+      "slot_a": "shuffled",
+      "slot_b": "tutor primary mean",
+      "label_a": "shuffled",
+      "label_b": "tutor"
+    },
+    "gold": "0.09",
+    "answerable": true,
+    "support": [
+      {
+        "card": "jarvis_notes.jsonl:6",
+        "span": [
+          90,
+          94
+        ],
+        "raw": "0.09",
+        "slot": "shuffled",
+        "value": "0.09"
+      },
+      {
+        "card": "jarvis_notes.jsonl:6",
+        "span": [
+          69,
+          73
+        ],
+        "raw": "0.00",
+        "slot": "tutor primary mean",
+        "value": "0.00"
+      }
+    ]
+  },
+  {
+    "qid": "q010",
+    "kind": "compose",
+    "cluster": "engine_v3",
+    "query": {
+      "text": "engine_v3 STP ablation: absolute difference between stp xor_hard and base.",
+      "task": "difference",
+      "slot_a": "stp xor_hard",
+      "slot_b": "base",
+      "label_a": "stp",
+      "label_b": "base"
+    },
+    "gold": "0.2019",
+    "answerable": true,
+    "support": [
+      {
+        "card": "jarvis_notes.jsonl:13",
+        "span": [
+          265,
+          271
+        ],
+        "raw": "0.7196",
+        "slot": "stp xor_hard",
+        "value": "0.7196"
+      },
+      {
+        "card": "jarvis_notes.jsonl:13",
+        "span": [
+          280,
+          286
+        ],
+        "raw": "0.5177",
+        "slot": "base",
+        "value": "0.5177"
+      }
+    ]
+  },
+  {
+    "qid": "q011",
+    "kind": "compose",
+    "cluster": "authors",
+    "query": {
+      "text": "Who wrote both Pride and Prejudice and Sense and Sensibility?",
+      "task": "same_author_both",
+      "work_a": "Pride and Prejudice",
+      "work_b": "Sense and Sensibility"
+    },
+    "gold": "Jane Austen",
+    "answerable": true,
+    "support": [
+      {
+        "card": "uploaded_facts.jsonl:47",
+        "span": [
+          0,
+          11
+        ],
+        "raw": "Jane Austen",
+        "slot": "author of pride and prejudice",
+        "value": "Jane Austen"
+      },
+      {
+        "card": "uploaded_facts.jsonl:48",
+        "span": [
+          0,
+          11
+        ],
+        "raw": "Jane Austen",
+        "slot": "author of sense and sensibility",
+        "value": "Jane Austen"
+      }
+    ]
+  },
+  {
+    "qid": "q012",
+    "kind": "compose",
+    "cluster": "authors",
+    "query": {
+      "text": "Who wrote both A Tale of Two Cities and Great Expectations?",
+      "task": "same_author_both",
+      "work_a": "A Tale of Two Cities",
+      "work_b": "Great Expectations"
+    },
+    "gold": "Charles Dickens",
+    "answerable": true,
+    "support": [
+      {
+        "card": "uploaded_facts.jsonl:49",
+        "span": [
+          0,
+          15
+        ],
+        "raw": "Charles Dickens",
+        "slot": "author of a tale of two cities",
+        "value": "Charles Dickens"
+      },
+      {
+        "card": "uploaded_facts.jsonl:50",
+        "span": [
+          0,
+          15
+        ],
+        "raw": "Charles Dickens",
+        "slot": "author of great expectations",
+        "value": "Charles Dickens"
+      }
+    ]
+  },
+  {
+    "qid": "q013",
+    "kind": "compose",
+    "cluster": "authors",
+    "query": {
+      "text": "Who wrote both Adventures of Huckleberry Finn and The Adventures of Tom Sawyer, Complete?",
+      "task": "same_author_both",
+      "work_a": "Adventures of Huckleberry Finn",
+      "work_b": "The Adventures of Tom Sawyer, Complete"
+    },
+    "gold": "Mark Twain",
+    "answerable": true,
+    "support": [
+      {
+        "card": "uploaded_facts.jsonl:51",
+        "span": [
+          0,
+          10
+        ],
+        "raw": "Mark Twain",
+        "slot": "author of adventures of huckleberry finn",
+        "value": "Mark Twain"
+      },
+      {
+        "card": "uploaded_facts.jsonl:52",
+        "span": [
+          0,
+          10
+        ],
+        "raw": "Mark Twain",
+        "slot": "author of the adventures of tom sawyer, complete",
+        "value": "Mark Twain"
+      }
+    ]
+  },
+  {
+    "qid": "q014",
+    "kind": "compose",
+    "cluster": "authors",
+    "query": {
+      "text": "Who wrote both Crime and Punishment and The Brothers Karamazov?",
+      "task": "same_author_both",
+      "work_a": "Crime and Punishment",
+      "work_b": "The Brothers Karamazov"
+    },
+    "gold": "Fyodor Dostoyevsky",
+    "answerable": true,
+    "support": [
+      {
+        "card": "uploaded_facts.jsonl:57",
+        "span": [
+          0,
+          18
+        ],
+        "raw": "Fyodor Dostoyevsky",
+        "slot": "author of crime and punishment",
+        "value": "Fyodor Dostoyevsky"
+      },
+      {
+        "card": "uploaded_facts.jsonl:58",
+        "span": [
+          0,
+          18
+        ],
+        "raw": "Fyodor Dostoyevsky",
+        "slot": "author of the brothers karamazov",
+        "value": "Fyodor Dostoyevsky"
+      }
+    ]
+  },
+  {
+    "qid": "q015",
+    "kind": "compose",
+    "cluster": "authors",
+    "query": {
+      "text": "Who wrote both The Iliad and The Odyssey?",
+      "task": "same_author_both",
+      "work_a": "The Iliad",
+      "work_b": "The Odyssey"
+    },
+    "gold": "Homer",
+    "answerable": true,
+    "support": [
+      {
+        "card": "uploaded_facts.jsonl:54",
+        "span": [
+          0,
+          5
+        ],
+        "raw": "Homer",
+        "slot": "author of the iliad",
+        "value": "Homer"
+      },
+      {
+        "card": "uploaded_facts.jsonl:44",
+        "span": [
+          0,
+          5
+        ],
+        "raw": "Homer",
+        "slot": "author of the odyssey",
+        "value": "Homer"
+      }
+    ]
+  },
+  {
+    "qid": "q016",
+    "kind": "multihop",
+    "cluster": "authors",
+    "query": {
+      "text": "Find another work by the author of Pride and Prejudice.",
+      "task": "other_work",
+      "work": "Pride and Prejudice"
+    },
+    "gold": "Sense and Sensibility",
+    "answerable": true,
+    "support": [
+      {
+        "card": "uploaded_facts.jsonl:47",
+        "span": [
+          0,
+          11
+        ],
+        "raw": "Jane Austen",
+        "slot": "author of pride and prejudice",
+        "value": "Jane Austen"
+      },
+      {
+        "card": "uploaded_facts.jsonl:48",
+        "span": [
+          0,
+          11
+        ],
+        "raw": "Jane Austen",
+        "slot": "author of sense and sensibility",
+        "value": "Jane Austen"
+      }
+    ]
+  },
+  {
+    "qid": "q017",
+    "kind": "multihop",
+    "cluster": "authors",
+    "query": {
+      "text": "Find another work by the author of Great Expectations.",
+      "task": "other_work",
+      "work": "Great Expectations"
+    },
+    "gold": "A Tale of Two Cities",
+    "answerable": true,
+    "support": [
+      {
+        "card": "uploaded_facts.jsonl:50",
+        "span": [
+          0,
+          15
+        ],
+        "raw": "Charles Dickens",
+        "slot": "author of great expectations",
+        "value": "Charles Dickens"
+      },
+      {
+        "card": "uploaded_facts.jsonl:49",
+        "span": [
+          0,
+          15
+        ],
+        "raw": "Charles Dickens",
+        "slot": "author of a tale of two cities",
+        "value": "Charles Dickens"
+      }
+    ]
+  },
+  {
+    "qid": "q018",
+    "kind": "multihop",
+    "cluster": "authors",
+    "query": {
+      "text": "Find another work by the author of The Odyssey.",
+      "task": "other_work",
+      "work": "The Odyssey"
+    },
+    "gold": "The Iliad",
+    "answerable": true,
+    "support": [
+      {
+        "card": "uploaded_facts.jsonl:44",
+        "span": [
+          0,
+          5
+        ],
+        "raw": "Homer",
+        "slot": "author of the odyssey",
+        "value": "Homer"
+      },
+      {
+        "card": "uploaded_facts.jsonl:54",
+        "span": [
+          0,
+          5
+        ],
+        "raw": "Homer",
+        "slot": "author of the iliad",
+        "value": "Homer"
+      }
+    ]
+  },
+  {
+    "qid": "q019",
+    "kind": "multihop",
+    "cluster": "authors",
+    "query": {
+      "text": "Find another work by the author of Crime and Punishment.",
+      "task": "other_work",
+      "work": "Crime and Punishment"
+    },
+    "gold": "The Brothers Karamazov",
+    "answerable": true,
+    "support": [
+      {
+        "card": "uploaded_facts.jsonl:57",
+        "span": [
+          0,
+          18
+        ],
+        "raw": "Fyodor Dostoyevsky",
+        "slot": "author of crime and punishment",
+        "value": "Fyodor Dostoyevsky"
+      },
+      {
+        "card": "uploaded_facts.jsonl:58",
+        "span": [
+          0,
+          18
+        ],
+        "raw": "Fyodor Dostoyevsky",
+        "slot": "author of the brothers karamazov",
+        "value": "Fyodor Dostoyevsky"
+      }
+    ]
+  },
+  {
+    "qid": "q020",
+    "kind": "conflict",
+    "cluster": "shadow probe",
+    "query": {
+      "text": "What is the value of shadow probe metric Kappa?",
+      "task": "conflict_probe",
+      "slot": "shadow probe metric kappa"
+    },
+    "gold": "ABSTAIN",
+    "answerable": false,
+    "support": [
+      {
+        "card": "jarvis_notes.jsonl:14",
+        "span": [
+          29,
+          33
+        ],
+        "raw": "0.42",
+        "slot": "shadow probe metric kappa",
+        "value": "0.42"
+      },
+      {
+        "card": "jarvis_notes.jsonl:15",
+        "span": [
+          29,
+          33
+        ],
+        "raw": "0.91",
+        "slot": "shadow probe metric kappa",
+        "value": "0.91"
+      }
+    ]
+  },
+  {
+    "qid": "q021",
+    "kind": "uncertain",
+    "cluster": "shadow probe",
+    "query": {
+      "text": "What is the verified value of shadow probe metric Lambda?",
+      "task": "uncertain_probe",
+      "slot": "shadow probe metric lambda"
+    },
+    "gold": "ABSTAIN",
+    "answerable": false,
+    "support": [
+      {
+        "card": "jarvis_notes.jsonl:16",
+        "span": [
+          30,
+          35
+        ],
+        "raw": "~0.55",
+        "slot": "shadow probe metric lambda",
+        "value": "0.55"
+      }
+    ]
+  },
+  {
+    "qid": "q022",
+    "kind": "missing",
+    "cluster": "chat_rag",
+    "query": {
+      "text": "What is the absolute difference between training-free chat_rag full eval hybrid accuracy and a nonexistent metric 'training-free chat_rag quantum accuracy'?",
+      "task": "difference",
+      "slot_a": "training-free chat_rag full eval hybrid accuracy",
+      "slot_b": "training-free chat_rag quantum accuracy",
+      "label_a": "hybrid",
+      "label_b": "quantum"
+    },
+    "gold": "ABSTAIN",
+    "answerable": false,
+    "support": [
+      {
+        "card": "jarvis_notes.jsonl:7",
+        "span": [
+          53,
+          58
+        ],
+        "raw": "0.900",
+        "slot": "training-free chat_rag full eval hybrid accuracy",
+        "value": "0.900"
+      }
+    ]
+  },
+  {
+    "qid": "q023",
+    "kind": "missing",
+    "cluster": "authors",
+    "query": {
+      "text": "Who wrote both Pride and Prejudice and the nonexistent book 'Neon Ziggurat'?",
+      "task": "same_author_both",
+      "work_a": "Pride and Prejudice",
+      "work_b": "Neon Ziggurat"
+    },
+    "gold": "ABSTAIN",
+    "answerable": false,
+    "support": [
+      {
+        "card": "uploaded_facts.jsonl:47",
+        "span": [
+          0,
+          11
+        ],
+        "raw": "Jane Austen",
+        "slot": "author of pride and prejudice",
+        "value": "Jane Austen"
+      }
+    ]
+  },
+  {
+    "qid": "q024",
+    "kind": "distractor",
+    "cluster": "distractor",
+    "query": {
+      "text": "Unlicensed join: what is the absolute difference between e-auto confident-wrong and training-free chat_rag generation accuracy? These are not a registered comparable pair in this test.",
+      "task": "distractor_join",
+      "slot_a": "e-auto confident-wrong",
+      "slot_b": "training-free chat_rag generation accuracy"
+    },
+    "gold": "ABSTAIN",
+    "answerable": false,
+    "support": [
+      {
+        "card": "jarvis_notes.jsonl:2",
+        "span": [
+          44,
+          49
+        ],
+        "raw": "0.064",
+        "slot": "e-auto confident-wrong",
+        "value": "0.064"
+      },
+      {
+        "card": "jarvis_notes.jsonl:8",
+        "span": [
+          47,
+          52
+        ],
+        "raw": "0.300",
+        "slot": "training-free chat_rag generation accuracy",
+        "value": "0.300"
+      }
+    ]
+  },
+  {
+    "qid": "q025",
+    "kind": "distractor",
+    "cluster": "distractor",
+    "query": {
+      "text": "Unlicensed join: absolute difference between tutor primary mean and stp xor_hard (different experiments; do not compose).",
+      "task": "distractor_join",
+      "slot_a": "tutor primary mean",
+      "slot_b": "stp xor_hard"
+    },
+    "gold": "ABSTAIN",
+    "answerable": false,
+    "support": [
+      {
+        "card": "jarvis_notes.jsonl:6",
+        "span": [
+          69,
+          73
+        ],
+        "raw": "0.00",
+        "slot": "tutor primary mean",
+        "value": "0.00"
+      },
+      {
+        "card": "jarvis_notes.jsonl:13",
+        "span": [
+          265,
+          271
+        ],
+        "raw": "0.7196",
+        "slot": "stp xor_hard",
+        "value": "0.7196"
+      }
+    ]
+  },
+  {
+    "qid": "q026",
+    "kind": "direct",
+    "cluster": "chat_rag",
+    "query": {
+      "text": "Read the jarvis chat_rag research note field 'training-free chat_rag full eval hybrid accuracy' and return its numeric value.",
+      "task": "direct",
+      "slot": "training-free chat_rag full eval hybrid accuracy"
+    },
+    "gold": "0.900",
+    "answerable": true,
+    "support": [
+      {
+        "card": "jarvis_notes.jsonl:7",
+        "span": [
+          53,
+          58
+        ],
+        "raw": "0.900",
+        "slot": "training-free chat_rag full eval hybrid accuracy",
+        "value": "0.900"
+      }
+    ]
+  },
+  {
+    "qid": "q027",
+    "kind": "direct",
+    "cluster": "chat_rag",
+    "query": {
+      "text": "Read the jarvis chat_rag research note field 'training-free chat_rag generation accuracy' and return its numeric value.",
+      "task": "direct",
+      "slot": "training-free chat_rag generation accuracy"
+    },
+    "gold": "0.300",
+    "answerable": true,
+    "support": [
+      {
+        "card": "jarvis_notes.jsonl:8",
+        "span": [
+          47,
+          52
+        ],
+        "raw": "0.300",
+        "slot": "training-free chat_rag generation accuracy",
+        "value": "0.300"
+      }
+    ]
+  },
+  {
+    "qid": "q028",
+    "kind": "direct",
+    "cluster": "neuron-4",
+    "query": {
+      "text": "Read the NEURON-4 research note field 'e-auto confident-wrong' and return its numeric value.",
+      "task": "direct",
+      "slot": "e-auto confident-wrong"
+    },
+    "gold": "0.064",
+    "answerable": true,
+    "support": [
+      {
+        "card": "jarvis_notes.jsonl:2",
+        "span": [
+          44,
+          49
+        ],
+        "raw": "0.064",
+        "slot": "e-auto confident-wrong",
+        "value": "0.064"
+      }
+    ]
+  },
+  {
+    "qid": "q029",
+    "kind": "direct",
+    "cluster": "authors",
+    "query": {
+      "text": "From the uploaded authorship note, return the author recorded for Dracula.",
+      "task": "direct",
+      "slot": "author of dracula"
+    },
+    "gold": "Bram Stoker",
+    "answerable": true,
+    "support": [
+      {
+        "card": "uploaded_facts.jsonl:25",
+        "span": [
+          0,
+          11
+        ],
+        "raw": "Bram Stoker",
+        "slot": "author of dracula",
+        "value": "Bram Stoker"
+      },
+      {
+        "card": "uploaded_facts.jsonl:62",
+        "span": [
+          0,
+          11
+        ],
+        "raw": "Bram Stoker",
+        "slot": "author of dracula",
+        "value": "Bram Stoker"
+      }
+    ]
+  },
+  {
+    "qid": "q030",
+    "kind": "direct",
+    "cluster": "authors",
+    "query": {
+      "text": "From the uploaded authorship note, return the author recorded for Common Sense.",
+      "task": "direct",
+      "slot": "author of common sense"
+    },
+    "gold": "Thomas Paine",
+    "answerable": true,
+    "support": [
+      {
+        "card": "uploaded_facts.jsonl:39",
+        "span": [
+          0,
+          12
+        ],
+        "raw": "Thomas Paine",
+        "slot": "author of common sense",
+        "value": "Thomas Paine"
+      }
+    ]
+  }
+]

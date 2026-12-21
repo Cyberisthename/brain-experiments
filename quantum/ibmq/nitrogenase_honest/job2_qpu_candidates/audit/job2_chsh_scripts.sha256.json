@@ -1,0 +1,8 @@
+{
+  "collect_chsh_hw.sha256": "ffc2c73e8a166bc44fbfdcebb258d7d00f7926fdb7e32399564b2dad82d8546d",
+  "analyze_chsh_hw.sha256": "04d8b75579e60b14cd906b6b5e9ffec37243423e6689e03302b15caeff577238",
+  "locked_et": "2026-11-05T08:12:45.011898-05:00",
+  "analyze_chsh_hw.sha256_posthoc_shotfix": "9c15ab3d4d8d0d3cfa13cf427cb2cb4cfa5b0b34cc9dbc94f5645c6a5fc53794",
+  "note": "analyze patched after job to use actual shot totals (metadata shots were stale when per-pub shots API failed). collect hash unchanged; no re-submit.",
+  "updated_et": "2026-11-05T08:17:45.336050-05:00"
+}

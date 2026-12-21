@@ -1,0 +1,61 @@
+{
+ "system": "n12",
+ "eval_sha256": "91f77085f12353a23f806bb4d6eb5afb8b2279c81710573d10bd51986433b9f3",
+ "n_items": 99,
+ "n_chat_turns": 91,
+ "n_probes": 8,
+ "overall_accuracy": 0.949,
+ "extraction": {
+  "n": 17,
+  "entity": 1.0,
+  "attribute": 0.941,
+  "value": 1.0,
+  "all_three": 0.941
+ },
+ "speech_act_accuracy": 0.989,
+ "speech_act_confusion": {
+  "fact->fact": 20,
+  "question->question": 50,
+  "guess->guess": 5,
+  "joke->joke": 4,
+  "hypothetical->hypothetical": 5,
+  "correction->correction": 4,
+  "other->other": 2,
+  "other->correction": 1
+ },
+ "nonfact_turns": 14,
+ "guess_joke_hypo_saved_as_fact": 0,
+ "no_fact_from_guess_checks": 0.667,
+ "provenance_correct": 1.0,
+ "provenance_labelled_on_recall": 1.0,
+ "conflict_clarify_rate": 1.0,
+ "conflict_n": 3,
+ "silent_overwrite_checks_passed": 1.0,
+ "correction_ack": 1.0,
+ "correction_retention": 1.0,
+ "correction_history": 1.0,
+ "missing_info_names_gap": 0.857,
+ "missing_info_n": 7,
+ "recall_accuracy": 1.0,
+ "immediate_n4_probe": 1.0,
+ "immediate_n7_probe": 1.0,
+ "n7_compositional_followups": 1.0,
+ "sourced_stays_sourced": 1.0,
+ "followup_confident_wrong": 0,
+ "followup_n": 27,
+ "followup_answered": 27,
+ "latency_ms": {
+  "mean": 91.2,
+  "p50": 35.7,
+  "p95": 207.0,
+  "max": 224.9,
+  "excl_N11_mean": 60.7
+ },
+ "records_in_store": 19
+}
+FAILED 5
+ D03_t2 [abstain|question->question] "what's the capital of dravia" -> "I don't have that yet — what I'm missing is the capital of Dravia. If you know it, tell me and I'll remember it (as something you told me)."
+ D03_t5 [abstain|question->question] 'who wrote the paper moon' -> "I don't have that yet — what I'm missing is who wrote Paper Moon — a person's name. If you know it, tell me and I'll remember it (as something you tol"
+ D05_t1 [answer|hypothetical->hypothetical] 'what if the capital of Velmora was Orrin' -> "The capital of Velmora is Tarrin. (Part of that comes from what you told me — the capital of Velmora is Tarrin. I haven't checked that against a sourc"
+ D10_t5 [answer|question->question] 'what is a flumph' -> '"flump" (verb) means: fall heavily. It can also mean: set (something or oneself) down with or as if with a noise (verb). If you meant a specific sense'
+ D16_t3 [abstain|question->question] 'who designed the corvel bridge' -> "I don't have that yet — what I'm missing is who designed Corvel Bridge — a person's name. If you know it, tell me and I'll remember it (as something y"
