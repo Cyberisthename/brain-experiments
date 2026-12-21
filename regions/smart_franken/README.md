@@ -2,9 +2,9 @@
 
 A fly–mouse–human graft built from public connectomes, using the recipe that previously scored best among the real grafts: the three blocks, weak bridges through the fly hub, and fixed delays.
 
-`mega_extra.py` then adds three more public pieces: Cook worm, zebra finch Area X, and MaleCNS CX.
+`mega_extra.py` then adds more public pieces: Cook worm (herm + male + dauer), zebra finch Area X, MaleCNS CX, Ciona tadpole CNS, Platynereis sensory–motor, and mouse retina IPL.
 
-This is not a claim that the animal wiring is smarter than a matched random network. The runs below are the check. See `CONNECTOME_CATALOG.md` for what was looked up online.
+This is not a claim that the animal wiring is smarter than a matched random network. The runs below are the check. See `CONNECTOME_CATALOG.md` for biology notes and what was looked up online.
 
 ## Rebuild the modules
 
@@ -18,10 +18,15 @@ python regions/smart_franken/build_mouse_module.py
 python regions/smart_franken/build_worm_module.py
 python regions/smart_franken/build_finch_module.py
 python regions/smart_franken/build_male_cx_module.py
+python regions/smart_franken/build_ciona_module.py
+python regions/smart_franken/build_male_worm_module.py
+python regions/smart_franken/build_dauer_module.py
+python regions/smart_franken/build_platy_module.py
+python regions/smart_franken/build_retina_module.py
 python regions/smart_franken/smart_franken.py
 python regions/smart_franken/mega_extra.py
 python regions/smart_franken/analyze_smart_franken.py
 python regions/smart_franken/analyze_mega_extra.py
 ```
 
-Human edges come from Hugging Face `NathanRoll/h01-cortex-snn`. Mouse edges come from Zenodo `10.5281/zenodo.16744240`. Fly edges come from the Shiu FlyWire v783 connectivity table plus FlyWire annotations. Worm, finch, and MaleCNS sources are listed in `CONNECTOME_CATALOG.md`.
+Human edges come from Hugging Face `NathanRoll/h01-cortex-snn`. Mouse edges come from Zenodo `10.5281/zenodo.16744240`. Fly edges come from the Shiu FlyWire v783 connectivity table plus FlyWire annotations. Extra animal sources and biology notes are in `CONNECTOME_CATALOG.md`.

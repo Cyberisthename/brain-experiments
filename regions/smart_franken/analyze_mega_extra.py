@@ -24,7 +24,7 @@ def main() -> None:
         "# Mega Frankenstein with extra public pieces",
         "",
         "Base graft: FlyWire CX + MICrONS mouse + H01 human.",
-        "Added: Cook hermaphrodite worm, zebra finch Area X (j0251 subsample), MaleCNS CX.",
+        "Added: herm/male/dauer worm, finch Area X, MaleCNS CX, Ciona, Platynereis SM, mouse retina.",
         "Fixed delays 1..5. Ridge alpha tuned per arm/task on seeds 90-92. Eval seeds 0-7.",
         "",
         "## Module sizes",
@@ -54,9 +54,10 @@ def main() -> None:
         "",
         "## Catalog notes",
         "",
-        "- Added from public no-login downloads: worm, finch Area X, MaleCNS CX.",
+        "- Added from public no-login downloads: herm/male/dauer worm, finch Area X, MaleCNS CX,",
+        "  Ciona tadpole CNS, Platynereis sensory–motor, mouse retina IPL.",
         "- Still blocked or unusable: Fish1 (CAVE login), octopus neuron edge list (viewer only),",
-        "  Fire&Wire zebrafish draft (no flat public edges used here).",
+        "  Fire&Wire zebrafish draft, full Platynereis body (R tbl_graph only).",
         "",
     ]
     (HERE / "RESULTS_mega_extra.md").write_text("\n".join(lines), encoding="utf-8")

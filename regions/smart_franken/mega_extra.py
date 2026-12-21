@@ -1,9 +1,14 @@
-"""Add worm, finch, and male CX pieces to the Frankenstein graft and re-score.
+"""Add extra animal pieces to the Frankenstein graft and re-score.
 
 Pieces added from public downloads:
-  worm      Cook 2019 adult hermaphrodite
-  finch     SyConn j0251 Area X subsample
-  male_cx   Janelia MaleCNS class==CX
+  worm       Cook 2019 adult hermaphrodite
+  finch      SyConn j0251 Area X subsample
+  male_cx    Janelia MaleCNS class==CX
+  ciona      Ryan 2016 ascidian tadpole CNS
+  male_worm  Cook 2019 adult male
+  dauer      Yim 2024 dauer-stage worm
+  platy      Randel 2014 Platynereis sensory–motor
+  retina     Helmstaedter 2013 mouse IPL (top 1000)
 
 Compares FRANKEN (fly+mouse+human), MEGA (franken + extras), and ER_MEGA
 (size-matched random twin of MEGA). Fixed delays 1..5, leak 0.2.
@@ -32,7 +37,16 @@ OUT.mkdir(exist_ok=True)
 JF = OUT / "runs.jsonl"
 
 BASE = ("mouse", "human", "fly_cx")
-EXTRA = ("worm", "finch", "male_cx")
+EXTRA = (
+    "worm",
+    "finch",
+    "male_cx",
+    "ciona",
+    "male_worm",
+    "dauer",
+    "platy",
+    "retina",
+)
 ARMS = ["FRANKEN_FIXED", "MEGA_FIXED", "ER_MEGA"]
 TASKS = ["MC", "NARMA", "PC_HARD"]
 SEEDS = list(range(8))
