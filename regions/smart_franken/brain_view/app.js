@@ -1,0 +1,197 @@
+import * as THREE from "three";
+import { OrbitControls } from "./OrbitControls.js";
+
+const COLORS = [
+  "#6ea8d8",
+  "#d7b56d",
+  "#e07a5f",
+  "#8fbf7a",
+  "#c792ea",
+  "#7dcdc0",
+  "#d0d5d8",
+  "#f2f2f2",
+];
+
+const canvas = document.getElementById("view");
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
+renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+const scene = new THREE.Scene();
+scene.background = new THREE.Color("#0b0d0f");
+const camera = new THREE.PerspectiveCamera(50, 1, 0.1, 5000);
+camera.position.set(0, 40, 420);
+const controls = new OrbitControls(camera, canvas);
+controls.enableDamping = true;
+
+const state = {
+  meta: null,
+  clouds: {},
+  which: "fly",
+  frame: 0,
+  playing: true,
+  isolated: null,
+  points: null,
+};
+
+function resize() {
+  const w = canvas.clientWidth;
+  const h = canvas.clientHeight;
+  renderer.setSize(w, h, false);
+  camera.aspect = w / Math.max(h, 1);
+  camera.updateProjectionMatrix();
+}
+window.addEventListener("resize", resize);
+
+async function loadCloud(name) {
+  const res = await fetch(`./${name}_cloud.bin`);
+  const buf = await res.arrayBuffer();
+  const view = new DataView(buf);
+  const n = view.getUint32(0, true);
+  const frames = view.getUint32(4, true);
+  let off = 8;
+  const xyz = new Float32Array(buf, off, n * 3);
+  off += n * 3 * 4;
+  const region = new Uint8Array(buf, off, n);
+  off += n;
+  const activity = new Uint8Array(buf, off, frames * n);
+  return { n, frames, xyz, region, activity };
+}
+
+function hexToRgb(hex) {
+  const n = parseInt(hex.slice(1), 16);
+  return [(n >> 16) & 255, (n >> 8) & 255, n & 255].map((v) => v / 255);
+}
+
+function setCloud(which) {
+  state.which = which;
+  state.isolated = null;
+  if (state.points) {
+    scene.remove(state.points);
+    state.points.geometry.dispose();
+    state.points.material.dispose();
+  }
+  const cloud = state.clouds[which];
+  const geo = new THREE.BufferGeometry();
+  geo.setAttribute("position", new THREE.BufferAttribute(cloud.xyz, 3));
+  const colors = new Float32Array(cloud.n * 3);
+  geo.setAttribute("color", new THREE.BufferAttribute(colors, 3));
+  const mat = new THREE.PointsMaterial({
+    size: which === "fly" ? 2.1 : 1.6,
+    vertexColors: true,
+    sizeAttenuation: true,
+    transparent: true,
+    opacity: 0.92,
+    depthWrite: false,
+  });
+  state.points = new THREE.Points(geo, mat);
+  scene.add(state.points);
+  const meta = state.meta[which];
+  document.getElementById("title").textContent = meta.name;
+  document.getElementById("blurb").textContent =
+    `${meta.n_shown.toLocaleString()} cells drawn from ${meta.n_source.toLocaleString()} somas. ${meta.source}.`;
+  document.getElementById("note").textContent = meta.activity;
+  document.getElementById("flyBtn").classList.toggle("on", which === "fly");
+  document.getElementById("fishBtn").classList.toggle("on", which === "fish");
+  document.getElementById("frame").max = String(cloud.frames - 1);
+  buildLegend();
+  paint();
+  fitCamera(cloud);
+}
+
+function fitCamera(cloud) {
+  let max = 1;
+  for (let i = 0; i < cloud.xyz.length; i++) max = Math.max(max, Math.abs(cloud.xyz[i]));
+  camera.position.set(max * 0.15, max * 0.2, max * 2.1);
+  controls.target.set(0, 0, 0);
+  controls.update();
+}
+
+function buildLegend() {
+  const meta = state.meta[state.which];
+  const list = document.getElementById("legend");
+  list.innerHTML = "";
+  meta.regions.forEach((name, i) => {
+    if (!(meta.shown_counts[name] > 0)) return;
+    const li = document.createElement("li");
+    li.dataset.region = String(i);
+    li.innerHTML = `<span class="swatch" style="background:${COLORS[i % COLORS.length]}"></span>
+      <span>${name}</span><span class="count">${(meta.shown_counts[name] || 0).toLocaleString()}</span>
+      <span class="bar"><span></span></span>`;
+    li.addEventListener("click", () => {
+      state.isolated = state.isolated === i ? null : i;
+      [...list.children].forEach((el) => {
+        el.classList.toggle("off", state.isolated !== null && Number(el.dataset.region) !== state.isolated);
+      });
+      paint();
+    });
+    list.appendChild(li);
+  });
+}
+
+function paint() {
+  const cloud = state.clouds[state.which];
+  const colors = state.points.geometry.getAttribute("color");
+  const frame = state.frame;
+  const base = frame * cloud.n;
+  const means = state.meta[state.which].region_activity[frame];
+  const peak = Math.max(...means, 1e-6);
+  const bars = [];
+  for (let r = 0; r < means.length; r++) {
+    let active = 0;
+    let total = 0;
+    for (let i = 0; i < cloud.n; i++) {
+      if (cloud.region[i] !== r) continue;
+      total += 1;
+      if (cloud.activity[base + i] > 28) active += 1;
+    }
+    bars[r] = total ? active / total : 0;
+  }
+  const barPeak = Math.max(...bars, 1e-6);
+  for (let i = 0; i < cloud.n; i++) {
+    const r = cloud.region[i];
+    const rgb = hexToRgb(COLORS[r % COLORS.length]);
+    const lit = cloud.activity[base + i] / 255;
+    const hidden = state.isolated !== null && r !== state.isolated;
+    const glow = hidden ? 0.03 : 0.22 + 0.78 * lit;
+    colors.array[i * 3] = rgb[0] * glow;
+    colors.array[i * 3 + 1] = rgb[1] * glow;
+    colors.array[i * 3 + 2] = rgb[2] * glow;
+  }
+  colors.needsUpdate = true;
+  document.getElementById("frameLabel").textContent = String(frame);
+  document.getElementById("frame").value = String(frame);
+  [...document.getElementById("legend").children].forEach((li) => {
+    const i = Number(li.dataset.region);
+    li.querySelector(".bar > span").style.width = `${Math.round((bars[i] / barPeak) * 100)}%`;
+  });
+}
+
+function tick() {
+  requestAnimationFrame(tick);
+  if (state.playing && state.clouds[state.which]) {
+    state.frame = (state.frame + 1) % state.clouds[state.which].frames;
+    paint();
+  }
+  controls.update();
+  renderer.render(scene, camera);
+}
+
+document.getElementById("flyBtn").addEventListener("click", () => setCloud("fly"));
+document.getElementById("fishBtn").addEventListener("click", () => setCloud("fish"));
+document.getElementById("playBtn").addEventListener("click", (ev) => {
+  state.playing = !state.playing;
+  ev.currentTarget.textContent = state.playing ? "Pause" : "Play";
+});
+document.getElementById("frame").addEventListener("input", (ev) => {
+  state.playing = false;
+  document.getElementById("playBtn").textContent = "Play";
+  state.frame = Number(ev.currentTarget.value);
+  paint();
+});
+
+resize();
+const meta = await fetch("./clouds.json").then((r) => r.json());
+state.meta = meta;
+state.clouds.fly = await loadCloud("fly");
+state.clouds.fish = await loadCloud("fish");
+setCloud("fly");
+tick();

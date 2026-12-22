@@ -1,6 +1,6 @@
 # Public brain connectomes checked for this graft
 
-Date: 2026-12-21. Only pieces with a usable neuron↔neuron edge list were built. CAVE / Google-login datasets need a `CAVE_TOKEN` (see below).
+Date: 2026-12-22. Only pieces with a usable neuron↔neuron edge list were built. FlyWire and Fish1 access are confirmed. The 3D viewer is `brain_view/`.
 
 ## Biology of each piece
 
@@ -8,6 +8,7 @@ Date: 2026-12-21. Only pieces with a usable neuron↔neuron edge list were built
 |---|---|---|
 | Fly CX (♀/♂) | Central complex: navigation, heading, action selection | Compact recurrent “compass” hub |
 | Fly MB (♂) | Mushroom body: sparse KC coding, MBON readout, DAN modulation | Associative learning / olfactory memory |
+| Fly MB (♀) | FlyWire Kenyon cells, MBONs, DANs, olfactory projection neurons | Same learning circuit from the female public brain |
 | Mouse VISp | Primary visual cortex (MICrONS proofread patch) | Layered mammalian cortex |
 | Human H01 MTG | Temporal cortex EM sample | Sparse human cortical graph |
 | C. elegans herm | Adult hermaphrodite whole-animal | Sensory → command → motor in ~300 cells |
@@ -36,18 +37,18 @@ Date: 2026-12-21. Only pieces with a usable neuron↔neuron edge list were built
 | Mouse retina | Helmstaedter 2013 (Lynn mirror) | 1,000 | Top-degree subsample |
 | Worm L1 | Witvliet 2021 worm1 | 165 | |
 | Male fly MB | MaleCNS KC/MBON/DAN | 4,501 | |
+| Female fly MB | FlyWire v783 KC/MBON/DAN/ALPN | 6,289 | CAVE login confirmed stack; wiring from public dump |
 
-## Login-walled (need `CAVE_TOKEN`)
-
-Google account `lanneryen@gmail.com` hits a **password** prompt for CAVE. Email alone is not enough.
+## Login-walled
 
 | Dataset | Server | Status |
 |---|---|---|
-| Fish1 larval zebrafish | `global.brain-wire-test.org` / datastack `fish1_full` | Needs CAVE token after Google login |
-| FlyWire public materialization | `global.daf-apis.com` / `flywire_fafb_public` | Same Google CAVE account |
+| FlyWire public materialization | `global.daf-apis.com` / `flywire_fafb_public` | Unlocked. Female MB cut added from the public v783 tables. |
+| Fish1 larval zebrafish | `global.brain-wire-test.org` / datastack `fish1_full` | Unlocked. Rhombomere-3 module built from the public frozen dump plus atlas and polarity labels. Not yet in the MEGA score. |
+| MICrONS CAVE | `minnie65_public` | Account must accept the microns_public terms first. Local Zenodo mouse patch already grafted. |
 | Eyewire II | signup wall | Not used; Helmstaedter IPL already grafted |
 
-**How to unlock Fish1 / FlyWire tables:** create a token at https://global.brain-wire-test.org/sticky_auth/settings/tokens (or https://global.daf-apis.com/auth/api/v1/create_token), then add it as personal secret `CAVE_TOKEN` at https://cursor.com/dashboard/apps/security/secrets.
+Fish1 token page: https://global.brain-wire-test.org/sticky_auth/settings/tokens. Do not commit tokens.
 
 ## Still blocked / skipped
 
@@ -57,6 +58,9 @@ Google account `lanneryen@gmail.com` hits a **password** prompt for CAVE. Email 
 | Fire&Wire zebrafish | Restricted; no public edges |
 | MaleCNS full brain | Too large (~166k); CX + MB cuts used |
 | Platynereis R tbl_graph only | CSV adjacency used instead |
+| Macaque Markov FLNe | Area-level tract tracing, already scored in `regions/macaque/`. The expanded neuron graph lost to its random twin, so it is not in MEGA. |
+| Macaque Loomba L2/3 S1 and STG | Public WebKnossos datasets include a synapse connectome. Query access works. A graft module is not built yet. |
+| Dolphin | MRI, DTI tractography, Nissl cell outlines, and Golgi cell shapes are public. No neuron-to-neuron synapse list was found, so nothing was grafted. |
 
 ## Rebuild
 
@@ -71,6 +75,7 @@ python regions/smart_franken/build_platy_full_module.py
 python regions/smart_franken/build_retina_module.py
 python regions/smart_franken/build_witvliet_l1_module.py
 python regions/smart_franken/build_male_mb_module.py
+python regions/smart_franken/build_fly_mb_module.py --connectivity path/to/Connectivity_783.parquet --annotations path/to/ann.tsv
 python regions/smart_franken/mega_extra.py
 python regions/smart_franken/analyze_mega_extra.py
 ```

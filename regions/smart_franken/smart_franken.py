@@ -100,10 +100,22 @@ def graft(blocks, seed):
     sizes = [W.shape[0] for W in mats]
     offsets = np.cumsum([0] + sizes)
     n = int(offsets[-1])
-    W = sp.lil_matrix((n, n))
+    # Place blocks by index. A LIL slice assignment densifies the block and
+    # can fail once a module is a few thousand neurons wide.
+    rows, cols, data = [], [], []
     for i, mat in enumerate(mats):
-        a, b = int(offsets[i]), int(offsets[i + 1])
-        W[a:b, a:b] = mat
+        coo = mat.tocoo()
+        shift = int(offsets[i])
+        rows.append(coo.row.astype(np.int64) + shift)
+        cols.append(coo.col.astype(np.int64) + shift)
+        data.append(coo.data.astype(np.float64))
+    if data:
+        W = sp.coo_matrix(
+            (np.concatenate(data), (np.concatenate(rows), np.concatenate(cols))),
+            shape=(n, n),
+        ).tolil()
+    else:
+        W = sp.lil_matrix((n, n))
     fly_i = names.index("fly_cx")
     fly_off = int(offsets[fly_i])
     fly_l4, fly_l5 = layer_ports(layers[fly_i], sizes[fly_i])

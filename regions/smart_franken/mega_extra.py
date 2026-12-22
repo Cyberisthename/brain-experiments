@@ -11,6 +11,7 @@ Pieces added from public downloads:
   retina     Helmstaedter 2013 mouse IPL (top 1000)
   wit_l1     Witvliet 2021 C. elegans L1
   male_mb    MaleCNS mushroom body (KC/MBON/DAN)
+  fly_mb     FlyWire v783 female mushroom body (KC/MBON/DAN/ALPN)
 
 Compares FRANKEN (fly+mouse+human), MEGA (franken + extras), and ER_MEGA
 (size-matched random twin of MEGA). Fixed delays 1..5, leak 0.2.
@@ -50,6 +51,7 @@ EXTRA = (
     "retina",
     "wit_l1",
     "male_mb",
+    "fly_mb",
 )
 ARMS = ["FRANKEN_FIXED", "MEGA_FIXED", "ER_MEGA"]
 TASKS = ["MC", "NARMA", "PC_HARD"]
