@@ -1,50 +1,62 @@
 # Public brain connectomes checked for this graft
 
-Date: 2026-12-21. Only pieces with a usable neuron↔neuron edge list and no login were built.
+Date: 2026-12-21. Only pieces with a usable neuron↔neuron edge list were built. CAVE / Google-login datasets need a `CAVE_TOKEN` (see below).
 
 ## Biology of each piece
 
 | Animal / piece | What it is biologically | Why it is interesting in a graft |
 |---|---|---|
-| Fly CX (♀/♂) | Central complex: navigation, heading, and action selection | Compact recurrent “compass” hub |
-| Mouse VISp | Primary visual cortex (MICrONS proofread patch) | Layered mammalian cortex with L4 drive / L5 output |
+| Fly CX (♀/♂) | Central complex: navigation, heading, action selection | Compact recurrent “compass” hub |
+| Fly MB (♂) | Mushroom body: sparse KC coding, MBON readout, DAN modulation | Associative learning / olfactory memory |
+| Mouse VISp | Primary visual cortex (MICrONS proofread patch) | Layered mammalian cortex |
 | Human H01 MTG | Temporal cortex EM sample | Sparse human cortical graph |
-| C. elegans herm | Adult hermaphrodite whole-animal nervous system | Sensory → command → motor chain in ~300 cells |
-| C. elegans male | Adult male; mating rays, HOA/HOB, remodeled shared cells | Sex-specific circuit expansion |
-| C. elegans dauer | Stress diapause larva (Yim 2024) | Survival-remodeled amphid / nerve-ring wiring |
-| Zebra finch Area X | Song-system basal ganglia homolog | Learning-related loop with HVC/LMAN afferents |
-| Ciona tadpole CNS | Ascidian larva; chordate sibling of vertebrates | Left–right brain asymmetry + swim motor chain |
-| Platynereis SM | Marine annelid larva visual navigation circuit | Phototaxis onto ciliary/muscle effectors; MB homologs in full body |
-| Mouse retina IPL | Bipolar / amacrine / RGC contactome | Peripheral visual transform before cortex |
+| C. elegans herm | Adult hermaphrodite whole-animal | Sensory → command → motor in ~300 cells |
+| C. elegans male | Adult male; mating rays, HOA/HOB | Sex-specific circuit expansion |
+| C. elegans dauer | Stress diapause larva (Yim 2024) | Survival-remodeled amphid / nerve ring |
+| C. elegans L1 | Witvliet first-larval stage | Developmental wiring before adult synapse load |
+| Zebra finch Area X | Song-system basal ganglia homolog | Learning-related loop with HVC/LMAN |
+| Ciona tadpole CNS | Ascidian larva; chordate sibling | Left–right asymmetry + swim motor chain |
+| Platynereis whole body | Marine annelid larva; MB homologs | Segmented body-wide sensory–motor map |
+| Mouse retina IPL | Bipolar / amacrine / RGC contactome | Peripheral visual transform |
 
 ## Added to MEGA
 
 | Piece | Source | Module size | Notes |
 |---|---|---:|---|
-| FlyWire CX (female) | Shiu Connectivity_783 + FlyWire annotations | 2,875 | Base graft |
-| Mouse VISp cortex | Zenodo MICrONS v1412 proofread subset | 1,871 | Base graft |
-| Human H01 cortex | Hugging Face H01 edges | 2,087 | Base graft |
-| C. elegans hermaphrodite | Cook 2019 via OpenWorm edgelist | ~300 | Sensory→L4, command→L5 |
-| Zebra finch Area X | SyConn j0251 v8 public npy | 2,000 subsample | Locals + HVC/LMAN/DA |
-| Male fly CX | Janelia MaleCNS v1.0 flat tables | 2,950 | `class == CX` |
-| Ciona tadpole CNS | Ryan 2016 via Netzschleuder | 205 | Chordate sibling |
-| C. elegans male | Cook 2019 SI5 via OpenWorm cect | 380 | Mating circuits |
-| C. elegans dauer | Yim 2024 via OpenWorm cect | 179 | Diapause remodel |
-| Platynereis sensory–motor | Randel 2014 (Lynn mirror) | 79 | Visual navigation |
-| Mouse retina IPL | Helmstaedter 2013 (Lynn mirror) | 1,000 top-degree | Contact area weights |
+| FlyWire CX (female) | Shiu Connectivity_783 + FlyWire annotations | 2,875 | Base |
+| Mouse VISp | Zenodo MICrONS proofread subset | 1,871 | Base |
+| Human H01 | Hugging Face H01 edges | 2,087 | Base |
+| Worm herm | Cook 2019 OpenWorm edgelist | ~300 | |
+| Finch Area X | SyConn j0251 subsample | 2,000 | |
+| Male fly CX | MaleCNS `class==CX` | ~2,950 | |
+| Ciona | Ryan 2016 Netzschleuder | 205 | |
+| Worm male | Cook 2019 SI5 via cect | 380 | |
+| Worm dauer | Yim 2024 via cect | 179 | |
+| Platynereis full | Verasztó 2025 GitHub adjacency | 1,639 | Replaces smaller SM cut |
+| Mouse retina | Helmstaedter 2013 (Lynn mirror) | 1,000 | Top-degree subsample |
+| Worm L1 | Witvliet 2021 worm1 | 165 | |
+| Male fly MB | MaleCNS KC/MBON/DAN | 4,501 | |
 
-## Looked up, not added
+## Login-walled (need `CAVE_TOKEN`)
 
-| Dataset | Why not |
+Google account `lanneryen@gmail.com` hits a **password** prompt for CAVE. Email alone is not enough.
+
+| Dataset | Server | Status |
+|---|---|---|
+| Fish1 larval zebrafish | `global.brain-wire-test.org` / datastack `fish1_full` | Needs CAVE token after Google login |
+| FlyWire public materialization | `global.daf-apis.com` / `flywire_fafb_public` | Same Google CAVE account |
+| Eyewire II | signup wall | Not used; Helmstaedter IPL already grafted |
+
+**How to unlock Fish1 / FlyWire tables:** create a token at https://global.brain-wire-test.org/sticky_auth/settings/tokens (or https://global.daf-apis.com/auth/api/v1/create_token), then add it as personal secret `CAVE_TOKEN` at https://cursor.com/dashboard/apps/security/secrets.
+
+## Still blocked / skipped
+
+| Dataset | Why |
 |---|---|
-| Larval zebrafish Fish1 | Needs a CAVE / Google token. No public flat synapse table. |
-| Fish Fire&Wire | Draft vertebrate whole-brain; no no-login edge dump used here. |
-| Octopus vertical / optic lobe | Neuroglancer / EM only; no released neuron×neuron edge list. |
-| Platynereis whole-body (Verasztó 2025) | Public, but graph is R `tbl_graph` (.rds); sensory–motor CSV used instead. |
-| MaleCNS full brain | Public, but ~166k neurons / 1.1 GB; CX cut used instead. |
-| Eyewire II retina | Sign-up / onboarding for full EM; Helmstaedter IPL used instead. |
-| Macaque Markov FLNe | Area-level tract-tracing (already expanded in `regions/macaque`); not neuron EM. |
-| Chatbot / quantum repos | Not connectomes. |
+| Octopus vertical / optic lobe | No neuron×neuron edge dump |
+| Fire&Wire zebrafish | Restricted; no public edges |
+| MaleCNS full brain | Too large (~166k); CX + MB cuts used |
+| Platynereis R tbl_graph only | CSV adjacency used instead |
 
 ## Rebuild
 
@@ -55,8 +67,10 @@ python regions/smart_franken/build_male_cx_module.py
 python regions/smart_franken/build_ciona_module.py
 python regions/smart_franken/build_male_worm_module.py
 python regions/smart_franken/build_dauer_module.py
-python regions/smart_franken/build_platy_module.py
+python regions/smart_franken/build_platy_full_module.py
 python regions/smart_franken/build_retina_module.py
+python regions/smart_franken/build_witvliet_l1_module.py
+python regions/smart_franken/build_male_mb_module.py
 python regions/smart_franken/mega_extra.py
 python regions/smart_franken/analyze_mega_extra.py
 ```

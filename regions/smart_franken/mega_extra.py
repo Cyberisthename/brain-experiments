@@ -7,8 +7,10 @@ Pieces added from public downloads:
   ciona      Ryan 2016 ascidian tadpole CNS
   male_worm  Cook 2019 adult male
   dauer      Yim 2024 dauer-stage worm
-  platy      Randel 2014 Platynereis sensory–motor
+  platy      Verasztó 2025 Platynereis whole-body larva
   retina     Helmstaedter 2013 mouse IPL (top 1000)
+  wit_l1     Witvliet 2021 C. elegans L1
+  male_mb    MaleCNS mushroom body (KC/MBON/DAN)
 
 Compares FRANKEN (fly+mouse+human), MEGA (franken + extras), and ER_MEGA
 (size-matched random twin of MEGA). Fixed delays 1..5, leak 0.2.
@@ -46,6 +48,8 @@ EXTRA = (
     "dauer",
     "platy",
     "retina",
+    "wit_l1",
+    "male_mb",
 )
 ARMS = ["FRANKEN_FIXED", "MEGA_FIXED", "ER_MEGA"]
 TASKS = ["MC", "NARMA", "PC_HARD"]
