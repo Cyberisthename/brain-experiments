@@ -46,7 +46,10 @@ function resize() {
   camera.aspect = w / Math.max(h, 1);
   camera.updateProjectionMatrix();
 }
-window.addEventListener("resize", resize);
+window.addEventListener("resize", () => {
+  resize();
+  if (state.clouds[state.which]) fitCamera(state.clouds[state.which]);
+});
 
 async function loadCloud(name) {
   const res = await fetch(`./${name}_cloud.bin`);
@@ -95,7 +98,7 @@ function setCloud(which) {
   const unit = meta.unit_label || "cells";
   document.getElementById("title").textContent = meta.name;
   document.getElementById("blurb").textContent =
-    `${meta.n_shown.toLocaleString()} ${unit} drawn from ${meta.n_source.toLocaleString()}. ${meta.source}.`;
+    `${meta.n_shown.toLocaleString()} ${unit} drawn from ${meta.n_source.toLocaleString()} ${unit}. ${meta.source}.`;
   document.getElementById("note").textContent = meta.activity;
   document.querySelectorAll("#brains button").forEach((btn) => {
     btn.classList.toggle("on", btn.dataset.which === which);
@@ -111,11 +114,27 @@ function setCloud(which) {
   fitCamera(cloud);
 }
 
+function cloudRadius(cloud) {
+  let radius2 = 1;
+  for (let i = 0; i < cloud.n; i++) {
+    const x = cloud.xyz[i * 3];
+    const y = cloud.xyz[i * 3 + 1];
+    const z = cloud.xyz[i * 3 + 2];
+    radius2 = Math.max(radius2, x * x + y * y + z * z);
+  }
+  return Math.sqrt(radius2);
+}
+
 function fitCamera(cloud) {
-  let max = 1;
-  for (let i = 0; i < cloud.xyz.length; i++) max = Math.max(max, Math.abs(cloud.xyz[i]));
-  const pull = state.meta[state.which].camera_pull || 2.1;
-  camera.position.set(max * 0.15, max * 0.25, max * pull);
+  resize();
+  const radius = cloudRadius(cloud);
+  const vFov = THREE.MathUtils.degToRad(camera.fov);
+  const hFov = 2 * Math.atan(Math.tan(vFov / 2) * Math.max(camera.aspect, 0.2));
+  const dist = Math.max(radius / Math.sin(vFov / 2), radius / Math.sin(hFov / 2)) * 1.22;
+  camera.near = Math.max(0.05, dist / 200);
+  camera.far = Math.max(5000, dist * 12);
+  camera.updateProjectionMatrix();
+  camera.position.set(radius * 0.16, radius * 0.22, dist);
   controls.target.set(0, 0, 0);
   controls.update();
 }
