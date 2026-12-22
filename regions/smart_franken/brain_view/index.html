@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Brain point clouds</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script type="importmap">
+    { "imports": { "three": "./three.module.js" } }
+  </script>
+</head>
+<body>
+  <div id="app">
+    <canvas id="view"></canvas>
+    <aside>
+      <p class="kicker">Public connectome viewer</p>
+      <h1 id="title">FlyWire female brain</h1>
+      <p id="blurb" class="blurb"></p>
+      <div class="row" id="brains"></div>
+      <div class="row">
+        <button id="playBtn" type="button">Pause</button>
+        <label class="grow">Frame <span id="frameLabel">0</span>
+          <input id="frame" type="range" min="0" max="71" value="0" />
+        </label>
+      </div>
+      <h2>Areas</h2>
+      <ul id="legend"></ul>
+      <p class="note" id="note"></p>
+      <p class="hint">Drag to rotate. Scroll to zoom. Click an area to isolate it. Brightness follows the simulated activity for that frame.</p>
+    </aside>
+  </div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
