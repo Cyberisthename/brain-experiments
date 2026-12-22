@@ -2,9 +2,9 @@
 
 A fly–mouse–human graft built from public connectomes, using the recipe that previously scored best among the real grafts: the three blocks, weak bridges through the fly hub, and fixed delays.
 
-`mega_extra.py` then adds more public pieces: Cook worm (herm + male + dauer), Witvliet L1, zebra finch Area X, MaleCNS CX + mushroom body, FlyWire female mushroom body, Ciona tadpole CNS, Platynereis whole-body larva, and mouse retina IPL. A Fish1 rhombomere-3 module is built and is not yet in the MEGA score. The 3D soma viewer is `brain_view/`.
+`mega_extra.py` then adds more public pieces: Cook worm (herm + male + dauer), Witvliet L1, zebra finch Area X, MaleCNS CX + mushroom body, FlyWire female mushroom body, Ciona tadpole CNS, Platynereis whole-body larva, mouse retina IPL, Fish1 rhombomere 3, and the Loomba macaque S1 patch. The 3D map is `brain_view/`. The same MEGA graft is exported for the drone course in `demos/franken-pilot/`.
 
-This is not a claim that the animal wiring is smarter than a matched random network. The runs below are the check. See `CONNECTOME_CATALOG.md` for biology notes and what was looked up online.
+On the latest score, MEGA beat the smaller graft on NARMA and PC_HARD, and it beat its size-matched twin. The twin was unstable on MC and NARMA. This is not a claim that the grafted animals form a biological brain. See `CONNECTOME_CATALOG.md` for biology notes and what was looked up online. The drone check is `demos/franken-pilot/`.
 
 ## Rebuild the modules
 

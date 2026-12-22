@@ -38,13 +38,15 @@ Date: 2026-12-22. Only pieces with a usable neuron↔neuron edge list were built
 | Worm L1 | Witvliet 2021 worm1 | 165 | |
 | Male fly MB | MaleCNS KC/MBON/DAN | 4,501 | |
 | Female fly MB | FlyWire v783 KC/MBON/DAN/ALPN | 6,289 | CAVE login confirmed stack; wiring from public dump |
+| Fish1 rhombomere 3 | Fish1 frozen dump plus atlas and polarity labels | 4,503 | Sparse labeled hindbrain cut |
+| Macaque S1 | Loomba 2022 L2/3 S1 WebKnossos connectome | 3,200 | High-degree agglomerates; synapse-type sign proxy |
 
 ## Login-walled
 
 | Dataset | Server | Status |
 |---|---|---|
 | FlyWire public materialization | `global.daf-apis.com` / `flywire_fafb_public` | Unlocked. Female MB cut added from the public v783 tables. |
-| Fish1 larval zebrafish | `global.brain-wire-test.org` / datastack `fish1_full` | Unlocked. Rhombomere-3 module built from the public frozen dump plus atlas and polarity labels. Not yet in the MEGA score. |
+| Fish1 larval zebrafish | `global.brain-wire-test.org` / datastack `fish1_full` | Unlocked. Rhombomere-3 module built from the public frozen dump plus atlas and polarity labels, and added to the MEGA graft. |
 | MICrONS CAVE | `minnie65_public` | Account must accept the microns_public terms first. Local Zenodo mouse patch already grafted. |
 | Eyewire II | signup wall | Not used; Helmstaedter IPL already grafted |
 
@@ -59,8 +61,9 @@ Fish1 token page: https://global.brain-wire-test.org/sticky_auth/settings/tokens
 | MaleCNS full brain | Too large (~166k); CX + MB cuts used |
 | Platynereis R tbl_graph only | CSV adjacency used instead |
 | Macaque Markov FLNe | Area-level tract tracing, already scored in `regions/macaque/`. The expanded neuron graph lost to its random twin, so it is not in MEGA. |
-| Macaque Loomba L2/3 S1 and STG | Public WebKnossos datasets include a synapse connectome. Query access works. A graft module is not built yet. |
-| Dolphin | MRI, DTI tractography, Nissl cell outlines, and Golgi cell shapes are public. No neuron-to-neuron synapse list was found, so nothing was grafted. |
+| Macaque Loomba L2/3 S1 | Public WebKnossos synapse connectome. High-degree agglomerate module, N=3200, added to the MEGA graft. Sign is a spine-head vs shaft/soma proxy. |
+| Macaque Loomba L2/3 STG | Synapse table downloaded from the same public query route. The grafted macaque piece is the S1 module. |
+| Dolphin | Brain Catalogue bottlenose MRI is on the live map as anatomy. Colors are MRI intensity bands, not a named atlas. No neuron-to-neuron synapse list was found, so nothing was grafted. |
 
 ## Rebuild
 

@@ -24,7 +24,7 @@ def main() -> None:
         "# Mega Frankenstein with extra public pieces",
         "",
         "Base graft: FlyWire CX + MICrONS mouse + H01 human.",
-        "Added: herm/male/dauer/L1 worm, finch Area X, MaleCNS CX+MB, FlyWire female MB, Ciona, Platynereis full, mouse retina.",
+        "Added: herm/male/dauer/L1 worm, finch Area X, MaleCNS CX+MB, FlyWire female MB, Ciona, Platynereis full, mouse retina, Fish1 rhombomere 3, macaque S1.",
         "Fixed delays 1..5. Ridge alpha tuned per arm/task on seeds 90-92. Eval seeds 0-7.",
         "",
         "## Module sizes",
@@ -50,14 +50,24 @@ def main() -> None:
             alt = "greater" if task in HIGHER else "less"
             p = float(wilcoxon(x, y, alternative=alt).pvalue)
             lines.append(f"- {label}, {task}: mean delta {(x - y).mean():+.4f}, p={p:.4g}.")
+    er_mc = scores("ER_MEGA", "MC")
+    er_narma = scores("ER_MEGA", "NARMA")
     lines += [
+        "",
+        "The random twin was unstable on this run. ER MC seeds ranged from "
+        f"{er_mc.min():.3f} to {er_mc.max():.3f}, and "
+        f"{int((er_narma > 1).sum())} ER NARMA seeds were above 1. "
+        "MEGA itself stayed in a tight band. This is still a reservoir check, "
+        "not a claim that the animal wiring is a brain.",
         "",
         "## Catalog notes",
         "",
         "- Added from public downloads: herm/male/dauer/L1 worm, finch Area X, MaleCNS CX+MB,",
-        "  FlyWire female MB (KC/MBON/DAN/ALPN), Ciona tadpole CNS, Platynereis whole-body, mouse retina IPL.",
+        "  FlyWire female MB (KC/MBON/DAN/ALPN), Ciona tadpole CNS, Platynereis whole-body, mouse retina IPL,",
+        "  Fish1 rhombomere 3, and the Loomba macaque L2/3 S1 patch.",
         "- FlyWire CAVE login confirmed `flywire_fafb_public` v783; wiring still from the public Shiu dump.",
-        "- Fish1 rhombomere-3 module is built from the public dump and is not yet in this MEGA score.",
+        "- Dolphin MRI is on the live map only. No dolphin synapse list was found.",
+        "- The same MEGA graft is exported for the VEX AIR drone course in `demos/franken-pilot/`.",
         "- MICrONS CAVE (`minnie65_public`) still needs its terms of service accepted.",
         "- Still unusable: octopus (viewer only), Fire&Wire (restricted).",
         "",

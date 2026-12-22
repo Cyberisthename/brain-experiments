@@ -12,6 +12,8 @@ Pieces added from public downloads:
   wit_l1     Witvliet 2021 C. elegans L1
   male_mb    MaleCNS mushroom body (KC/MBON/DAN)
   fly_mb     FlyWire v783 female mushroom body (KC/MBON/DAN/ALPN)
+  fish       Fish1 rhombomere 3 hindbrain
+  macaque    Loomba L2/3 S1 EM patch, high-degree agglomerates
 
 Compares FRANKEN (fly+mouse+human), MEGA (franken + extras), and ER_MEGA
 (size-matched random twin of MEGA). Fixed delays 1..5, leak 0.2.
@@ -52,6 +54,8 @@ EXTRA = (
     "wit_l1",
     "male_mb",
     "fly_mb",
+    "fish",
+    "macaque",
 )
 ARMS = ["FRANKEN_FIXED", "MEGA_FIXED", "ER_MEGA"]
 TASKS = ["MC", "NARMA", "PC_HARD"]
@@ -130,6 +134,8 @@ def main():
                 with JF.open("a", encoding="utf-8") as f:
                     f.write(json.dumps(row) + "\n")
                 print(f"eval {arm} {task} seed={seed} {score:.4f}", flush=True)
+                # Full state matrices are hundreds of MB at this graft size.
+                _STATE.pop((arm, task, seed), None)
     summary = {
         "sizes": sizes,
         "chosen_alpha": chosen,

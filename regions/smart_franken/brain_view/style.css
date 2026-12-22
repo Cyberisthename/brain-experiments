@@ -16,7 +16,7 @@ aside { background: var(--panel); border-left: 1px solid var(--line); padding: 1
 h1 { margin: 0 0 8px; font-size: 22px; font-weight: 650; }
 h2 { margin: 18px 0 8px; font-size: 13px; color: var(--muted); font-weight: 600; }
 .blurb, .note, .hint { color: var(--muted); }
-.row { display: flex; gap: 8px; align-items: center; margin-top: 10px; }
+.row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; }
 .grow { flex: 1; color: var(--muted); }
 button { background: #22282d; color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; cursor: pointer; }
 button.on { border-color: var(--accent); color: #fff; }

@@ -12,6 +12,13 @@ const COLORS = [
   "#f2f2f2",
 ];
 
+const BUTTONS = {
+  fly: "Fly brain",
+  fish: "Zebrafish larva",
+  macaque: "Macaque S1",
+  dolphin: "Dolphin MRI",
+};
+
 const canvas = document.getElementById("view");
 const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
 renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
@@ -74,8 +81,9 @@ function setCloud(which) {
   geo.setAttribute("position", new THREE.BufferAttribute(cloud.xyz, 3));
   const colors = new Float32Array(cloud.n * 3);
   geo.setAttribute("color", new THREE.BufferAttribute(colors, 3));
+  const meta = state.meta[which];
   const mat = new THREE.PointsMaterial({
-    size: which === "fly" ? 2.1 : 1.6,
+    size: meta.point_size || (which === "fly" ? 2.1 : 1.6),
     vertexColors: true,
     sizeAttenuation: true,
     transparent: true,
@@ -84,14 +92,20 @@ function setCloud(which) {
   });
   state.points = new THREE.Points(geo, mat);
   scene.add(state.points);
-  const meta = state.meta[which];
+  const unit = meta.unit_label || "cells";
   document.getElementById("title").textContent = meta.name;
   document.getElementById("blurb").textContent =
-    `${meta.n_shown.toLocaleString()} cells drawn from ${meta.n_source.toLocaleString()} somas. ${meta.source}.`;
+    `${meta.n_shown.toLocaleString()} ${unit} drawn from ${meta.n_source.toLocaleString()}. ${meta.source}.`;
   document.getElementById("note").textContent = meta.activity;
-  document.getElementById("flyBtn").classList.toggle("on", which === "fly");
-  document.getElementById("fishBtn").classList.toggle("on", which === "fish");
-  document.getElementById("frame").max = String(cloud.frames - 1);
+  document.querySelectorAll("#brains button").forEach((btn) => {
+    btn.classList.toggle("on", btn.dataset.which === which);
+  });
+  document.getElementById("frame").max = String(Math.max(cloud.frames - 1, 0));
+  state.frame = 0;
+  if (meta.static) {
+    state.playing = false;
+    document.getElementById("playBtn").textContent = "Play";
+  }
   buildLegend();
   paint();
   fitCamera(cloud);
@@ -100,7 +114,8 @@ function setCloud(which) {
 function fitCamera(cloud) {
   let max = 1;
   for (let i = 0; i < cloud.xyz.length; i++) max = Math.max(max, Math.abs(cloud.xyz[i]));
-  camera.position.set(max * 0.15, max * 0.2, max * 2.1);
+  const pull = state.meta[state.which].camera_pull || 2.1;
+  camera.position.set(max * 0.15, max * 0.25, max * pull);
   controls.target.set(0, 0, 0);
   controls.update();
 }
@@ -151,7 +166,8 @@ function paint() {
     const rgb = hexToRgb(COLORS[r % COLORS.length]);
     const lit = cloud.activity[base + i] / 255;
     const hidden = state.isolated !== null && r !== state.isolated;
-    const glow = hidden ? 0.03 : 0.22 + 0.78 * lit;
+    const still = Boolean(state.meta[state.which].static);
+    const glow = hidden ? 0.03 : still ? 0.78 : 0.22 + 0.78 * lit;
     colors.array[i * 3] = rgb[0] * glow;
     colors.array[i * 3 + 1] = rgb[1] * glow;
     colors.array[i * 3 + 2] = rgb[2] * glow;
@@ -175,8 +191,6 @@ function tick() {
   renderer.render(scene, camera);
 }
 
-document.getElementById("flyBtn").addEventListener("click", () => setCloud("fly"));
-document.getElementById("fishBtn").addEventListener("click", () => setCloud("fish"));
 document.getElementById("playBtn").addEventListener("click", (ev) => {
   state.playing = !state.playing;
   ev.currentTarget.textContent = state.playing ? "Pause" : "Play";
@@ -191,7 +205,19 @@ document.getElementById("frame").addEventListener("input", (ev) => {
 resize();
 const meta = await fetch("./clouds.json").then((r) => r.json());
 state.meta = meta;
-state.clouds.fly = await loadCloud("fly");
-state.clouds.fish = await loadCloud("fish");
-setCloud("fly");
+const brains = document.getElementById("brains");
+for (const which of Object.keys(meta)) {
+  state.clouds[which] = await loadCloud(which);
+  const btn = document.createElement("button");
+  btn.type = "button";
+  btn.dataset.which = which;
+  btn.textContent = BUTTONS[which] || which;
+  btn.addEventListener("click", () => {
+    state.playing = !meta[which].static;
+    document.getElementById("playBtn").textContent = state.playing ? "Pause" : "Play";
+    setCloud(which);
+  });
+  brains.appendChild(btn);
+}
+setCloud(Object.keys(meta)[0]);
 tick();
